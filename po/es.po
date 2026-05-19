@@ -1,0 +1,5949 @@
+# XIPHOS, Traducción al español neutro.
+# Copyright (C) 2009
+# Este archivo se distribuye bajo la misma licencia que Xiphos.
+# Eduardo Rivas <jerivasmelgar@gmail.com>, 2009, 2014.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-02-20 09:16-0500\n"
+"PO-Revision-Date: 2014-12-20 07:53-0600\n"
+"Last-Translator: Eduardo Rivas <jerivasmelgar@gmail.com>\n"
+"Language-Team: Español; Castellano <>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Launchpad-Export-Date: 2010-04-20 03:40+0000\n"
+"X-Generator: Gtranslator 2.91.6\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ../src/backend/sword_main.cc:792
+msgid ""
+"Xiphos failure: \"can't happen\", display_mod: null\n"
+"Please report this. sword_main.cc:set_treekey\n"
+"What were you doing when this occurred?"
+msgstr ""
+"Error de Xiphos: \"no puede suceder\", display_mod: null\n"
+"Por favor reporte este error. sword_main.cc:set_treekey\n"
+"¿Qué estaba haciendo cuando ocurrió este error?"
+
+#: ../src/backend/sword_main.cc:1149
+msgid "Configuration not found"
+msgstr "Configuración no encontrada"
+
+#: ../src/editor/slib-editor.c:198 ../src/editor/webkit_editor.c:625
+#: ../ui/editor_studypad.xml.h:9 ../ui/gtk2_webedit.ui.h:58
+#: ../ui/gtk_webedit.ui.h:58
+msgid "Open"
+msgstr "Abrir"
+
+#: ../src/editor/slib-editor.c:201 ../src/editor/slib-editor.c:241
+#: ../src/gtk/dialog.c:268 ../src/gtk/dialog.c:636 ../src/gtk/main_menu.c:773
+#: ../ui/bookmarks.gtkbuilder.h:5 ../ui/export-dialog.gtkbuilder.h:2
+#: ../ui/gtk_webedit.ui.h:85 ../ui/markverse.gtkbuilder.h:7
+#: ../ui/module-manager.gtkbuilder.h:18
+msgid "_Cancel"
+msgstr ""
+
+#: ../src/editor/slib-editor.c:202 ../src/editor/slib-editor.c:242
+#: ../src/editor/slib-editor.c:538 ../src/gtk/main_menu.c:774
+msgid "_Open"
+msgstr "_Abrir"
+
+#: ../src/editor/slib-editor.c:238 ../ui/gtk2_webedit.ui.h:77
+#: ../ui/gtk_webedit.ui.h:77
+msgid "Save As"
+msgstr "Guardar como"
+
+#: ../src/editor/slib-editor.c:262 ../src/editor/slib-editor.c:421
+#: ../src/editor/webkit_editor.c:708
+msgid "Untitled document"
+msgstr "Documento sin título"
+
+#: ../src/editor/slib-editor.c:317
+msgid "_Close"
+msgstr ""
+
+#: ../src/editor/slib-editor.c:440 ../src/editor/webkit_editor.c:331
+msgid "Are you sure you want to delete the note for"
+msgstr "¿Desea eliminar la nota para"
+
+#: ../src/editor/slib-editor.c:482
+msgid "HTML Output"
+msgstr "Salida en HTML"
+
+#: ../src/editor/slib-editor.c:488
+msgid "HTML Source"
+msgstr "Fuente en HTML"
+
+#: ../src/editor/slib-editor.c:494
+msgid "Plain Source"
+msgstr "Fuente en texto plano"
+
+#: ../src/editor/slib-editor.c:505 ../ui/editor_note.xml.h:13
+#: ../ui/editor_studypad.xml.h:19
+msgid "_Print..."
+msgstr "Im_primir..."
+
+#: ../src/editor/slib-editor.c:516 ../ui/editor_note.xml.h:12
+#: ../ui/editor_studypad.xml.h:18
+msgid "Print Pre_view"
+msgstr "Vista Pre_via de Impresión"
+
+#: ../src/editor/slib-editor.c:527
+msgid "_Quit"
+msgstr "_Salir"
+
+#: ../src/editor/slib-editor.c:549 ../src/gtk/dialog.c:262
+msgid "_Save"
+msgstr "_Guardar"
+
+#: ../src/editor/slib-editor.c:560
+msgid "Save _As..."
+msgstr "Guardar _como..."
+
+#: ../src/editor/slib-editor.c:566 ../ui/gtk2_webedit.ui.h:56
+#: ../ui/gtk_webedit.ui.h:56
+msgid "New"
+msgstr "Nuevo"
+
+#: ../src/editor/slib-editor.c:568
+msgid "Open new document"
+msgstr "Abrir un documento nuevo"
+
+#: ../src/editor/slib-editor.c:572 ../ui/gtk2_webedit.ui.h:14
+#: ../ui/gtk_webedit.ui.h:14
+msgid "Delete"
+msgstr "Eliminar"
+
+#: ../src/editor/slib-editor.c:574
+msgid "Delete current note"
+msgstr "Eliminar la nota actual"
+
+#: ../src/editor/slib-editor.c:579 ../ui/editor_note.xml.h:9
+#: ../ui/editor_studypad.xml.h:7 ../ui/gtk2_webedit.ui.h:86
+#: ../ui/gtk_webedit.ui.h:87 ../ui/xi-menus.glade.h:1
+#: ../ui/xi-menus.gtkbuilder.h:1
+msgid "_File"
+msgstr "_Archivo"
+
+#: ../src/editor/slib-editor.c:634
+msgid "HTML _Output"
+msgstr "_Salida en HTML"
+
+#: ../src/editor/slib-editor.c:641
+msgid "_HTML Source"
+msgstr "_Fuente en HTML"
+
+#: ../src/editor/slib-editor.c:648
+msgid "_Plain Source"
+msgstr "Fuente en texto P_lano"
+
+#: ../src/editor/slib-editor.c:655 ../ui/xi-menus.glade.h:17
+#: ../ui/xi-menus.gtkbuilder.h:11
+msgid "_View"
+msgstr "_Ver"
+
+#: ../src/editor/slib-editor.c:664 ../ui/editor_note.xml.h:16
+#: ../ui/editor_studypad.xml.h:11 ../ui/gtk2_webedit.ui.h:75
+#: ../ui/gtk_webedit.ui.h:75
+msgid "Save"
+msgstr "Guardar"
+
+#: ../src/editor/slib-editor.c:673 ../src/editor/slib-editor.c:680
+#: ../ui/editor_link_dialog.gtkbuilder.h:1
+msgid "Insert Link"
+msgstr "Insertar enlace"
+
+#: ../src/editor/slib-editor.c:1031 ../src/editor/slib-editor.c:1072
+#: ../src/editor/webkit_editor.c:1193 ../src/editor/webkit_editor.c:1233
+msgid "Save the changes to document"
+msgstr "¿Guardar los cambios al documento"
+
+#: ../src/editor/slib-editor.c:1032 ../src/editor/slib-editor.c:1073
+#: ../src/editor/webkit_editor.c:1194 ../src/editor/webkit_editor.c:1234
+msgid "before closing?"
+msgstr "antes de cerrar?"
+
+#: ../src/editor/slib-editor.c:1037 ../src/editor/slib-editor.c:1078
+#: ../src/editor/webkit_editor.c:1198 ../src/editor/webkit_editor.c:1238
+msgid "If you don't save, changes will be permanently lost."
+msgstr "Si no guarda el archivo, los cambios se perderán permanentemente."
+
+#: ../src/editor/slib-editor.c:1071 ../src/editor/webkit_editor.c:1232
+#: ../ui/xi-menus.glade.h:61 ../ui/xi-menus-popup.gtkbuilder.h:39
+msgid "File"
+msgstr "Archivo"
+
+#: ../src/editor/slib-editor.c:1123 ../src/editor/webkit_editor.c:1275
+msgid "StudyPad"
+msgstr "StudyPad"
+
+#: ../src/editor/slib-editor.c:1138 ../src/editor/webkit_editor.c:1290
+msgid "Note Editor"
+msgstr "Editor de notas"
+
+#: ../src/editor/slib-editor.c:1156 ../src/editor/webkit_editor.c:1307
+msgid "Prayer List/Journal Editor"
+msgstr "Editor de Lista de oración/Diario"
+
+#: ../src/gtk/about_modules.c:142
+msgid "About Sword Module"
+msgstr "Acerca del módulo Sword"
+
+#. Don't use an icon with GTK3
+#: ../src/gtk/about_modules.c:223 ../src/gtk/about_trans.c:168
+#: ../src/gtk/find_dialog.c:263
+msgid "Close"
+msgstr ""
+
+#: ../src/gtk/about_modules.c:415
+#, fuzzy
+msgid "<b>Module name:</b> "
+msgstr "<b>Gestor de Módulos</b>"
+
+#: ../src/gtk/about_modules.c:422
+#, fuzzy
+msgid "<b>Module abbreviation:</b> "
+msgstr "<b>Lista de Módulos</b>"
+
+#: ../src/gtk/about_modules.c:427
+#, fuzzy
+msgid "<b>Version:</b> "
+msgstr "<b>Opciones</b>"
+
+#: ../src/gtk/about_modules.c:430
+msgid "No version stamp found"
+msgstr ""
+
+#: ../src/gtk/about_modules.c:433
+#, fuzzy
+msgid "<b>Type:</b> "
+msgstr "<b>Alcance</b>"
+
+#: ../src/gtk/about_modules.c:435
+#, fuzzy
+msgid "Daily Devotion"
+msgstr "Devocional diario"
+
+#: ../src/gtk/about_modules.c:437 ../src/gtk/mod_mgr.c:1554
+#: ../src/gtk/utilities.c:609 ../src/main/sidebar.cc:1029
+#: ../src/main/sidebar.cc:1031
+msgid "Maps"
+msgstr "Mapas"
+
+#: ../src/gtk/about_modules.c:439 ../src/gtk/mod_mgr.c:1558
+#: ../src/gtk/utilities.c:615 ../src/main/sidebar.cc:1038
+#: ../src/main/sidebar.cc:1040
+msgid "Images"
+msgstr "Imágenes"
+
+#: ../src/gtk/about_modules.c:441
+#, fuzzy
+msgid "Glossary"
+msgstr "Glosarios"
+
+#: ../src/gtk/about_modules.c:445
+msgid "Cult"
+msgstr ""
+
+#: ../src/gtk/about_modules.c:449 ../src/gtk/search_sidebar.c:287
+msgid "Bible"
+msgstr "Biblia"
+
+#: ../src/gtk/about_modules.c:452 ../src/gtk/search_sidebar.c:295
+#: ../ui/prefs.glade.h:145 ../ui/prefs.gtkbuilder.h:149
+msgid "Commentary"
+msgstr "Comentario"
+
+#: ../src/gtk/about_modules.c:455 ../ui/prefs.glade.h:147
+#: ../ui/prefs.gtkbuilder.h:151
+msgid "Dictionary"
+msgstr "Diccionario"
+
+#: ../src/gtk/about_modules.c:458
+#, fuzzy
+msgid "General Book"
+msgstr "Libros generales"
+
+#: ../src/gtk/about_modules.c:463
+#, fuzzy
+msgid "Personal Commentary"
+msgstr "Renombrar comentario"
+
+#: ../src/gtk/about_modules.c:466
+#, fuzzy
+msgid "Journal"
+msgstr "Diario"
+
+#: ../src/gtk/about_modules.c:469
+#, fuzzy
+msgid "Unknown type"
+msgstr "Desconocido"
+
+#: ../src/gtk/about_modules.c:475
+#, fuzzy
+msgid "<b>Language:</b> "
+msgstr "<b>Rangos</b>"
+
+#: ../src/gtk/about_modules.c:478
+msgid "Not specified"
+msgstr ""
+
+#: ../src/gtk/about_modules.c:487
+#, fuzzy
+msgid "<b>Installed size:</b> "
+msgstr "<b>Fuente de instalación</b>"
+
+#: ../src/gtk/about_modules.c:495
+#, fuzzy
+msgid "<b>Companion module(s):</b></br>"
+msgstr "<b>Módulos de la ventana principal</b>"
+
+#: ../src/gtk/about_modules.c:505
+#, fuzzy
+msgid "<b>Features:</b>"
+msgstr "<b>Formato</b>"
+
+#: ../src/gtk/about_modules.c:509
+#, fuzzy
+msgid "*&nbsp;Headings"
+msgstr "Encabezados"
+
+#: ../src/gtk/about_modules.c:517
+#, fuzzy
+msgid "*&nbsp;Footnotes"
+msgstr "Notas al pie"
+
+#: ../src/gtk/about_modules.c:523
+#, fuzzy
+msgid "*&nbsp;Cross references"
+msgstr "Referencias cruzadas"
+
+#: ../src/gtk/about_modules.c:530
+#, fuzzy
+msgid "*&nbsp;Strong's numbers"
+msgstr "Números de Strong"
+
+#: ../src/gtk/about_modules.c:538
+#, fuzzy
+msgid "*&nbsp;Morphological tags"
+msgstr "Etiquetas morfológicas"
+
+#: ../src/gtk/about_modules.c:544
+#, fuzzy
+msgid "*&nbsp;Lemmas"
+msgstr "Lemas"
+
+#: ../src/gtk/about_modules.c:552
+#, fuzzy
+msgid "*&nbsp;Words of Christ in red"
+msgstr "Palabras de Cristo en rojo"
+
+#: ../src/gtk/about_modules.c:557
+#, fuzzy
+msgid "*&nbsp;Greek accents"
+msgstr "Acentos griegos"
+
+#: ../src/gtk/about_modules.c:563
+#, fuzzy
+msgid "*&nbsp;Hebrew Vowel Points"
+msgstr "Puntos de vocales hebreas"
+
+#: ../src/gtk/about_modules.c:569
+#, fuzzy
+msgid "*&nbsp;Hebrew Cantillation"
+msgstr "Cantilena hebrea"
+
+#: ../src/gtk/about_modules.c:575
+msgid "*&nbsp;Variant readings"
+msgstr ""
+
+#: ../src/gtk/about_modules.c:582
+#, fuzzy
+msgid "*&nbsp;Transliteration forms"
+msgstr "Transliteración"
+
+#: ../src/gtk/about_modules.c:587
+msgid "*&nbsp;Enumerations"
+msgstr ""
+
+#: ../src/gtk/about_modules.c:592
+msgid "*&nbsp;Glosses"
+msgstr ""
+
+#: ../src/gtk/about_modules.c:599
+#, fuzzy
+msgid "*&nbsp;Morpheme Segmentation"
+msgstr "Segmentación del morfema"
+
+#: ../src/gtk/about_modules.c:606
+msgid "*&nbsp;<i>No features found</i>"
+msgstr ""
+
+#: ../src/gtk/about_modules.c:616
+#, fuzzy
+msgid "<b>Distribution license:</b>"
+msgstr "<b>Atributo</b>"
+
+#: ../src/gtk/about_modules.c:629
+#, fuzzy
+msgid "<b>Promotional:</b> "
+msgstr "<b>Opciones</b>"
+
+#: ../src/gtk/about_sword.c:81
+msgid ""
+"The SWORD Project is an effort to create an ever-expanding software package "
+"for research and study of God and His Word. The SWORD Project framework "
+"allows easy use and study of Bible texts, commentaries, lexicons, "
+"dictionaries, and other books. Many frontends are built using this "
+"framework. An installed set of books may be shared among all frontends using "
+"the framework.\n"
+"\n"
+" Books can be downloaded from the SWORD Project."
+msgstr ""
+"El proyecto SWORD tiene como objetivo crear un paquete de software en "
+"expansión para investigar y estudiar a Dios y Su Palabra. El entorno de "
+"trabajo del proyecto SWORD permite un uso y estudio sencillo de textos "
+"bíblicos, comentarios, léxicos, diccionarios y otros libros. Se han hecho "
+"muchas interfaces que usan este entorno. El conjunto de libros instalados "
+"puede compartirse entre todas las interfaces que usen este entorno de "
+"trabajo.\n"
+"\n"
+" Se pueden descargar libros del proyecto SWORD."
+
+#: ../src/gtk/about_sword.c:100
+msgid "The SWORD Project"
+msgstr "El Proyecto SWORD"
+
+#: ../src/gtk/about_sword.c:130
+msgid ""
+"BibleSync is a network protocol providing the ability to share navigation "
+"within your Bible study program with cooperating programs on the local "
+"network.\n"
+"\n"
+"Enable BibleSync from Preferences:\n"
+"in personal mode, to share within a small group;\n"
+"or as either speaker or audience in a formal lecture setting.\n"
+"\n"
+"There are options for how BibleSync behaves in Xiphos:\n"
+"- To follow others' navigation directly or indirectly.\n"
+"- To send your navigation every time or only via keyboard.\n"
+"- To select speakers to whom Xiphos should listen.\n"
+"\n"
+"A simple chat capability provides brief messages to be shared as well.\n"
+"\n"
+"See the manual for details.\n"
+"(Preferences -> BibleSync Settings and Interface -> Keyboard Shortcuts.)"
+msgstr ""
+
+#: ../src/gtk/about_sword.c:157
+msgid "BibleSync technical details"
+msgstr ""
+
+#: ../src/gtk/about_trans.c:82
+#, fuzzy
+msgid ""
+"Do you like using Xiphos to study the Bible? Would you like to see its user "
+"interface in your native language? You could translate Xiphos! \n"
+"\n"
+"We are always looking for contributions of new translations of Xiphos into "
+"other languages. If you are able to translate for us, please see the link "
+"below, contact us, and get involved with our efforts. Your help will be much "
+"appreciated!"
+msgstr ""
+"¿Le gusta utilizar Xiphos para estudiar la Biblia? ¿Quisiera poder hacerlo "
+"en su propio idioma? ¡Usted puede traducir Xiphos!\n"
+"\n"
+"Siempre estamos en búsqueda de contribuyentes para llevar Xiphos a otros "
+"idiomas. Si usted es capaz de traducirlo, siga el enlace a continuación, "
+"póngase en contacto y forme parte de nuestro esfuerzo."
+
+#: ../src/gtk/about_trans.c:96
+msgid "About Xiphos Translation"
+msgstr "Acerca de la traducción de Xiphos"
+
+#: ../src/gtk/about_trans.c:135
+msgid "See TRANSLATION-HOWTO in Xiphos source"
+msgstr "Vea el TRANSLATION-HOWTO en el código fuente de Xiphos"
+
+#: ../src/gtk/about_trans.c:141
+msgid "Xiphos development"
+msgstr "Desarrollo de Xiphos"
+
+#: ../src/gtk/about_xiphos.c:129
+msgid "Copyright © 2000-2025 Xiphos Development Team"
+msgstr "Copyright 2000-2025 El Equipo de Desarrollo de Xiphos"
+
+#: ../src/gtk/about_xiphos.c:131
+msgid ""
+"\n"
+"Powered by The SWORD Project.\n"
+"We would like to thank Troy Griffitts and all the other folks who have given "
+"us The SWORD Project."
+msgstr ""
+"\n"
+"Gracias a: el Proyecto Sword\n"
+"Agradecemos a Troy Griffitts y todos aquellos que nos han dado el Proyecto "
+"SWORD."
+
+#. info->stock_icon = GTK_STOCK_OPEN;
+#: ../src/gtk/bookmark_dialog.c:163 ../src/gtk/bookmarks_menu.c:361
+#: ../src/gtk/bookmarks_menu.c:653 ../src/gtk/bookmarks_menu.c:753
+#: ../src/gtk/bookmarks_treeview.c:138 ../ui/editor_studypad.xml.h:15
+#: ../ui/xi-menus.glade.h:58 ../ui/xi-menus-popup.gtkbuilder.h:36
+msgid "Bookmark"
+msgstr "Marcador"
+
+#: ../src/gtk/bookmark_dialog.c:165 ../src/gtk/bookmarks_menu.c:755
+#: ../src/gtk/bookmarks_treeview.c:139
+msgid "Enter Folder Name"
+msgstr "Introduzca el nombre de la carpeta"
+
+#: ../src/gtk/bookmark_dialog.c:167 ../src/gtk/bookmarks_menu.c:757
+msgid "Folder Name"
+msgstr "Nombre de la carpeta"
+
+#: ../src/gtk/bookmark_dialog.c:168 ../src/gtk/bookmarks_menu.c:758
+#: ../src/gtk/bookmarks_treeview.c:141
+msgid "Folder: "
+msgstr "Carpeta: "
+
+#: ../src/gtk/bookmarks_menu.c:200
+msgid "Specify bookmarks file"
+msgstr "Especificar archivo de marcadores"
+
+#: ../src/gtk/bookmarks_menu.c:350 ../ui/xi-menus.glade.h:63
+#: ../ui/xi-menus-popup.gtkbuilder.h:29
+msgid "Edit"
+msgstr "Editar"
+
+#: ../src/gtk/bookmarks_menu.c:364
+msgid "Folder name: "
+msgstr "Nombre de la carpeta: "
+
+#: ../src/gtk/bookmarks_menu.c:367
+msgid "Bookmark name: "
+msgstr "Nombre del marcador: "
+
+#: ../src/gtk/bookmarks_menu.c:370 ../src/gtk/bookmarks_menu.c:661
+msgid "Verse: "
+msgstr "Versículo: "
+
+#: ../src/gtk/bookmarks_menu.c:371 ../src/gtk/bookmarks_menu.c:662
+msgid "Module: "
+msgstr "Módulo: "
+
+#: ../src/gtk/bookmarks_menu.c:493
+msgid "Remove the selected folder"
+msgstr "¿Eliminar la carpeta seleccionada"
+
+#: ../src/gtk/bookmarks_menu.c:494
+msgid "(and all its contents)?"
+msgstr "(y todos sus contenidos)?"
+
+#: ../src/gtk/bookmarks_menu.c:498
+msgid "Remove the selected bookmark"
+msgstr "Eliminar el marcador seleccionado"
+
+#: ../src/gtk/bookmarks_menu.c:654
+msgid "Add"
+msgstr "Añadir"
+
+#: ../src/gtk/bookmarks_menu.c:660
+msgid "Label: "
+msgstr "Etiqueta: "
+
+#: ../src/gtk/bookmarks_treeview.c:102 ../src/gtk/export_bookmarks.c:172
+#: ../src/gtk/export_bookmarks.c:229
+#, c-format
+msgid "Search result: %s"
+msgstr "Resultados de la búsqueda: %s"
+
+#: ../src/gtk/bookmarks_treeview.c:747
+msgid ""
+"Opening a multi-reference bookmark in\n"
+"separate tabs is not supported."
+msgstr ""
+"No se pueden abrir marcadores multi-referencia\n"
+"en pestañas separadas."
+
+#: ../src/gtk/bookmarks_treeview.c:850 ../src/gtk/sidebar.c:1480
+#: ../src/gtk/sidebar.c:1532
+msgid "Bookmarks"
+msgstr "Marcadores"
+
+#: ../src/gtk/cipher_key_dialog.c:63
+#, c-format
+msgid "Cipher key for module %s"
+msgstr "Clave de cifrado para el módulo %s"
+
+#: ../src/gtk/cipher_key_dialog.c:64
+msgid "for:"
+msgstr "para:"
+
+#: ../src/gtk/cipher_key_dialog.c:67
+msgid "Enter Key: "
+msgstr "Introduzca la clave de cifrado: "
+
+#: ../src/gtk/dialog.c:256 ../src/gtk/dialog.c:639
+msgid "_OK"
+msgstr ""
+
+#: ../src/gtk/dialog.c:259 ../src/gtk/dialog.c:633
+msgid "_Yes"
+msgstr ""
+
+#: ../src/gtk/dialog.c:265 ../src/gtk/dialog.c:630
+msgid "_No"
+msgstr ""
+
+#: ../src/gtk/dialog.c:289
+msgid "Close without Saving"
+msgstr "Cerrar sin guardar"
+
+#: ../src/gtk/dialog.c:724
+msgid "Xiphos:"
+msgstr "Xiphos:"
+
+#: ../src/gtk/dialog.c:854
+msgid "Close _without Saving"
+msgstr "Cerrar _sin guardar"
+
+#: ../src/gtk/dictlex.c:374
+msgid "Do sidebar search for this Strong's number"
+msgstr ""
+
+#: ../src/gtk/export_bookmarks.c:175 ../src/gtk/export_bookmarks.c:232
+#: ../src/gtk/sidebar.c:1502 ../src/gtk/sidebar.c:1550
+#, c-format
+msgid "Verse List"
+msgstr "Lista de versículos"
+
+#: ../src/gtk/export_bookmarks.c:659
+msgid "VerseList"
+msgstr "ListaDeVersículos"
+
+#: ../src/gtk/export_bookmarks.c:663
+msgid "SearchResults"
+msgstr "ResultasDeBúsqueda"
+
+#: ../src/gtk/export_dialog.c:325 ../ui/export-dialog.glade.h:4
+#: ../ui/export-dialog.gtkbuilder.h:5
+msgid "Please check copyright before exporting!"
+msgstr "¡Verifique los derechos de autor antes de exportar!"
+
+#: ../src/gtk/find_dialog.c:178 ../src/gtk/find_dialog.c:242
+#: ../src/gtk/find_dialog.c:334 ../ui/gtk2_webedit.ui.h:18
+#: ../ui/gtk_webedit.ui.h:18
+msgid "Find"
+msgstr "Buscar"
+
+#: ../src/gtk/find_dialog.c:197
+msgid "Enter Word or Phrase"
+msgstr "Introduzca una palabra o frase"
+
+#: ../src/gtk/find_dialog.c:212
+msgid "Search backwards"
+msgstr "Buscar hacia atrás"
+
+#: ../src/gtk/find_dialog.c:251 ../src/gtk/find_dialog.c:253
+msgid "Find Next"
+msgstr "Encontrar siguiente"
+
+#: ../src/gtk/font_dialog.c:304
+msgid "Set Module Font"
+msgstr "Definir tipografía para el módulo"
+
+#: ../src/gtk/font_dialog.c:338
+msgid "Change font for"
+msgstr "Cambiar tipografía para"
+
+#: ../src/gtk/font_dialog.c:342 ../ui/editor_link_dialog.gtkbuilder.h:4
+msgid "Module"
+msgstr "Módulo"
+
+#: ../src/gtk/font_dialog.c:346
+msgid "Current font: "
+msgstr "Tipografía actual: "
+
+#: ../src/gtk/font_dialog.c:376 ../src/gtk/font_dialog.c:391
+#: ../ui/prefs.gtkbuilder.h:3
+msgid "+0"
+msgstr "+0"
+
+#: ../src/gtk/font_dialog.c:397
+#, fuzzy
+msgid "Display columns"
+msgstr "Mostrando Xiphos"
+
+#: ../src/gtk/font_dialog.c:427
+msgid "Use the default font for this module"
+msgstr "Utilizar la tipografía por defecto para este módulo"
+
+#: ../src/gtk/gui.c:107
+msgid "BUG! Xiphos is about to crash due to a \"STRDUP\" error."
+msgstr "¡ERROR! Xiphos se colgará debido a un error \"STRDUP\"."
+
+#: ../src/gtk/gui.c:108 ../src/gtk/gui.c:138
+msgid "Please report this error to the Xiphos team with:"
+msgstr "Por favor, reporte este error al equipo Xiphos con:"
+
+#: ../src/gtk/gui.c:137
+msgid "BUG! Xiphos is about to crash due to a \"STRING\" error."
+msgstr "¡ERROR! Xiphos se colgará debido a un error \"STRING\"."
+
+#: ../src/gtk/main_menu.c:653
+#, fuzzy
+msgid "Save Session"
+msgstr "_Guardar sesión"
+
+#: ../src/gtk/main_menu.c:769
+#, fuzzy
+msgid "Open Session"
+msgstr "_Abrir sesión"
+
+#: ../src/gtk/main_window.c:576
+#, c-format
+msgid "Module has no support for %s."
+msgstr "El módulo no soporta %s."
+
+#: ../src/gtk/main_window.c:627
+#, fuzzy
+msgid "BibleSync is not active."
+msgstr "BibleSync no está activo para transmisiones."
+
+#: ../src/gtk/main_window.c:635
+#, fuzzy
+msgid "BibleSync Chat"
+msgstr "BibleSync"
+
+#: ../src/gtk/main_window.c:636
+msgid "[say this]"
+msgstr ""
+
+#: ../src/gtk/main_window.c:637
+#, fuzzy
+msgid "Comment:"
+msgstr "Comentario"
+
+#: ../src/gtk/main_window.c:677
+msgid "Xiphos: No windows."
+msgstr "Xiphos: Sin ventanas."
+
+#: ../src/gtk/main_window.c:733
+msgid "BibleSync: Current navigation sent."
+msgstr "BibleSync: Se envió la navegación actual."
+
+#: ../src/gtk/main_window.c:735
+msgid "BibleSync: Not speaking."
+msgstr "BibleSync: Sin hablar."
+
+#: ../src/gtk/main_window.c:1013
+msgid "Xiphos - Bible Study Software"
+msgstr "Xiphos - Software de Estudio Bíblico"
+
+#: ../src/gtk/main_window.c:1077
+msgid "Open a new tab"
+msgstr "Abrir nueva pestaña"
+
+#: ../src/gtk/main_window.c:1132 ../src/gtk/sidebar.c:578
+#: ../src/gtk/sidebar.c:583 ../src/main/sidebar.cc:655
+#: ../src/main/sidebar.cc:975 ../src/main/sidebar.cc:976
+#: ../src/main/sidebar.cc:977
+msgid "Standard View"
+msgstr "Vista estándar"
+
+#: ../src/gtk/main_window.c:1172
+msgid "Commentary View"
+msgstr "Vista de comentario"
+
+#: ../src/gtk/main_window.c:1180
+msgid "Book View"
+msgstr "Vista de libro"
+
+#: ../src/gtk/main_window.c:1195
+msgid "Welcome to Xiphos"
+msgstr "Bienvenido a Xiphos"
+
+#: ../src/gtk/menu_popup.c:1319
+msgid ""
+"Renaming is not available in Windows.\n"
+"\n"
+"Xiphos is limited by Windows' filesystem,\n"
+"because it disallows the renaming of filename\n"
+"components of currently-open files,\n"
+"such as the contents of this commentary.\n"
+"Therefore, personal commentary renaming is\n"
+"not available in the Windows environment."
+msgstr ""
+"El cambio de nombre no está disponible en Windows.\n"
+"\n"
+"Xiphos está limitado por el sistema de archivos de Windows\n"
+"porque no permite el renombrado de archivos\n"
+"que se encuentran abiertos o en uso,\n"
+"como los contenidos de los comentarios.\n"
+"Por eso, el renombrado de los comentarios\n"
+"personales no está disponible en Windows."
+
+#: ../src/gtk/menu_popup.c:1338
+msgid "Rename Commentary"
+msgstr "Renombrar comentario"
+
+#: ../src/gtk/menu_popup.c:1341
+msgid "Choose Commentary Name"
+msgstr "Elija el nombre para el comentario"
+
+#: ../src/gtk/menu_popup.c:1343
+msgid "New Name"
+msgstr "Nuevo nombre"
+
+#: ../src/gtk/menu_popup.c:1344 ../src/gtk/treekey-editor.c:138
+#: ../src/gtk/treekey-editor.c:195 ../src/gtk/treekey-editor.c:293
+#: ../src/main/prayerlists.cc:235
+msgid "Name: "
+msgstr "Nombre: "
+
+#: ../src/gtk/menu_popup.c:1353 ../src/main/prayerlists.cc:248
+msgid "Module names must contain [A-Za-z0-9_] only."
+msgstr "Los nombres de los módulos sólo pueden contener [A-Za-z0-9_]."
+
+#: ../src/gtk/menu_popup.c:1359 ../src/main/prayerlists.cc:254
+msgid "Xiphos already knows a module by that name."
+msgstr "Xiphos ya detectó un módulo con ese nombre."
+
+#: ../src/gtk/menu_popup.c:1401
+#, c-format
+msgid ""
+"Failed to create new configuration:\n"
+"%s"
+msgstr ""
+"Error al crear la nueva configuración:\n"
+"%s"
+
+#: ../src/gtk/menu_popup.c:1410
+msgid ""
+"Configuration build error:\n"
+"\n"
+msgstr ""
+"Error de construcción de configuración:\n"
+"\n"
+
+#: ../src/gtk/menu_popup.c:2067
+msgid "No module in this pane."
+msgstr "No hay módulos en este panel."
+
+#. *****************************************************************************
+#. * defines
+#.
+#: ../src/gtk/mod_mgr.c:64
+msgid ""
+"<b>Overview of the Module Manager.</b>\n"
+"\n"
+"This is Xiphos' mechanism to get new and updated content.\n"
+"If you have never been here before, please take a moment to look it over.\n"
+"\n"
+"Modules come from different <u>repositories</u>.  <b>Module Sources: Add/"
+"Remove</b> will show you what repositories are currently known.\n"
+"\n"
+"<b>Module Sources: Choose</b> is for deciding from where modules should "
+"come, that is, from which repository Xiphos should obtain them, as well as "
+"where they should be placed on your system. Set <i>Install Source</i> and "
+"<i>Install Destination</i>, then click <i>Refresh</i>.\n"
+"\n"
+"<b>Modules: Install/Update</b> is for selecting and obtaining modules after "
+"choosing source and destination.\n"
+"\n"
+"<b>Modules: Maintenance</b> is for archive and index creation.\n"
+"\n"
+"See section 5 of our manual for Module Manager detail, or ask for help via "
+"Live Chat, or (if no one is responsive in chat) send mail to our users' "
+"mailing list.\n"
+msgstr ""
+"<b>Bienvenido al Gestor de Módulos.</b>\n"
+"\n"
+"Este es el mecanismo de Xiphos para obtener contenido nuevo y actualizado\n"
+"Al parecer nunca lo ha utilizado antes, así que tome un momento para "
+"familiarizarse.\n"
+"\n"
+"Los módulos vienen de distintos <u>repositorios</u>.  <b>Fuentes de Módulos: "
+"Añadir/Quitar</b> le mostrará los repositorios conocidos.\n"
+"\n"
+"<b>Fuentes de Módulos: Elegir</b> es para decidir de dónde vienen los "
+"módulos, esto es, de que repositorio los obtiene Xiphos, al igual que dónde "
+"deben ser guardados en su sistema. Seleccione la <i>Fuente de Instalación</"
+"i> y el <i>Destino de Instalación</i>, y haga clic en <i>Actualizar</i>.\n"
+"\n"
+"<b>Módulos: Instalar/Actualizar</b> es para seleccionar y actualizar módulos "
+"después de haber elegido las fuentes y destino.\n"
+"\n"
+"<b>Módulos: Mantenimiento</b> es para crear archivos e índices.\n"
+"\n"
+"Consulte la sección 5 del manual para detalles del Gestor de Módulos, o pida "
+"ayuda en el Chat, o (si nadie responde en el chat) envíe un email a nuestra "
+"lista de correo.\n"
+
+#: ../src/gtk/mod_mgr.c:67
+msgid ""
+"<b>Welcome to Xiphos.</b>\n"
+"\n"
+"There are no Bibles installed. In order to initialize, Xiphos needs at least "
+"one Bible module. To facilitate this, the Module Manager has been opened so "
+"that you may install one or more Bibles, either from a local module set "
+"(cdrom, flash drive) or over the network from CrossWire Bible Society. "
+"Please refer to these step-by-step instructions, and to the general module "
+"manager overview that has also been opened.\n"
+"\n"
+"<u>For local install:</u>\n"
+"- In <i>Module Sources: Add/Remove</i>, add a new local folder name where "
+"modules can be found.\n"
+"  (This is where folders exist named <i>mods.d</i> and <i>modules</i>.)\n"
+"- In <i>Module Sources: Choose</i>, click the \"Local\" button, and select "
+"your folder from the pulldown.\n"
+"\n"
+"<u>For network install from CrossWire:</u>\n"
+"- In <i>Module Sources: Choose</i>, click the \"Remote\" button and select "
+"CrossWire from the pulldown.\n"
+"- Click the \"Refresh\" button at the bottom.\n"
+"\n"
+"<u>In either case:</u>\n"
+"- In <i>Modules: Install/Update</i>, select Bibles and other modules of your "
+"preference.\n"
+"- Click \"Install\".\n"
+"- Close the Module Manager when you are done.\n"
+"\n"
+"<u>Warning</u>: If you live in a persecuted country, use with care.\n"
+"\n"
+"Both this step-by-step instruction dialog and the general introduction "
+"dialog may be closed at any time."
+msgstr ""
+"<b>Bienvenido(a) a Xiphos.</b>\n"
+"\n"
+"No se encontraron Biblias instaladas. Para poder inicializar, Xiphos "
+"necesita por lo menos una Biblia Para facilitar el proceso, se ha abierto el "
+"Gestor de Módulos para instalar una o más Biblias, ya sea de fuentes locales "
+"(CD ROM, memoria flash) o a través de la red de la Sociedad Bíblica "
+"Crosswire. Por favor siga estas instrucciones y las que se proveen con el "
+"Gestor de Módulos que acaba de abrirse.\n"
+"\n"
+"<u>Para instalación local:</u>\n"
+"- En <i>Fuentes de Módulos: Añadir/Quitar</i>, añada el nombre de una "
+"carpeta local donde se encuentren los módulos.  Esta carpeta debe contener "
+"las subcarpetas <i>mods.d</i> y <i>modules</i>.\n"
+"- En <i>Fuentes de Módulos: Elegir</i>, haga clic en el botón \"Local\" y "
+"selecciones la carpeta de la lista desplegable.\n"
+"\n"
+"<u>Para instalación a través de la red CrossWire:</u>\n"
+"- En <i>Fuentes de Módulos: Elegir</i>, haga clic en \"Remota\" y "
+"selecciones Crosswire de la lista desplegable.\n"
+"- Haga clic en el botón \"Actualizar\" en la parte de abajo.\n"
+"\n"
+"<u>En ambos casos:</u>\n"
+"- En <i>Módulos: Instalar/Actualizar</i>, marque las Biblias y otros módulos "
+"que desee instalar.\n"
+"- Haga clic en \"Instalar\".\n"
+"- Cierre el Gestor de Módulos al finalizar.\n"
+"\n"
+"<u>Advertencia</u>: Utilice estas funciones con cuidado si vive en un país "
+"donde es perseguido por su fe.\n"
+"\n"
+"Puede cerrar en cualquier momento éstas instrucciones y el diálogo de "
+"introducción general."
+
+#: ../src/gtk/mod_mgr.c:191
+msgid "Remove these modules?"
+msgstr "¿Eliminar éstos módulos?"
+
+#: ../src/gtk/mod_mgr.c:192
+msgid "Preparing to remove"
+msgstr "Preparando para eliminar"
+
+#: ../src/gtk/mod_mgr.c:193
+msgid "Removing"
+msgstr "Removiendo"
+
+#: ../src/gtk/mod_mgr.c:194 ../ui/xi-menus.glade.h:158
+#: ../ui/xi-menus-popup.gtkbuilder.h:27
+msgid "Remove"
+msgstr "Eliminar"
+
+#: ../src/gtk/mod_mgr.c:195
+msgid "Install these modules?"
+msgstr "¿Instalar estos módulos?"
+
+#: ../src/gtk/mod_mgr.c:196
+msgid "Preparing to install"
+msgstr "Preparando para instalar"
+
+#: ../src/gtk/mod_mgr.c:197
+msgid "Installing"
+msgstr "Instalando"
+
+#: ../src/gtk/mod_mgr.c:198
+msgid "Install"
+msgstr "Instalar"
+
+#: ../src/gtk/mod_mgr.c:199
+msgid "Archive these modules?"
+msgstr "¿Archivar estos módulos?"
+
+#: ../src/gtk/mod_mgr.c:200
+msgid "Preparing to archive"
+msgstr "Preparando para archivar"
+
+#: ../src/gtk/mod_mgr.c:201
+msgid "Archiving"
+msgstr "Archivando"
+
+#: ../src/gtk/mod_mgr.c:202
+msgid "Archive"
+msgstr "Archivar"
+
+#: ../src/gtk/mod_mgr.c:203
+msgid ""
+"Build fast-search index for these\n"
+"modules (may take minutes/module)?"
+msgstr ""
+"¿Construir índice de búsqueda rápida para estos\n"
+"módulos? (Puede demorar varios minutos)"
+
+#: ../src/gtk/mod_mgr.c:204
+msgid "Preparing to index"
+msgstr "Preparando para indexar"
+
+#: ../src/gtk/mod_mgr.c:205
+msgid "Indexing"
+msgstr "Indexando"
+
+#: ../src/gtk/mod_mgr.c:206
+msgid "Index"
+msgstr "Indexar"
+
+#: ../src/gtk/mod_mgr.c:207
+msgid "Delete fast-search index for these modules?"
+msgstr "¿Eliminar índice de búsqueda rápida para estos módulos?"
+
+#: ../src/gtk/mod_mgr.c:208
+msgid "Preparing to delete index"
+msgstr "Preparando para eliminar índice"
+
+#: ../src/gtk/mod_mgr.c:209
+msgid "Deleting index"
+msgstr "Eliminando índice"
+
+#: ../src/gtk/mod_mgr.c:210
+msgid "Deletion"
+msgstr "Eliminación"
+
+#: ../src/gtk/mod_mgr.c:311
+msgid "The module has no About information."
+msgstr "Este módulo no tiene información Acerca De."
+
+#: ../src/gtk/mod_mgr.c:533
+msgid "Module Name"
+msgstr "Nombre del módulo"
+
+#: ../src/gtk/mod_mgr.c:562
+msgid "A checkmark means this module is already installed"
+msgstr "La marca significa que el módulo ya está instalado"
+
+#: ../src/gtk/mod_mgr.c:589
+msgid "Click the box to work on this module"
+msgstr "Haga clic en la caja para trabajar en este módulo"
+
+#: ../src/gtk/mod_mgr.c:590
+msgid "Click the box to select this module for install/update"
+msgstr ""
+"Haga clic en la caja para seleccionar este módulo para instalación/"
+"actualización"
+
+#: ../src/gtk/mod_mgr.c:608
+msgid "Installed"
+msgstr "Instalado"
+
+#: ../src/gtk/mod_mgr.c:625
+msgid ""
+"The index icon means you have built an optimized ('lucene') index for this "
+"module for fast searching (see the Maintenance pane for this function)"
+msgstr ""
+"Un icono de índice significa que tiene un índice optimizado ('lucene') para "
+"este módulo para búsqueda rápida (vea el panel de Mantenimiento para esta "
+"función)"
+
+#: ../src/gtk/mod_mgr.c:649
+msgid ""
+"The lock icon means this module is encrypted, and requires that you purchase "
+"an unlock key from the content owner"
+msgstr ""
+"El icono de cerrojo significa que el módulo está encriptado y requiere la "
+"compra de una clave de apertura del propietario del contenido."
+
+#: ../src/gtk/mod_mgr.c:664 ../src/main/biblesync_glue.cc:640
+#: ../ui/gtk2_webedit.ui.h:2 ../ui/gtk_webedit.ui.h:2 ../ui/xi-menus.glade.h:57
+#: ../ui/xi-menus-popup.gtkbuilder.h:35
+msgid "About"
+msgstr "Acerca de"
+
+#: ../src/gtk/mod_mgr.c:688
+msgid ""
+"The refresh icon means the Installed module is older than the newer "
+"Available module: You should update the module"
+msgstr ""
+"El icono de actualización significa que el módulo instalado es de una "
+"versión anterior a la disponible. Debe actualizar el módulo."
+
+#: ../src/gtk/mod_mgr.c:700
+msgid "Available"
+msgstr "Disponible"
+
+#: ../src/gtk/mod_mgr.c:709
+msgid "Size"
+msgstr "Tamaño"
+
+#: ../src/gtk/mod_mgr.c:718
+msgid "Description"
+msgstr "Descripción"
+
+#: ../src/gtk/mod_mgr.c:872
+#, c-format
+msgid ""
+"`mkdir %s' failed:\n"
+"%s."
+msgstr ""
+"Falló `mkdir %s`:\n"
+"%s."
+
+#: ../src/gtk/mod_mgr.c:906
+msgid " archived in: \n"
+msgstr " archivado en: \n"
+
+#: ../src/gtk/mod_mgr.c:1012
+#, c-format
+msgid "%s failed"
+msgstr "Fallaron %s"
+
+#: ../src/gtk/mod_mgr.c:1015 ../src/gtk/mod_mgr.c:1781
+msgid "Finished"
+msgstr "Terminado"
+
+#: ../src/gtk/mod_mgr.c:1188 ../src/gtk/mod_mgr.c:1190
+#: ../src/gtk/mod_mgr.c:1300 ../src/gtk/mod_mgr.c:1333
+#: ../src/gtk/mod_mgr.c:1335 ../src/gtk/utilities.c:429
+#: ../src/gtk/utilities.c:492 ../src/gtk/utilities.c:494
+#: ../src/gtk/utilities.c:985 ../src/main/sidebar.cc:807
+#: ../src/main/sidebar.cc:878 ../src/main/sidebar.cc:880
+msgid "Unknown"
+msgstr "Desconocido"
+
+#: ../src/gtk/mod_mgr.c:1511
+#, c-format
+msgid ""
+"Repository:\n"
+"%s"
+msgstr ""
+"Repositorio:\n"
+"%s"
+
+#: ../src/gtk/mod_mgr.c:1524
+msgid ""
+"Categorized by\n"
+"Module Type"
+msgstr ""
+"Categorizado por \n"
+"Tipo de módulo"
+
+#: ../src/gtk/mod_mgr.c:1529 ../src/gtk/utilities.c:571
+#: ../src/main/sidebar.cc:959 ../src/main/sidebar.cc:961
+msgid "Biblical Texts"
+msgstr "Textos Bíblicos"
+
+#: ../src/gtk/mod_mgr.c:1533 ../src/gtk/utilities.c:577
+#: ../src/main/sidebar.cc:666 ../src/main/sidebar.cc:984
+#: ../src/main/sidebar.cc:986
+msgid "Commentaries"
+msgstr "Comentarios"
+
+#: ../src/gtk/mod_mgr.c:1537 ../src/gtk/utilities.c:584
+#: ../src/main/sidebar.cc:993 ../src/main/sidebar.cc:995
+msgid "Dictionaries"
+msgstr "Diccionarios"
+
+#: ../src/gtk/mod_mgr.c:1541 ../src/gtk/utilities.c:590
+#: ../src/main/sidebar.cc:1002 ../src/main/sidebar.cc:1004
+msgid "Glossaries"
+msgstr "Glosarios"
+
+#: ../src/gtk/mod_mgr.c:1545 ../src/gtk/utilities.c:597
+#: ../src/main/sidebar.cc:1011 ../src/main/sidebar.cc:1013
+msgid "Daily Devotionals"
+msgstr "Devocionales diarios"
+
+#: ../src/gtk/mod_mgr.c:1550 ../src/gtk/utilities.c:603
+#: ../src/main/sidebar.cc:674 ../src/main/sidebar.cc:1020
+#: ../src/main/sidebar.cc:1022
+msgid "General Books"
+msgstr "Libros generales"
+
+#: ../src/gtk/mod_mgr.c:1562 ../src/gtk/utilities.c:621
+#: ../src/main/sidebar.cc:1047 ../src/main/sidebar.cc:1049
+msgid "Cult/Unorthodox"
+msgstr "Cultos/No ortodoxos"
+
+#: ../src/gtk/mod_mgr.c:1571
+msgid ""
+"Categorized by\n"
+"Availability"
+msgstr ""
+"Categorizado por \n"
+"Disponibilidad"
+
+#: ../src/gtk/mod_mgr.c:1575
+msgid "Updates"
+msgstr "Actualizaciones"
+
+#: ../src/gtk/mod_mgr.c:1580
+msgid "Uninstalled"
+msgstr "Desinstalados"
+
+#: ../src/gtk/mod_mgr.c:1585 ../src/gtk/sidebar.c:594
+#: ../src/gtk/utilities.c:629 ../src/main/prayerlists.cc:233
+#: ../src/main/sidebar.cc:1057 ../src/main/sidebar.cc:1059
+msgid "Prayer List/Journal"
+msgstr "Lista de oración/Diario"
+
+#: ../src/gtk/mod_mgr.c:1764
+msgid "Refreshing from remote source"
+msgstr "Actualizando desde fuente remota"
+
+#: ../src/gtk/mod_mgr.c:1776
+msgid "Remote source not found"
+msgstr "Fuente remota no encontrada"
+
+#: ../src/gtk/mod_mgr.c:1847
+msgid "Configure"
+msgstr "Configurar"
+
+#: ../src/gtk/mod_mgr.c:1876
+msgid "Type"
+msgstr "Tipo"
+
+#: ../src/gtk/mod_mgr.c:1883
+msgid "Caption"
+msgstr "Leyenda"
+
+#: ../src/gtk/mod_mgr.c:1890
+msgid "Source"
+msgstr "Fuente"
+
+#: ../src/gtk/mod_mgr.c:1897
+msgid "Directory"
+msgstr "Directorio"
+
+#: ../src/gtk/mod_mgr.c:1905
+msgid "User"
+msgstr "Usuario"
+
+#: ../src/gtk/mod_mgr.c:1912
+msgid "Password"
+msgstr "Contraseña"
+
+#: ../src/gtk/mod_mgr.c:1919
+msgid "UID"
+msgstr "UID"
+
+#: ../src/gtk/mod_mgr.c:1934
+msgid "Module Sources"
+msgstr "Fuentes de módulos"
+
+#: ../src/gtk/mod_mgr.c:1937
+msgid "Add/Remove"
+msgstr "Añadir/Quitar"
+
+#: ../src/gtk/mod_mgr.c:1940
+msgid "Choose"
+msgstr "Elegir"
+
+#: ../src/gtk/mod_mgr.c:1943 ../src/gtk/preferences_dialog.c:2187
+#: ../src/gtk/sidebar.c:1512 ../src/gtk/sidebar.c:1558
+msgid "Modules"
+msgstr "Módulos"
+
+#: ../src/gtk/mod_mgr.c:1945
+msgid "Install/Update"
+msgstr "Instalar/Actualizar"
+
+#: ../src/gtk/mod_mgr.c:1948
+msgid "Maintenance"
+msgstr "Mantenimiento"
+
+#: ../src/gtk/mod_mgr.c:2164
+msgid "Please Refresh"
+msgstr "Por favor actualize"
+
+#: ../src/gtk/mod_mgr.c:2165
+msgid "Your module list is not up to date!"
+msgstr "¡La lista de módulos no está actualizada!"
+
+#. Zero Bibles is just not workable in Xiphos.
+#: ../src/gtk/mod_mgr.c:2482
+msgid ""
+"You have uninstalled your last Bible.\n"
+"Xiphos requires at least one."
+msgstr ""
+"Ha desinstalado la última Biblia.\n"
+"Xiphos requiere de por lo menos una."
+
+#: ../src/gtk/mod_mgr.c:2488
+msgid ""
+"There are still no Bibles installed.\n"
+"Xiphos cannot continue without one."
+msgstr ""
+"Aun no hay Biblias instaladas.\n"
+"Xiphos no puede continuar sin una."
+
+#: ../src/gtk/mod_mgr.c:2613
+#, c-format
+msgid ""
+"%s obsoletes %s.\n"
+"Would you like to delete %s?\n"
+"Beware: This cannot be undone."
+msgstr ""
+
+#: ../src/gtk/mod_mgr.c:2679
+msgid "No obsolete modules were found."
+msgstr ""
+
+#: ../src/gtk/mod_mgr.c:2701
+msgid "Standard remote sources have been loaded."
+msgstr "Las fuentes remotas estándar fueron cargadas."
+
+#: ../src/gtk/mod_mgr.c:2710
+msgid "Could not load standard sources from CrossWire."
+msgstr "No se pudieron cargar las fuentes estándar de Crosswire."
+
+#: ../src/gtk/mod_mgr.c:2861 ../src/gtk/mod_mgr.c:3117
+msgid "Remove the selected source"
+msgstr "Eliminar la fuente seleccionada"
+
+#: ../src/gtk/mod_mgr.c:2927
+msgid "Enter a remote source"
+msgstr "Introducir una fuente remota"
+
+#: ../src/gtk/mod_mgr.c:2936
+msgid "Caption:"
+msgstr "Leyenda:"
+
+#: ../src/gtk/mod_mgr.c:2937
+msgid "Type:"
+msgstr "Tipo:"
+
+#: ../src/gtk/mod_mgr.c:2938
+msgid "Host:"
+msgstr "Anfitrión:"
+
+#: ../src/gtk/mod_mgr.c:2939
+msgid "Directory:"
+msgstr "Directorio:"
+
+#: ../src/gtk/mod_mgr.c:2940
+msgid "User (optional):"
+msgstr "Usuario (opcional):"
+
+#: ../src/gtk/mod_mgr.c:2941
+msgid "Password (optional):"
+msgstr "Contraseña (opcional):"
+
+#. this can happen at most once
+#: ../src/gtk/mod_mgr.c:2967
+msgid "A source by that name already exists."
+msgstr "Ya existe una fuente con ese nombre."
+
+#: ../src/gtk/mod_mgr.c:3114
+msgid "Delete a remote source"
+msgstr "Eliminar una fuente remota"
+
+#: ../src/gtk/mod_mgr.c:3633
+msgid "[no module]"
+msgstr "[ningún módulo]"
+
+#: ../src/gtk/navbar_book.c:360 ../src/gtk/navbar_book_dialog.c:304
+msgid "Go outward, to the section containing this one"
+msgstr "Ir afuera, a la sección que contiene a ésta"
+
+#: ../src/gtk/navbar_book.c:384 ../src/gtk/navbar_book_dialog.c:330
+msgid "Go to previous item"
+msgstr "Ir al elemento anterior"
+
+#: ../src/gtk/navbar_book.c:407 ../src/gtk/navbar_book_dialog.c:354
+msgid "Go to next item"
+msgstr "Ir al elemento siguiente"
+
+#: ../src/gtk/navbar_book.c:431 ../src/gtk/navbar_book_dialog.c:378
+msgid "Go inward, to the first subsection"
+msgstr "Ir adentro, a la primera subsección"
+
+#: ../src/gtk/navbar_versekey_dialog.c:910
+#: ../src/gtk/navbar_versekey_editor.c:939
+#: ../src/gtk/navbar_versekey_parallel.c:859
+msgid "Synchronize this window's scrolling with the main window"
+msgstr "Sincronizar el desplazamiento de esta ventana con la ventana principal"
+
+#: ../src/gtk/parallel_dialog.c:326 ../src/gtk/preferences_dialog.c:2194
+msgid "Parallel"
+msgstr "Paralelo"
+
+#: ../src/gtk/parallel_view.c:112
+msgid "Detach/Attach"
+msgstr "Separar/Unir"
+
+#: ../src/gtk/parallel_view.c:117 ../ui/xi-menus.glade.h:66
+#: ../ui/xi-menus-popup.gtkbuilder.h:43
+msgid "Module Options"
+msgstr "Opciones de módulo"
+
+#: ../src/gtk/parallel_view.c:216 ../src/gtk/sidebar.c:578
+#: ../src/gtk/sidebar.c:583 ../src/gtk/tabbed_browser.c:240
+#: ../src/main/sidebar.cc:638 ../src/main/sidebar.cc:967
+#: ../src/main/sidebar.cc:968 ../src/main/sidebar.cc:969
+msgid "Parallel View"
+msgstr "Vista paralela"
+
+#: ../src/gtk/preferences_dialog.c:868
+msgid "BibleSync session passphrase"
+msgstr "Contraseña de la sesión BibleSync"
+
+#: ../src/gtk/preferences_dialog.c:870
+msgid "Phrase:"
+msgstr "Contraseña:"
+
+#. mode selection failed? probably dead interface
+#: ../src/gtk/preferences_dialog.c:942
+msgid ""
+"Mode selection failed.\n"
+"Set \"Debug\" and try again to see why."
+msgstr ""
+"Falló la selección de modo.\n"
+"Establezca \"Debug\" en inténtelo de nuevo para descubrir por qué."
+
+#: ../src/gtk/preferences_dialog.c:994
+msgid "Mode selection failed.\n"
+msgstr "Falló la selección de modo.\n"
+
+#: ../src/gtk/preferences_dialog.c:997
+#, c-format
+msgid "BibleSync: %s (passphrase \"%s\")."
+msgstr "BibleSync: %s (contraseña: \"%s\")."
+
+#: ../src/gtk/preferences_dialog.c:999
+msgid "Disabled"
+msgstr "Deshabilitado"
+
+#: ../src/gtk/preferences_dialog.c:1001 ../src/main/xml.c:96
+msgid "Personal"
+msgstr "Personal"
+
+#: ../src/gtk/preferences_dialog.c:1003
+msgid "Speaker"
+msgstr "Orador"
+
+#: ../src/gtk/preferences_dialog.c:1004
+msgid "Audience"
+msgstr "Audiencia"
+
+#: ../src/gtk/preferences_dialog.c:1719 ../src/gtk/preferences_dialog.c:1753
+#: ../src/gtk/preferences_dialog.c:1786 ../src/gtk/preferences_dialog.c:1818
+#: ../src/gtk/preferences_dialog.c:1849 ../src/gtk/preferences_dialog.c:1880
+#: ../src/gtk/preferences_dialog.c:1911 ../src/gtk/preferences_dialog.c:1943
+#: ../src/gtk/preferences_dialog.c:1976 ../src/gtk/preferences_dialog.c:2027
+#: ../src/gtk/preferences_dialog.c:2520
+msgid "-- Select --"
+msgstr "-- Seleccionar --"
+
+#: ../src/gtk/preferences_dialog.c:1990
+msgid "Locale will take effect after restart."
+msgstr "Los cambios de idioma tendrán efecto al reiniciar."
+
+#: ../src/gtk/preferences_dialog.c:2060 ../ui/prefs.glade.h:1
+#: ../ui/prefs.gtkbuilder.h:13
+msgid "Preferences"
+msgstr "Preferencias"
+
+#: ../src/gtk/preferences_dialog.c:2167
+msgid "General"
+msgstr "General"
+
+#: ../src/gtk/preferences_dialog.c:2170
+msgid "Options"
+msgstr "Opciones"
+
+#: ../src/gtk/preferences_dialog.c:2173 ../ui/prefs.glade.h:92
+#: ../ui/prefs.gtkbuilder.h:96
+msgid "BibleSync"
+msgstr "BibleSync"
+
+#: ../src/gtk/preferences_dialog.c:2177
+msgid "Fonts"
+msgstr "Tipografías"
+
+#: ../src/gtk/preferences_dialog.c:2180
+msgid "Color"
+msgstr "Color"
+
+#: ../src/gtk/preferences_dialog.c:2183
+msgid "Sizes and Faces"
+msgstr "Tipos y tamaños"
+
+#: ../src/gtk/preferences_dialog.c:2197
+msgid "Special"
+msgstr "Especial"
+
+#: ../src/gtk/preferences_dialog.c:2901 ../src/gtk/search_dialog.c:519
+msgid "Clear List?"
+msgstr "¿Limpiar lista?"
+
+#: ../src/gtk/preferences_dialog.c:2902 ../src/gtk/search_dialog.c:520
+msgid "Are you sure you want to clear the module list?"
+msgstr "¿Desea limpiar la lista de módulos?"
+
+#: ../src/gtk/preferences_dialog.c:2953 ../src/main/search_dialog.cc:692
+msgid "Remove Module?"
+msgstr "¿Eliminar módulo?"
+
+#: ../src/gtk/preferences_dialog.c:2954 ../src/main/search_dialog.cc:693
+msgid "Are you sure you want to remove the selected module?"
+msgstr "¿Desea eliminar el módulo seleccionado?"
+
+#: ../src/gtk/search_dialog.c:62 ../src/main/search_dialog.cc:52
+#: ../src/main/search_sidebar.cc:51
+msgid "Searching the "
+msgstr "Buscando el "
+
+#: ../src/gtk/search_dialog.c:63 ../src/main/search_dialog.cc:53
+#: ../src/main/search_sidebar.cc:52
+msgid " Module"
+msgstr " Módulo"
+
+#: ../src/gtk/search_dialog.c:64 ../src/main/search_dialog.cc:54
+#: ../src/main/search_sidebar.cc:53
+msgid "found in "
+msgstr "encontrado en "
+
+#: ../src/gtk/search_dialog.c:483
+#, c-format
+msgid "New List %s"
+msgstr "Nueva lista %s"
+
+#: ../src/gtk/search_dialog.c:616
+#, fuzzy
+msgid "[New Range]"
+msgstr "Botón de Nuevo rango"
+
+#: ../src/gtk/search_dialog.c:707
+msgid "Delete list?"
+msgstr "¿Borrar lista?"
+
+#: ../src/gtk/search_dialog.c:708
+msgid "Are you sure you want to delete:"
+msgstr "¿Está seguro de querer borrar:"
+
+#. *****************************************************************************
+#. * Name
+#. *   on_lucene_intro_clicked
+#. *
+#. * Synopsis
+#. *   #include "gui/search_dialog.h"
+#. *
+#. *   void on_lucene_intro_clicked(GtkToggleButton *button,
+#. *				  gpointer user_data)
+#. *
+#. * Description
+#. *
+#. *
+#. * Return value
+#. *   void
+#.
+#: ../src/gtk/search_dialog.c:837
+msgid ""
+"<b>Syntax overview for optimized \"lucene\" searches</b>\n"
+"Search for verses that contain...\n"
+"\n"
+"loved one\n"
+"\t \"loved\" or \"one\"\n"
+"\tThis is the same as searching for loved OR one\n"
+"\"loved one\"\n"
+"\tThe phrase \"loved one\"\n"
+"love*\n"
+"\tA word starting with \"love\"\n"
+"\t(love OR loves OR loved OR etc...)\n"
+"loved AND one\n"
+"\tThe word \"loved\" and the word \"one\"\n"
+"\t&amp;&amp; can be used in place of AND\n"
+"+loved one\n"
+"\tVerses that <b>must</b> contain \"loved\" and <b>may</b> contain \"one\"\n"
+"loved NOT one\n"
+"\t\"loved\" but not \"one\"\n"
+"(loved one) AND God\n"
+"\t\"loved\" or \"one\" and \"God\"\n"
+"lemma:G2316\n"
+"\tSearch for the Strong's Greek (\"G\") word number 2316.\n"
+"\tAlso, select Strong's display on the <i>Attribute Search</i> tab.\n"
+"\n"
+"For complete details, search the web for \"lucene search syntax\"."
+msgstr ""
+"<b>Búsquedas optimizadas \"lucene\"</b>\n"
+"Buscar versículos que contengan...\n"
+"\n"
+"el amado\n"
+"\t \"el\" o \"amado\"\n"
+"\tEsto equivale a buscar el OR amado\n"
+"\"el amado\"\n"
+"\tla frase literal \"el amado\"\n"
+"ama*\n"
+"\tToda palabra que empiece con \"ama\"\n"
+"\t(amar OR amado OR amante OR etc...)\n"
+"el AND amado\n"
+"\tLa palabra \"el\" y la palabra \"amado\"\n"
+"\tpuede utilizar &amp;&amp; en lugar de AND\n"
+"el +amado\n"
+"\tVersículos que <b>deben</b> contener \"amado\" y <b>podrían</b> contener "
+"\"el\"\n"
+"el NOT amado\n"
+"\tVersículos que contengan \"el\" pero no \"amado\"\n"
+"(el amado) AND Dios\n"
+"\t\"el\" o \"amado\" y \"Dios\"\n"
+"lemma:G2316\n"
+"\tBuscar la palabra número 2316 del Griego de Strong (\"G\").\n"
+"\tAdemás, selecciona la visualización de Strong en la pestaña de "
+"<i>Atributos de búsqueda</i>.\n"
+"\n"
+"Para información más detallada, busque en Internet \"sintaxis de búsqueda "
+"lucene\"."
+
+#. *****************************************************************************
+#. * Name
+#. *   on_attributes_intro_clicked
+#. *
+#. * Synopsis
+#. *   #include "gui/search_dialog.h"
+#. *
+#. *   void on_attributes_intro_clicked(GtkToggleButton *button,
+#. *				  gpointer user_data)
+#. *
+#. * Description
+#. *
+#. *
+#. * Return value
+#. *   void
+#.
+#: ../src/gtk/search_dialog.c:895
+msgid ""
+"<b>Attribute-based searches</b>\n"
+"Searches for content contained in markup outside the main text. Attributes "
+"are footnotes, Strong's numbers, and morphological symbols.\n"
+"\n"
+"Be aware that most such searches can now be done faster via optimized "
+"\"lucene\" searches using keyword qualifiers.\n"
+"\n"
+"To use attribute searches, you must select the appropriate button on the "
+"<i>Attribute Search</i> tab.\n"
+"* Footnote text is searched just like regular text.\n"
+"* Strong's words are specified as a prefix letter H or G (Hebrew or Greek) "
+"and the numeric word identifier, e.g. G2316 to find \"θεός\" (\"God\").\n"
+"* Morphological tags are identified literally, e.g. N-ASF for \"noun, "
+"accusative singular feminine\" -- see the Robinson module for details."
+msgstr ""
+"<b>Búsquedas basadas en atributos</b>\n"
+"Realiza búsquedas en el contenido fuera del texto principal. Se conoce como "
+"atributos a: notas al pie de página, números de Strong, símbolos "
+"morfológicos.\n"
+"\n"
+"Tenga en cuenta que la mayoría de este tipo de búsquedas pueden realizarse a "
+"través de calificativos de palabra clave en búsquedas optimizadas "
+"\"lucene\".\n"
+"\n"
+"Para realizar búsquedas de atributos, se debe seleccionar el botón "
+"correspondiente en la pestaña de <i>Búsqueda de atributos</i>.\n"
+"* Las búsquedas en el texto al pie de página se realizan como texto normal.\n"
+"* Las palabras de Strong se especifican con la letra H o G (Hebreo o Griego) "
+"y el identificador numérico de la palabra. Por ejemplo, G2316 para encontrar "
+"\"θεός\" (\"Dios\").\n"
+"* Las etiquetas morfológicas se identifican de manera literal, por ejemplo, "
+"N-ASF para \"nombre, acusativo singular femenino\" -- vea el módulo Robinson "
+"para más detalles."
+
+#: ../src/gtk/search_dialog.c:1194
+msgid "Module is neither Bible nor commentary"
+msgstr "El módulo no es Biblia ni comentario"
+
+#: ../src/gtk/search_dialog.c:1212 ../src/gtk/sidebar.c:946
+msgid "BibleSync is not active for transmit."
+msgstr "BibleSync no está activo para transmisiones."
+
+#: ../src/gtk/search_sidebar.c:241
+msgid ""
+"This is an inclusive (\"AND\") search:\n"
+"Find matches showing all words."
+msgstr ""
+"Esta es una búsqueda inclusiva (\"AND\"):\n"
+"Encuentre coincidencias mostrando todas las palabras."
+
+#: ../src/gtk/search_sidebar.c:253
+msgid "_Open Advanced Search"
+msgstr "_Abrir búsqueda avanzada"
+
+#: ../src/gtk/search_sidebar.c:258
+#, fuzzy
+msgid "Open the separate Advanced Search dialog"
+msgstr "Abrir el diálogo de Búsqueda avanzada."
+
+#: ../src/gtk/search_sidebar.c:274
+msgid "Search Module"
+msgstr "Buscar en el módulo"
+
+#: ../src/gtk/search_sidebar.c:311
+msgid "Search Type"
+msgstr "Tipo de búsqueda"
+
+#: ../src/gtk/search_sidebar.c:324 ../src/main/search_dialog.cc:120
+#: ../ui/search-dialog.glade.h:37 ../ui/search-dialog.gtkbuilder.h:34
+msgid "Optimized (\"Lucene\")"
+msgstr "Optimizado (\"Lucene\")"
+
+#: ../src/gtk/search_sidebar.c:333 ../src/main/search_dialog.cc:114
+#: ../ui/search-dialog.glade.h:41 ../ui/search-dialog.gtkbuilder.h:41
+msgid "Regular expression"
+msgstr "Expresión regular"
+
+#: ../src/gtk/search_sidebar.c:340 ../src/main/search_dialog.cc:116
+#: ../ui/search-dialog.glade.h:43 ../ui/search-dialog.gtkbuilder.h:43
+msgid "Exact phrase"
+msgstr "Frase exacta"
+
+#: ../src/gtk/search_sidebar.c:356
+msgid "Search Options"
+msgstr "Opciones de búsqueda"
+
+#: ../src/gtk/search_sidebar.c:369 ../ui/search-dialog.glade.h:49
+#: ../ui/search-dialog.gtkbuilder.h:49
+msgid "Match case"
+msgstr "Coincidir mayúsculas"
+
+#: ../src/gtk/search_sidebar.c:385
+msgid "Search Scope"
+msgstr "Alcance de búsqueda"
+
+#: ../src/gtk/search_sidebar.c:398
+msgid "No scope"
+msgstr "Sin rango"
+
+#: ../src/gtk/search_sidebar.c:407
+msgid "Use bounds"
+msgstr "Utilizar límites"
+
+#: ../src/gtk/search_sidebar.c:415
+msgid "Last search"
+msgstr "Última búsqueda"
+
+#: ../src/gtk/search_sidebar.c:432
+msgid "Bounds"
+msgstr "Límites"
+
+#: ../src/gtk/search_sidebar.c:447 ../src/gtk/search_sidebar.c:479
+msgid "Lower"
+msgstr "Inferior"
+
+#: ../src/gtk/search_sidebar.c:459 ../src/gtk/search_sidebar.c:486
+msgid "Upper"
+msgstr "Superior"
+
+#: ../src/gtk/sidebar.c:806
+msgid "Open module in editor?"
+msgstr "¿Abrir módulo en el editor?"
+
+#: ../src/gtk/sidebar.c:807
+msgid "If no, it will open for display only."
+msgstr "Si no, se abrirá sólo para visualizar."
+
+#: ../src/gtk/sidebar.c:907
+msgid "Paste verse references"
+msgstr "Pegar referencias de versículos"
+
+#: ../src/gtk/sidebar.c:909
+msgid "List:"
+msgstr "Lista:"
+
+#: ../src/gtk/sidebar.c:1491 ../src/gtk/sidebar.c:1541
+msgid "Search"
+msgstr "Búsqueda"
+
+#: ../src/gtk/sidebar_dialog.c:174 ../src/gtk/sidebar_dialog.c:184
+msgid "Sidebar"
+msgstr "Barra lateral"
+
+#: ../src/gtk/splash.c:403
+msgid "Powered by the SWORD Project"
+msgstr "Gracias al Proyecto SWORD"
+
+#: ../src/gtk/tabbed_browser.c:347
+msgid "Can't create tabs dir."
+msgstr "No se puede crear directorio de pestañas."
+
+#: ../src/gtk/treekey-editor.c:136 ../src/gtk/treekey-editor.c:193
+#: ../src/gtk/treekey-editor.c:291
+msgid "Prayer List/Journal Item"
+msgstr "Elemento de la Lista de oración/Diario"
+
+#: ../src/gtk/treekey-editor.c:137 ../src/gtk/treekey-editor.c:194
+#: ../src/gtk/treekey-editor.c:292
+msgid "New name"
+msgstr "Nuevo nombre"
+
+#: ../src/gtk/treekey-editor.c:252
+msgid "Remove the selected item"
+msgstr "Eliminar el elemento seleccionado"
+
+#: ../src/gtk/utilities.c:80
+msgid "January"
+msgstr "Enero"
+
+#: ../src/gtk/utilities.c:81
+msgid "February"
+msgstr "Febrero"
+
+#: ../src/gtk/utilities.c:82
+msgid "March"
+msgstr "Marzo"
+
+#: ../src/gtk/utilities.c:83
+msgid "April"
+msgstr "Abril"
+
+#: ../src/gtk/utilities.c:84
+msgid "May"
+msgstr "Mayo"
+
+#: ../src/gtk/utilities.c:85
+msgid "June"
+msgstr "Junio"
+
+#: ../src/gtk/utilities.c:86
+msgid "July"
+msgstr "Julio"
+
+#: ../src/gtk/utilities.c:87
+msgid "August"
+msgstr "Agosto"
+
+#: ../src/gtk/utilities.c:88
+msgid "September"
+msgstr "Septiembre"
+
+#: ../src/gtk/utilities.c:89
+msgid "October"
+msgstr "Octubre"
+
+#: ../src/gtk/utilities.c:90
+msgid "November"
+msgstr "Noviembre"
+
+#: ../src/gtk/utilities.c:91
+msgid "December"
+msgstr "Diciembre"
+
+#: ../src/gtk/utilities.c:2021
+msgid ""
+"An image file's size could not be determined.\n"
+"Xiphos cannot resize images to fit window."
+msgstr ""
+"No se puede determinar el tamaño de la imagen.\n"
+"Xiphos no puede ajustar la imagen a la ventana."
+
+#: ../src/main/biblesync_glue.cc:107
+msgid ""
+"Mismatched packet\n"
+"\n"
+msgstr ""
+
+#: ../src/main/biblesync_glue.cc:127
+msgid ""
+"Presence announcement:\n"
+"\n"
+msgstr ""
+
+#: ../src/main/biblesync_glue.cc:137
+msgid ""
+"Navigation packet:\n"
+"\n"
+msgstr ""
+
+#: ../src/main/biblesync_glue.cc:189
+#, fuzzy
+msgid "Unknown module "
+msgstr "[ningún módulo]"
+
+#: ../src/main/biblesync_glue.cc:189
+msgid ""
+".\n"
+"Navigated indirectly using verse list."
+msgstr ""
+
+#: ../src/main/biblesync_glue.cc:271
+msgid ""
+"Chat packet:\n"
+"\n"
+msgstr ""
+
+#: ../src/main/biblesync_glue.cc:278
+msgid ""
+" says:\n"
+"\n"
+msgstr ""
+
+#: ../src/main/biblesync_glue.cc:284
+msgid "ERROR: unknown BibleSync indicator: "
+msgstr ""
+
+#: ../src/main/biblesync_glue.cc:287
+msgid "Other indications are:"
+msgstr ""
+
+#: ../src/main/biblesync_glue.cc:590
+#, fuzzy
+msgid "Check the box to listen to this Speaker"
+msgstr "Haga clic en la caja para trabajar en este módulo"
+
+#: ../src/main/biblesync_glue.cc:603
+#, fuzzy
+msgid "Available Speakers"
+msgstr "Disponible"
+
+#: ../src/main/biblesync_glue.cc:612
+msgid "D/I"
+msgstr ""
+
+#: ../src/main/biblesync_glue.cc:622
+msgid "Last navigation was Direct or Indirect"
+msgstr ""
+
+#: ../src/main/biblesync_glue.cc:631
+#, fuzzy
+msgid "Last Navigation"
+msgstr "Navegación"
+
+#: ../src/main/biblesync_glue.cc:650
+msgid "UUID"
+msgstr ""
+
+#: ../src/main/biblesync_glue.cc:670
+#, fuzzy
+msgid "IP address: "
+msgstr "Dirección"
+
+#: ../src/main/biblesync_glue.cc:670
+msgid ""
+"\n"
+"Application: "
+msgstr ""
+
+#: ../src/main/biblesync_glue.cc:670
+msgid ""
+"\n"
+"Device: "
+msgstr ""
+
+#: ../src/main/biblesync_glue.cc:670
+msgid ""
+"\n"
+"UUID: "
+msgstr ""
+
+#: ../src/main/display.cc:89
+msgid ""
+"<br/><br/><center><i>This module has no content at this point.</i></center>"
+msgstr ""
+
+#: ../src/main/display.cc:258
+#, c-format
+msgid ""
+"Improperly encoded personal annotation label:\n"
+"'%s'"
+msgstr ""
+"Etiqueta de anotación personal codificada de manera incorrecta:\n"
+"'%s'"
+
+#: ../src/main/display.cc:1132 ../src/main/display.cc:1174
+#: ../src/main/display.cc:1254 ../ui/export-dialog.glade.h:14
+#: ../ui/export-dialog.gtkbuilder.h:14
+msgid "Chapter"
+msgstr "Capítulo"
+
+#: ../src/main/main.c:147
+msgid "Xiphos does not understand more than one argument."
+msgstr "Xiphos no puede entender más de un argumento."
+
+#: ../src/main/main.c:258
+msgid "Initiating HTML"
+msgstr "Inicializando HTML"
+
+#: ../src/main/main.c:263
+msgid "Building Interface"
+msgstr "Construyendo interfaz"
+
+#: ../src/main/main.c:266
+msgid "Starting Sword"
+msgstr "Inicializando SWORD"
+
+#: ../src/main/main.c:269
+msgid "Loading Settings"
+msgstr "Cargando preferencias"
+
+#: ../src/main/main.c:272
+msgid "Displaying Xiphos"
+msgstr "Mostrando Xiphos"
+
+#: ../src/main/module_dialogs.cc:186 ../src/main/previewer.cc:90
+msgid "Previewer"
+msgstr "Vista previa"
+
+#: ../src/main/module_dialogs.cc:240 ../src/main/module_dialogs.cc:344
+#: ../src/main/previewer.cc:149
+msgid "Footnote"
+msgstr "Nota al pie"
+
+#: ../src/main/module_dialogs.cc:246 ../src/main/module_dialogs.cc:349
+#: ../src/main/previewer.cc:159
+msgid "Cross Reference"
+msgstr "Referencia cruzada"
+
+#: ../src/main/module_dialogs.cc:252 ../src/main/module_dialogs.cc:266
+#: ../src/main/module_dialogs.cc:354 ../src/main/module_dialogs.cc:366
+#: ../src/main/previewer.cc:164 ../src/main/previewer.cc:184
+msgid "Strongs"
+msgstr "Strongs"
+
+#: ../src/main/module_dialogs.cc:258 ../src/main/module_dialogs.cc:277
+#: ../src/main/module_dialogs.cc:359 ../src/main/module_dialogs.cc:376
+#: ../src/main/previewer.cc:169 ../src/main/previewer.cc:190
+msgid "Morphology"
+msgstr "Morfología"
+
+#: ../src/main/module_dialogs.cc:986 ../src/main/url.cc:516
+msgid "Back to "
+msgstr "Regresar a "
+
+#: ../src/main/parallel_view.cc:79
+msgid "Unknown parallel module: "
+msgstr ""
+
+#: ../src/main/parallel_view.cc:358 ../ui/xi-menus.glade.h:71
+#: ../ui/xi-menus-popup.gtkbuilder.h:48
+msgid "Strong's Numbers"
+msgstr "Números de Strong"
+
+#: ../src/main/parallel_view.cc:367 ../ui/search-dialog.glade.h:102
+#: ../ui/search-dialog.gtkbuilder.h:101 ../ui/xi-menus.glade.h:74
+#: ../ui/xi-menus-popup.gtkbuilder.h:51
+msgid "Footnotes"
+msgstr "Notas al pie"
+
+#: ../src/main/parallel_view.cc:376 ../ui/search-dialog.glade.h:99
+#: ../ui/search-dialog.gtkbuilder.h:98 ../ui/xi-menus.glade.h:73
+#: ../ui/xi-menus-popup.gtkbuilder.h:50
+msgid "Morphological Tags"
+msgstr "Etiquetas morfológicas"
+
+#: ../src/main/parallel_view.cc:385 ../ui/xi-menus.glade.h:79
+#: ../ui/xi-menus-popup.gtkbuilder.h:55
+msgid "Hebrew Vowel Points"
+msgstr "Puntos de vocales hebreas"
+
+#: ../src/main/parallel_view.cc:394 ../ui/xi-menus.glade.h:80
+#: ../ui/xi-menus-popup.gtkbuilder.h:56
+msgid "Hebrew Cantillation"
+msgstr "Cantilena hebrea"
+
+#: ../src/main/parallel_view.cc:403 ../ui/xi-menus.glade.h:78
+#: ../ui/xi-menus-popup.gtkbuilder.h:54
+msgid "Greek Accents"
+msgstr "Acentos griegos"
+
+#: ../src/main/parallel_view.cc:412 ../ui/xi-menus.glade.h:75
+#: ../ui/xi-menus-popup.gtkbuilder.h:52
+msgid "Cross-references"
+msgstr "Referencias cruzadas"
+
+#: ../src/main/parallel_view.cc:421 ../ui/xi-menus.glade.h:72
+#: ../ui/xi-menus-popup.gtkbuilder.h:49
+msgid "Lemmas"
+msgstr "Lemas"
+
+#: ../src/main/parallel_view.cc:430 ../ui/xi-menus.glade.h:68
+#: ../ui/xi-menus-popup.gtkbuilder.h:45
+msgid "Headings"
+msgstr "Encabezados"
+
+#: ../src/main/parallel_view.cc:440 ../ui/xi-menus.glade.h:69
+#: ../ui/xi-menus-popup.gtkbuilder.h:46
+#, fuzzy
+msgid "Italic Headings"
+msgstr "Encabezados"
+
+#: ../src/main/parallel_view.cc:450 ../src/main/parallel_view.cc:539
+#: ../ui/xi-menus.glade.h:89 ../ui/xi-menus-popup.gtkbuilder.h:65
+msgid "Morpheme Segmentation"
+msgstr "Segmentación del morfema"
+
+#: ../src/main/parallel_view.cc:459 ../ui/xi-menus.glade.h:70
+#: ../ui/xi-menus-popup.gtkbuilder.h:47
+msgid "Words of Christ in Red"
+msgstr "Palabras de Cristo en rojo"
+
+#: ../src/main/parallel_view.cc:468 ../ui/xi-menus.glade.h:81
+#: ../ui/xi-menus-popup.gtkbuilder.h:57
+msgid "Transliteration"
+msgstr "Transliteración"
+
+#: ../src/main/parallel_view.cc:477
+msgid "Textual Variants"
+msgstr "Variantes textuales"
+
+#: ../src/main/parallel_view.cc:485 ../ui/xi-menus.glade.h:83
+#: ../ui/xi-menus-popup.gtkbuilder.h:59
+msgid "Primary Reading"
+msgstr "Lectura primaria"
+
+#: ../src/main/parallel_view.cc:494 ../ui/xi-menus.glade.h:84
+#: ../ui/xi-menus-popup.gtkbuilder.h:60
+msgid "Secondary Reading"
+msgstr "Lectura secundaria"
+
+#: ../src/main/parallel_view.cc:503 ../ui/xi-menus.glade.h:85
+#: ../ui/xi-menus-popup.gtkbuilder.h:61
+msgid "All Readings"
+msgstr "Todas las lecturas"
+
+#: ../src/main/parallel_view.cc:512 ../ui/xi-menus.glade.h:86
+#: ../ui/xi-menus-popup.gtkbuilder.h:62
+#, fuzzy
+msgid "Transliterated Forms"
+msgstr "Transliteración"
+
+#: ../src/main/parallel_view.cc:521 ../ui/xi-menus.glade.h:87
+#: ../ui/xi-menus-popup.gtkbuilder.h:63
+msgid "Enumerations"
+msgstr ""
+
+#: ../src/main/parallel_view.cc:530 ../ui/xi-menus.glade.h:88
+#: ../ui/xi-menus-popup.gtkbuilder.h:64
+#, fuzzy
+msgid "Glosses"
+msgstr "Glosarios"
+
+#: ../src/main/parallel_view.cc:727
+msgid "view context"
+msgstr "ver contexto"
+
+#: ../src/main/parallel_view.cc:964
+#, fuzzy
+msgid "Failed to find 1st parallel module for display control."
+msgstr "Si no, se abrirá sólo para visualizar."
+
+#: ../src/main/prayerlists.cc:112
+msgid "Growth"
+msgstr "Crecimiento"
+
+#: ../src/main/prayerlists.cc:113
+msgid "<b>For Growth</b><br/>"
+msgstr "<b>Para crecimiento</b><br/>"
+
+#: ../src/main/prayerlists.cc:114 ../src/main/prayerlists.cc:368
+msgid "Salvation"
+msgstr "Salvación"
+
+#: ../src/main/prayerlists.cc:115
+msgid "<b>For Salvation</b><br/>"
+msgstr "<b>Para salvación</b><br/>"
+
+#: ../src/main/prayerlists.cc:116 ../src/main/prayerlists.cc:372
+msgid "Health"
+msgstr "Salud"
+
+#: ../src/main/prayerlists.cc:117
+msgid "<b>For Health</b><br/>"
+msgstr "<b>Para salud</b><br/>"
+
+#: ../src/main/prayerlists.cc:118
+msgid "Misc"
+msgstr "Misc"
+
+#: ../src/main/prayerlists.cc:119
+msgid "<b>Miscellaneous</b><br/>"
+msgstr "<b>Misceláneo</b><br/>"
+
+#: ../src/main/prayerlists.cc:127
+msgid "Point x"
+msgstr "Punto x"
+
+#: ../src/main/prayerlists.cc:128
+msgid "<b>(x)</b><br/>"
+msgstr "<b>(x)</b><br/>"
+
+#: ../src/main/prayerlists.cc:129
+msgid "Point y"
+msgstr "Punto y"
+
+#: ../src/main/prayerlists.cc:130
+msgid "<b>(y)</b><br/>"
+msgstr "<b>(y)</b><br/>"
+
+#: ../src/main/prayerlists.cc:131
+msgid "Point z"
+msgstr "Punto z"
+
+#: ../src/main/prayerlists.cc:132
+msgid "<b>(z)</b><br/>"
+msgstr "<b>(z)</b><br/>"
+
+#: ../src/main/prayerlists.cc:140
+msgid "Minor Topic 1"
+msgstr "Tópico Menor 1"
+
+#: ../src/main/prayerlists.cc:141
+msgid "<b>Subtopic 1</b><br/>"
+msgstr "<b>Subtópico 1</b><br/>"
+
+#: ../src/main/prayerlists.cc:143
+msgid "Minor Topic 2"
+msgstr "Tópico Menor 2"
+
+#: ../src/main/prayerlists.cc:144
+msgid "<b>Subtopic 2</b><br/>"
+msgstr "<b>Subtópico 2</b><br/>"
+
+#: ../src/main/prayerlists.cc:146
+msgid "Minor Topic 3"
+msgstr "Tópico Menor 3"
+
+#: ../src/main/prayerlists.cc:147
+msgid "<b>Subtopic 3</b><br/>"
+msgstr "<b>Subtópico 3</b><br/>"
+
+#: ../src/main/prayerlists.cc:149
+msgid "Minor Topic 4"
+msgstr "Tópico Menor 4"
+
+#: ../src/main/prayerlists.cc:150
+msgid "<b>Subtopic 4</b><br/>"
+msgstr "<b>Subtópico 4</b><br/>"
+
+#: ../src/main/prayerlists.cc:234
+msgid "Name for new prayer list or journal"
+msgstr "Nombre de la nueva lista de oración o diario"
+
+#: ../src/main/prayerlists.cc:262
+msgid "Xiphos finds that prayer list already."
+msgstr "Xiphos ya encontró esa lista de oración."
+
+#. this one matters.
+#: ../src/main/prayerlists.cc:274
+#, c-format
+msgid ""
+"Xiphos cannot create module's path:\n"
+"%s"
+msgstr ""
+"Xiphos no puede crear la ruta del módulo:\n"
+"%s"
+
+#: ../src/main/prayerlists.cc:313
+msgid "A basic prayer list. \\par\\par Module created by Xiphos."
+msgstr "Una lista de oración básica. \\par\\par Módulo creado por Xiphos."
+
+#: ../src/main/prayerlists.cc:314
+msgid "BasicPrayerList"
+msgstr "ListaDeOraciónBásica"
+
+#: ../src/main/prayerlists.cc:328
+msgid "MyPrayerList"
+msgstr "MiListaDeOración"
+
+#: ../src/main/prayerlists.cc:329
+msgid ""
+"<b>People:</b><br/>Bob<br/>Sam<br/>Sue<br/><br/><b>Church:</b><br/>pews<br/"
+">fellowship<br/>Bibles for missionaries<br/><br/><br/>"
+msgstr ""
+"<b>Gente:</b><br/>Luis<br/>Juan<br/>Sara<br/><br/><b>Iglesia:</b><br/"
+">sillas<br/>comunión<br/>Biblias para los misioneros<br/><br/><br/>"
+
+#: ../src/main/prayerlists.cc:353
+msgid "A subject-based prayer list. \\par\\par Module created by Xiphos."
+msgstr ""
+"Una lista de oración basada en los sujetos. \\par\\par Módulo creado por "
+"Xiphos."
+
+#: ../src/main/prayerlists.cc:354
+msgid "SubjectPrayerList"
+msgstr "ListaDeOraciónPorTemas"
+
+#: ../src/main/prayerlists.cc:369
+msgid "Bob<br/>Sam<br/>Sue<br/>John<br/>"
+msgstr "Luis<br/>Juan<br/>Sara<br/>Daniel<br/>"
+
+#: ../src/main/prayerlists.cc:370
+msgid "Spiritual Growth"
+msgstr "Crecimiento espiritual"
+
+#: ../src/main/prayerlists.cc:371
+msgid "Mike<br/>Steve<br/>"
+msgstr "Miguel<br/>Roberto<br/>"
+
+#: ../src/main/prayerlists.cc:373
+msgid "Sue<br/>John<br/>"
+msgstr "Sara<br/>Juan<br/>"
+
+#: ../src/main/prayerlists.cc:397
+msgid "A monthly prayer list. \\par\\par Module created by Xiphos."
+msgstr "Un lista de oración mensual \\par\\par Módulo creado por Xiphos."
+
+#: ../src/main/prayerlists.cc:398
+msgid "MonthlyPrayerList"
+msgstr "ListaDeOraciónMensual"
+
+#: ../src/main/prayerlists.cc:447
+msgid "A daily journal. \\par\\par Module created by Xiphos."
+msgstr "Un diario. \\par\\par Módulo creado por Xiphos."
+
+#: ../src/main/prayerlists.cc:448
+msgid "DailyJournal"
+msgstr "Diario"
+
+#: ../src/main/prayerlists.cc:510
+msgid "An outlined topic (e.g. sermon). \\par\\par Module created by Xiphos."
+msgstr "Esbozo (ej. un sermón). \\par\\par Módulo creado por Xiphos."
+
+#: ../src/main/prayerlists.cc:511
+msgid "OutlinedTopic"
+msgstr "Esbozo"
+
+#: ../src/main/prayerlists.cc:525
+msgid "Major Topic A"
+msgstr "Tópico Mayor A"
+
+#: ../src/main/prayerlists.cc:526
+msgid "<b>Major Topic A</b><br/>"
+msgstr "<b>Tópico Mayor A</b><br/>"
+
+#: ../src/main/prayerlists.cc:528
+msgid "Major Topic B"
+msgstr "Tópico Mayor B"
+
+#: ../src/main/prayerlists.cc:529
+msgid "<b>Major Topic B</b><br/>"
+msgstr "<b>Tópico Mayor B</b><br/>"
+
+#: ../src/main/prayerlists.cc:531
+msgid "Major Topic C"
+msgstr "Tópico Mayor C"
+
+#: ../src/main/prayerlists.cc:532
+msgid "<b>Major Topic C</b><br/>"
+msgstr "<b>Tópico Mayor C</b><br/>"
+
+#: ../src/main/prayerlists.cc:557
+#, fuzzy
+msgid ""
+"A journal sectioned by Bible book and chapter. \\par\\par Module created by "
+"Xiphos."
+msgstr "Esbozo (ej. un sermón). \\par\\par Módulo creado por Xiphos."
+
+#: ../src/main/prayerlists.cc:558
+#, fuzzy
+msgid "BookChapter"
+msgstr "Capítulo"
+
+#: ../src/main/previewer.cc:154
+msgid "User Annotation"
+msgstr "Anotación del usuario"
+
+#: ../src/main/search_dialog.cc:118 ../ui/search-dialog.glade.h:39
+#: ../ui/search-dialog.gtkbuilder.h:39
+#, fuzzy
+msgid "Multi-word"
+msgstr "Multi-palabra"
+
+#: ../src/main/search_dialog.cc:121
+#, fuzzy
+msgid "Attribute"
+msgstr "Atributos"
+
+#: ../src/main/search_dialog.cc:222
+#, c-format
+msgid "Search result %s: %s"
+msgstr "Resultado de la búsqueda %s: %s"
+
+#: ../src/main/search_dialog.cc:438
+msgid "Delete Range?"
+msgstr "¿Eliminar rango?"
+
+#: ../src/main/search_dialog.cc:439
+msgid "Are you sure you want to delete this range?"
+msgstr "¿Desea eliminar este rango?"
+
+#: ../src/main/search_dialog.cc:652 ../src/main/search_dialog.cc:1069
+#: ../src/main/search_dialog.cc:1072 ../src/main/search_dialog.cc:1092
+#: ../src/main/search_dialog.cc:1095
+msgid "Search: "
+msgstr "Buscar: "
+
+#: ../src/main/search_dialog.cc:1436
+#, c-format
+msgid ""
+"%s:\n"
+"No such module is installed.\n"
+"%s"
+msgstr ""
+"%s:\n"
+"Este módulo no está instalado.\n"
+"%s"
+
+#: ../src/main/search_dialog.cc:1438
+msgid "Please adjust the module list."
+msgstr "Ajuste la lista de módulos."
+
+#: ../src/main/search_dialog.cc:1454
+#, c-format
+msgid "No fast-search index exists for %s.%s%s"
+msgstr "No existe un índice de búsqueda rápida para %s.%s%s"
+
+#: ../src/main/search_dialog.cc:1456
+msgid ""
+"\n"
+"Search on this module is now `multi word'."
+msgstr ""
+"\n"
+"La búsqueda en este módulo es ahora 'multi-palabra'."
+
+#: ../src/main/search_dialog.cc:1457
+msgid ""
+"\n"
+"See the Module Manager, Maintenance pane."
+msgstr ""
+"\n"
+"Vea el panel de Mantenimiento en el Gestor de Módulos."
+
+#: ../src/main/search_dialog.cc:1518
+msgid "Search finished"
+msgstr "Búsqueda finalizada"
+
+#: ../src/main/search_sidebar.cc:88
+msgid "matches"
+msgstr "coincidencias"
+
+#: ../src/main/search_sidebar.cc:203
+msgid "There is no commentary module."
+msgstr "No hay módulo de comentario."
+
+#: ../src/main/settings.c:108
+msgid "$HOME is not set!"
+msgstr "¡$HOME no está definido!"
+
+#: ../src/main/settings.c:145
+#, fuzzy, c-format
+msgid "Xiphos can not create directory "
+msgstr ""
+"Xiphos no puede crear la ruta del módulo:\n"
+"%s"
+
+#: ../src/main/settings.c:159 ../src/main/settings.c:169
+#: ../src/main/settings.c:179
+msgid "can not create "
+msgstr "no se puede crear "
+
+#: ../src/main/settings.c:211
+msgid ""
+"Empty settings file -- backup recovery attempted.\n"
+"Some information may have been lost."
+msgstr ""
+"Archivo de preferencias vacío, se ha intentado recuperar desde una copia de "
+"respaldo.\n"
+"Alguna información puede haberse perdido."
+
+#: ../src/main/settings.c:214
+msgid "Empty settings file -- no backup?!? Information lost!"
+msgstr ""
+"Archivo de preferencias vacío, no se ha encontrado una copia de respaldo y "
+"se ha perdido información."
+
+#: ../src/main/settings.c:241
+msgid ""
+"There are no Bibles installed.\n"
+"Evidently, you declined to install any.\n"
+"\n"
+"Without any Bible modules to display,\n"
+"Xiphos cannot proceed,\n"
+"and will now exit."
+msgstr ""
+"Aun no ha instalado ninguna Biblia.\n"
+"Obviamente, usted ha rechazado instalarla.\n"
+"\n"
+"Sin ningún módulo bíblico que mostrar,\n"
+"Xiphos no puede continuar\n"
+"y se cerrará ahora."
+
+#: ../src/main/settings.c:247
+msgid "Bible module installation complete."
+msgstr "Instalación del módulo Biblia terminada."
+
+#: ../src/main/sidebar.cc:146
+msgid ""
+"Module error: Unusable xref encoding.\n"
+"Please report this, with module & verse"
+msgstr ""
+"Error de módulo: codificación xref no utilizable.\n"
+"Reporte este error, tome nota del módulo y versículo."
+
+#: ../src/main/sidebar.cc:410
+msgid "verse"
+msgstr "versículo"
+
+#: ../src/main/sidebar.cc:470
+msgid "chapter"
+msgstr "capítulo"
+
+#: ../src/main/sword.cc:634
+msgid ""
+"Xiphos's file for language\n"
+"abbreviations is missing."
+msgstr ""
+"El archivo para abreviaturas de lenguaje\n"
+"de Xiphos no se encuentra."
+
+#: ../src/main/sword.cc:640
+msgid ""
+"Xiphos's language abbreviation\n"
+"file cannot be opened."
+msgstr ""
+"El archivo para abreviaturas de lenguaje\n"
+"de Xiphos no se puede abrir."
+
+#: ../src/main/sword.cc:652
+msgid ""
+"Xiphos cannot allocate space\n"
+"for language abbreviations."
+msgstr ""
+"Xiphos no puede hacer espacio\n"
+"para abreviaturas de lenguaje."
+
+#: ../src/main/sword.cc:658
+msgid ""
+"Xiphos cannot read the\n"
+"language abbreviation file."
+msgstr ""
+"Xiphos no puede leer el\n"
+"archivo de abreviaturas de lenguaje."
+
+#. either we were given a null sys_locale, or it didn't match anything.
+#: ../src/main/sword.cc:738
+#, c-format
+msgid ""
+"No matching locale found for `%s'.\n"
+"%s"
+msgstr ""
+"No hay idiomas que coincidan con `%s'.\n"
+"%s"
+
+#: ../src/main/sword.cc:740
+msgid "Book names and menus may not be translated."
+msgstr "Nombres de libros y menús pueden no ser traducidos"
+
+#: ../src/main/sword.cc:1095 ../src/main/sword.cc:1273
+#, c-format
+msgid ""
+"Module %s has companion modules:\n"
+"%s.\n"
+"Would you like to open these as well?%s"
+msgstr ""
+"El módulo %s tiene módulos acompañantes:\n"
+"%s.\n"
+"¿Desea abrir estos módulos?%s"
+
+#: ../src/main/sword.cc:1099 ../src/main/sword.cc:1277
+msgid ""
+"\n"
+"\n"
+"The first will open in the main window\n"
+"and others in separate windows."
+msgstr ""
+"\n"
+"\n"
+"El primero se abrirá en la ventana principal\n"
+"y los otros en ventanas separadas."
+
+#: ../src/main/sword.cc:1404
+msgid "Daily devotional was requested, but there are none installed."
+msgstr "Se solicitó un devocional diario, pero no hay ninguno instalado."
+
+#: ../src/main/sword.cc:1623
+msgid ""
+"<b>Locked Module.</b>\n"
+"\n"
+"<u>You are opening a module which requires a <i>key</i>.</u>\n"
+"\n"
+"The module is locked, meaning that the content is encrypted by its "
+"publisher, and you must enter its key in order for the content to become "
+"useful.  This key should have been received by you on the web page which "
+"confirmed your purchase, or perhaps sent via email after purchase.\n"
+"\n"
+"Please enter the key in the dialog."
+msgstr ""
+"<b>Módulo bloqueado.</b>\n"
+"\n"
+"<u>Está abriendo un módulo que requiere una <i>clave</i>.</u>\n"
+"\n"
+"El módulo está bloqueado, lo que significa que ha sido cifrado por quien lo "
+"publica, y se debe introducir la clave para hacer uso del contenido  Esta "
+"clave debió ser recibida al recibir confirmación de la compra del módulo en "
+"la página oficial o por correo electrónico.\n"
+"\n"
+"Introduzca la clave en el diálogo."
+
+#: ../src/main/tab_history.c:302
+msgid "Clear History"
+msgstr "Limpiar historial"
+
+#: ../src/main/tab_history.c:308
+#, fuzzy
+msgid "History ➛ Verse List"
+msgstr "Lista de versículos"
+
+#: ../src/main/url.cc:106
+msgid "URL not found:"
+msgstr "No se encuentra la URL:"
+
+#: ../src/main/url.cc:194
+#, c-format
+msgid "Xiphos could not execute %s"
+msgstr "Xiphos no pudo ejecutar %s"
+
+#: ../src/main/url.cc:202
+msgid "Viewer error:\n"
+msgstr "Error del visualizador:\n"
+
+#: ../src/main/url.cc:273
+#, c-format
+msgid "Show %s in main window"
+msgstr "Mostrar %s en la ventana principal"
+
+#: ../src/main/xml.c:87 ../src/main/xml.c:443 ../src/main/xml.c:574
+#, c-format
+msgid "Document not created successfully. \n"
+msgstr "No se pudo crear el documento exitosamente. \n"
+
+#: ../src/main/xml.c:99
+msgid "What must I do to be saved?"
+msgstr "¿Qué debo hacer para ser salvo?"
+
+#: ../src/main/xml.c:100 ../src/main/xml.c:101
+msgid "Acts 16:31"
+msgstr "Hechos 16:31"
+
+#: ../src/main/xml.c:102 ../src/main/xml.c:103
+msgid "Eph 2:8,9"
+msgstr "Efesios 2:8,9"
+
+#: ../src/main/xml.c:104 ../src/main/xml.c:105
+msgid "Romans 1:16"
+msgstr "Romanos 1:16"
+
+#: ../src/main/xml.c:107
+msgid "What is the Gospel?"
+msgstr "¿Qué es el Evangelio?"
+
+#: ../src/main/xml.c:108 ../src/main/xml.c:109
+msgid "1 Cor 15:1-4"
+msgstr "1 Cor 15:1-4"
+
+#: ../src/main/xml.c:238 ../src/main/xml.c:384 ../src/main/xml.c:1504
+#, c-format
+msgid "Document not parsed successfully. \n"
+msgstr "No se pudo analizar el documento correctamente. \n"
+
+#: ../src/main/xml.c:244 ../src/main/xml.c:390 ../src/main/xml.c:410
+#: ../src/main/xml.c:1061 ../src/main/xml.c:1391 ../src/main/xml.c:1587
+#, c-format
+msgid "empty document \n"
+msgstr "documento vacío \n"
+
+#: ../src/main/xml.c:250
+#, c-format
+msgid "wrong type, root node != SwordBookmarks\n"
+msgstr "tipo equivocado, nodo raíz != SwordBookmarks\n"
+
+#: ../src/main/xml.c:396
+#, c-format
+msgid "wrong type, root node != Copy_Export\n"
+msgstr "tipo equivocado, nodo raíz != Copy_Export\n"
+
+#: ../src/main/xml.c:473
+#, c-format
+msgid "%s<center>%s<br>Chapter %d</center><br>"
+msgstr "%s<center>%s<br>Capítulo %d</center><br>"
+
+#: ../src/main/xml.c:477
+#, c-format
+msgid "<br><center>Chapter %d</center><br>"
+msgstr "<br><center>Capítulo %d</center><br>"
+
+#: ../src/main/xml.c:480
+#, c-format
+msgid ""
+"%s\n"
+"\n"
+"Chapter %d\n"
+"\n"
+msgstr ""
+"%s\n"
+"\n"
+"Capítulo %d\n"
+"\n"
+
+#: ../src/main/xml.c:483
+#, c-format
+msgid ""
+"\n"
+"\n"
+"Chapter %d\n"
+"\n"
+msgstr ""
+"\n"
+"\n"
+"Capítulo %d\n"
+"\n"
+
+#: ../src/main/xml.c:492
+#, c-format
+msgid "%s%s: %s Chapter %d<br><br>"
+msgstr "%s%s: %s Capítulo %d<br><br>"
+
+#: ../src/main/xml.c:495
+#, c-format
+msgid ""
+"%s: %s Chapter %d\n"
+"\n"
+msgstr ""
+"%s: %s Capítulo %d\n"
+"\n"
+
+#: ../src/main/xml.c:503
+#, c-format
+msgid "&nbsp;&nbsp;[%d]"
+msgstr "&nbsp;&nbsp;[%d]"
+
+#: ../src/main/xml.c:506
+#, c-format
+msgid " [%d]"
+msgstr " [%d]"
+
+#: ../src/main/xml.c:515
+#, c-format
+msgid "%s%s (%s %d:%d%s)</body></html>"
+msgstr "%s%s (%s %d:%d%s)</body></html>"
+
+#: ../src/main/xml.c:518
+#, c-format
+msgid "%s(%s %d:%d%s)%s </body></html>"
+msgstr "%s(%s %d:%d%s)%s </body></html>"
+
+#: ../src/main/xml.c:520
+#, c-format
+msgid "%s (%s %d:%d%s)"
+msgstr "%s (%s %d:%d%s)"
+
+#: ../src/main/xml.c:523
+#, c-format
+msgid "(%s %d:%d%s) %s"
+msgstr "(%s %d:%d%s) %s"
+
+#: ../src/main/xml.c:531
+#, c-format
+msgid " %s%s"
+msgstr " %s%s"
+
+#: ../src/main/xml.c:533 ../src/main/xml.c:537
+#, c-format
+msgid "%s(%s %d:%d-%d%s)"
+msgstr "%s(%s %d:%d-%d%s)"
+
+#: ../src/main/xml.c:535
+#, c-format
+msgid "(%s %d:%d-%d%s)<br>"
+msgstr "(%s %d:%d-%d%s)<br>"
+
+#: ../src/main/xml.c:540
+#, c-format
+msgid "(%s %d:%d-%d%s)\n"
+msgstr "(%s %d:%d-%d%s)\n"
+
+#: ../src/main/xml.c:589
+msgid "Old Testament"
+msgstr "Antiguo Testamento"
+
+#: ../src/main/xml.c:591
+msgid "Gen - Mal"
+msgstr "Gén - Mal"
+
+#: ../src/main/xml.c:597
+msgid "New Testament"
+msgstr "Nuevo Testamento"
+
+#: ../src/main/xml.c:599
+msgid "Mat - Rev"
+msgstr "Mat - Apo"
+
+#: ../src/main/xml.c:608
+msgid "Sample Module List"
+msgstr "Lista de módulos de ejemplo"
+
+#: ../src/main/xml.c:1067 ../src/main/xml.c:1397
+#, c-format
+msgid "wrong type, root node != %s\n"
+msgstr "tipo equivocado, nodo raíz != %s\n"
+
+#: ../src/main/xml.c:1549
+#, c-format
+msgid ""
+"Save of settings failed! stat %d, size %d\n"
+"%s"
+msgstr ""
+"Ha fallado el guardado del archivo de preferencias. estado %d, tamaño %d\n"
+"%s"
+
+#: ../src/main/xml.c:1551
+msgid "Attempting to revert to previous save."
+msgstr "Intentando revertir a la copia anterior."
+
+#: ../ui/bookmarks.glade.h:1 ../ui/bookmarks.gtkbuilder.h:1
+msgid "Add Bookmark"
+msgstr "Añadir marcador"
+
+#: ../ui/bookmarks.glade.h:2 ../ui/bookmarks.gtkbuilder.h:14
+msgid "Bookmark Dialog"
+msgstr "Diálogo de marcadores"
+
+#: ../ui/bookmarks.glade.h:3 ../ui/bookmarks.gtkbuilder.h:2
+msgid "Create new folder"
+msgstr "Crear nueva carpeta"
+
+#: ../ui/bookmarks.glade.h:4 ../ui/bookmarks.gtkbuilder.h:4
+#: ../ui/xi-menus.glade.h:119 ../ui/xi-menus-popup.gtkbuilder.h:5
+msgid "New Folder"
+msgstr "Nueva carpeta"
+
+#: ../ui/bookmarks.glade.h:5 ../ui/bookmarks.gtkbuilder.h:3
+msgid "New ..."
+msgstr "Nuevo ..."
+
+#: ../ui/bookmarks.glade.h:6 ../ui/bookmarks.gtkbuilder.h:6
+msgid "Cancel Bookmark"
+msgstr "Cancelar marcador"
+
+#: ../ui/bookmarks.glade.h:7 ../ui/bookmarks.gtkbuilder.h:7
+msgid "Label:"
+msgstr "Etiqueta:"
+
+#: ../ui/bookmarks.glade.h:8 ../ui/bookmarks.gtkbuilder.h:8
+msgid "Label Entry"
+msgstr "Entrada de etiqueta"
+
+#: ../ui/bookmarks.glade.h:9 ../ui/bookmarks.gtkbuilder.h:9
+#: ../ui/markverse.glade.h:3 ../ui/markverse.gtkbuilder.h:9
+msgid "Verse:"
+msgstr "Versículo:"
+
+#: ../ui/bookmarks.glade.h:10 ../ui/bookmarks.gtkbuilder.h:10
+#: ../ui/markverse.glade.h:4 ../ui/markverse.gtkbuilder.h:10
+msgid "Verse Entry"
+msgstr "Entrada de versículo"
+
+#: ../ui/bookmarks.glade.h:11 ../ui/bookmarks.gtkbuilder.h:11
+#: ../ui/markverse.glade.h:5 ../ui/markverse.gtkbuilder.h:11
+msgid "Module:"
+msgstr "Módulo:"
+
+#: ../ui/bookmarks.glade.h:12 ../ui/bookmarks.gtkbuilder.h:12
+#: ../ui/markverse.glade.h:6 ../ui/markverse.gtkbuilder.h:12
+msgid "Module Entry"
+msgstr "Entrada de módulo"
+
+#: ../ui/bookmarks.glade.h:13 ../ui/bookmarks.gtkbuilder.h:13
+msgid "Bookmark Folder Treeview"
+msgstr "Vista en árbol de la carpeta marcadores"
+
+#: ../ui/editor_link_dialog.gtkbuilder.h:2
+msgid "Test Link"
+msgstr "Probar enlace"
+
+#: ../ui/editor_link_dialog.gtkbuilder.h:3 ../ui/export-dialog.glade.h:17
+#: ../ui/export-dialog.gtkbuilder.h:17
+msgid "Verse"
+msgstr "Versículo"
+
+#: ../ui/editor_link_dialog.gtkbuilder.h:5
+msgid "Link Text"
+msgstr "Enlazar texto"
+
+#: ../ui/editor_link_dialog.gtkbuilder.h:6
+msgid "Link directly"
+msgstr "Enlazar directamente"
+
+#: ../ui/editor_link_dialog.gtkbuilder.h:7
+msgid "Link via verse list"
+msgstr "Enlazar vía lista de versículos"
+
+#: ../ui/editor_note.xml.h:1 ../ui/editor_studypad.xml.h:1
+msgid "Exit the program"
+msgstr "Salir del programa"
+
+#: ../ui/editor_note.xml.h:2 ../ui/editor_studypad.xml.h:2
+msgid "Exit"
+msgstr "Salir"
+
+#: ../ui/editor_note.xml.h:3
+msgid "Print this note"
+msgstr "Imprimir esta nota"
+
+#: ../ui/editor_note.xml.h:4
+msgid "Preview the note to be printed"
+msgstr "Previsualizar la nota a imprimir"
+
+#: ../ui/editor_note.xml.h:5 ../ui/editor_studypad.xml.h:5
+msgid "HTML Format switch"
+msgstr "Interruptor del formato HTML"
+
+#: ../ui/editor_note.xml.h:6 ../ui/editor_studypad.xml.h:6
+msgid "HTML mode"
+msgstr "Modo HTML"
+
+#: ../ui/editor_note.xml.h:7
+msgid "Delete the current note"
+msgstr "Eliminar la nota actual"
+
+#: ../ui/editor_note.xml.h:8
+msgid "_Delete Personal Comment"
+msgstr "_Eliminar Comentario Personal"
+
+#: ../ui/editor_note.xml.h:10
+msgid "Save the current note"
+msgstr "Guardar esta nota"
+
+#: ../ui/editor_note.xml.h:11
+msgid "_Save (Personal Comment)"
+msgstr "_Guardar (Comentario Personal)"
+
+#: ../ui/editor_note.xml.h:14 ../ui/editor_studypad.xml.h:20
+msgid "E_xit"
+msgstr "_Salir"
+
+#: ../ui/editor_note.xml.h:15 ../ui/editor_studypad.xml.h:21
+msgid "For_mat"
+msgstr "For_mato"
+
+#: ../ui/editor_studypad.xml.h:3
+msgid "Print this document"
+msgstr "Imprimir este documento"
+
+#: ../ui/editor_studypad.xml.h:4
+msgid "Preview the document to be printed"
+msgstr "Previsualizar el documento a imprimir"
+
+#: ../ui/editor_studypad.xml.h:8
+msgid "Open a file in Studypad"
+msgstr "Abrir este archivo en StudyPad"
+
+#: ../ui/editor_studypad.xml.h:10
+msgid "Save the current file"
+msgstr "Guardar el archivo actual"
+
+#: ../ui/editor_studypad.xml.h:12
+msgid "Save the current file as"
+msgstr "Guardar el archivo actual como"
+
+#: ../ui/editor_studypad.xml.h:13
+#, fuzzy
+msgid "Save As…"
+msgstr "Guardar como"
+
+#: ../ui/editor_studypad.xml.h:14
+msgid "Add this file to your bookmarks"
+msgstr "Añadir este archivo a marcadores"
+
+#: ../ui/editor_studypad.xml.h:16
+msgid "Create a new document"
+msgstr "Crear un nuevo documento"
+
+#: ../ui/editor_studypad.xml.h:17
+msgid "New Document"
+msgstr "Documento nuevo"
+
+#: ../ui/export-dialog.glade.h:1 ../ui/export-dialog.gtkbuilder.h:1
+#: ../ui/xi-menus.glade.h:60 ../ui/xi-menus-popup.gtkbuilder.h:38
+msgid "Copy/Export Passage"
+msgstr "Copiar/Exportar pasaje"
+
+#: ../ui/export-dialog.glade.h:2 ../ui/export-dialog.gtkbuilder.h:3
+msgid "Export Passage Cancel"
+msgstr "Cancelar exportación de pasaje"
+
+#: ../ui/export-dialog.glade.h:3 ../ui/export-dialog.gtkbuilder.h:4
+msgid "Export Passage OK"
+msgstr "Continuar con exportación de pasaje"
+
+#: ../ui/export-dialog.glade.h:5 ../ui/export-dialog.gtkbuilder.h:6
+msgid "Version"
+msgstr "Versión"
+
+#: ../ui/export-dialog.glade.h:6 ../ui/export-dialog.gtkbuilder.h:7
+msgid ": "
+msgstr ": "
+
+#: ../ui/export-dialog.glade.h:7 ../ui/export-dialog.gtkbuilder.h:8
+msgid "Key"
+msgstr "Clave"
+
+#: ../ui/export-dialog.glade.h:8 ../ui/export-dialog.gtkbuilder.h:9
+msgid "<b>Copy</b>"
+msgstr "<b>Copiar</b>"
+
+#: ../ui/export-dialog.glade.h:9 ../ui/export-dialog.gtkbuilder.h:10
+msgid "<b>Export</b>"
+msgstr "<b>Exportar</b>"
+
+#: ../ui/export-dialog.glade.h:10 ../ui/export-dialog.gtkbuilder.h:12
+msgid "Export complete book"
+msgstr "Exportar todo el libro"
+
+#: ../ui/export-dialog.glade.h:11 ../ui/export-dialog.gtkbuilder.h:11
+#: ../ui/prefs.glade.h:149 ../ui/prefs.gtkbuilder.h:153
+msgid "Book"
+msgstr "Libro"
+
+#: ../ui/export-dialog.glade.h:12 ../ui/export-dialog.gtkbuilder.h:13
+msgid "Book Radio Button"
+msgstr "Botón de opción de Libro"
+
+#: ../ui/export-dialog.glade.h:13 ../ui/export-dialog.gtkbuilder.h:15
+msgid "Export complete chapter"
+msgstr "Exportar todo el capítulo"
+
+#: ../ui/export-dialog.glade.h:15 ../ui/export-dialog.gtkbuilder.h:16
+msgid "Chapter Radio Button"
+msgstr "Botón de opción de Capítulo"
+
+#: ../ui/export-dialog.glade.h:16 ../ui/export-dialog.gtkbuilder.h:18
+msgid "Export single verse"
+msgstr "Exportar un versículo"
+
+#: ../ui/export-dialog.glade.h:18 ../ui/export-dialog.gtkbuilder.h:19
+msgid "Verse Radio Button"
+msgstr "Botón de opción de Versículo"
+
+#: ../ui/export-dialog.glade.h:19 ../ui/export-dialog.gtkbuilder.h:20
+msgid "Verse range"
+msgstr "Rango de versículos"
+
+#: ../ui/export-dialog.glade.h:20 ../ui/export-dialog.gtkbuilder.h:21
+msgid "<b>Format</b>"
+msgstr "<b>Formato</b>"
+
+#: ../ui/export-dialog.glade.h:21 ../ui/export-dialog.gtkbuilder.h:22
+#: ../ui/xi-export-bookmarks.glade.h:5
+msgid "Plain Text"
+msgstr "Texto plano"
+
+#: ../ui/export-dialog.glade.h:22 ../ui/export-dialog.gtkbuilder.h:23
+msgid "Plain Text Radio Button"
+msgstr "Botón de opción de Texto plano"
+
+#: ../ui/export-dialog.glade.h:23 ../ui/export-dialog.gtkbuilder.h:24
+msgid "HTML"
+msgstr "HTML"
+
+#: ../ui/export-dialog.glade.h:24 ../ui/export-dialog.gtkbuilder.h:25
+msgid "HTML Radio Button"
+msgstr "Botón de opción HTML"
+
+#: ../ui/export-dialog.glade.h:25
+msgid ""
+"Indicates whether verse numbers should appear inline in the text for more "
+"than 1 verse."
+msgstr ""
+"Indica si el número de versículo debe aparecer en línea con el texto por más "
+"de 1 versículo."
+
+#: ../ui/export-dialog.glade.h:26 ../ui/export-dialog.gtkbuilder.h:26
+msgid "_Verse numbers in text"
+msgstr "Número de _versículos en texto"
+
+#: ../ui/export-dialog.glade.h:27 ../ui/export-dialog.gtkbuilder.h:28
+msgid "Verse Number button"
+msgstr "Botón de Número de versículos"
+
+#: ../ui/export-dialog.glade.h:28 ../ui/export-dialog.gtkbuilder.h:30
+msgid "Indicates whether reference is placed first or last."
+msgstr "Indica si la referencia debe ponerse al inicio o al final"
+
+#: ../ui/export-dialog.glade.h:29 ../ui/export-dialog.gtkbuilder.h:29
+msgid "Reference last"
+msgstr "Referencia al final"
+
+#: ../ui/export-dialog.glade.h:30 ../ui/export-dialog.gtkbuilder.h:31
+msgid "Reference last button"
+msgstr "Botón de Referencia al final"
+
+#: ../ui/export-dialog.glade.h:31 ../ui/export-dialog.gtkbuilder.h:33
+msgid "Indicates whether or not version name is included in reference."
+msgstr "Indica si se debe mostrar el nombre de la versión en la referencia."
+
+#: ../ui/export-dialog.glade.h:32
+msgid "Include Version"
+msgstr "Incluir versión"
+
+#: ../ui/export-dialog.glade.h:33 ../ui/export-dialog.gtkbuilder.h:34
+msgid "Version button"
+msgstr "Botón de versión"
+
+#: ../ui/export-dialog.glade.h:34
+msgid "Save Export As"
+msgstr "Guardar la exportación como"
+
+#: ../ui/export-dialog.gtkbuilder.h:27
+msgid "Indicates whether verse numbers should appear inline in the text."
+msgstr ""
+"Indica si los números de versículo deben aparecer en línea con el texto."
+
+#: ../ui/export-dialog.gtkbuilder.h:32
+msgid "Include version"
+msgstr "Incluir versión"
+
+#: ../ui/gtk2_webedit.ui.h:1 ../ui/gtk_webedit.ui.h:1
+msgid "About Studypad"
+msgstr "Acerca de Studypad"
+
+#: ../ui/gtk2_webedit.ui.h:3 ../ui/gtk_webedit.ui.h:3
+msgid "Open about dialog"
+msgstr "Abrir diálogo \"Acerca de\""
+
+#: ../ui/gtk2_webedit.ui.h:4 ../ui/gtk_webedit.ui.h:4 ../ui/prefs.glade.h:129
+#: ../ui/prefs.gtkbuilder.h:133
+msgid "Bold"
+msgstr "Negrita"
+
+#: ../ui/gtk2_webedit.ui.h:5 ../ui/gtk_webedit.ui.h:5
+msgid "Make selection bold"
+msgstr "Aplicar negrita a la selección"
+
+#: ../ui/gtk2_webedit.ui.h:6 ../ui/gtk_webedit.ui.h:6
+msgid "Copy"
+msgstr "Copiar"
+
+#: ../ui/gtk2_webedit.ui.h:7 ../ui/gtk_webedit.ui.h:7
+msgid "Copy selection to clipboard"
+msgstr "Copiar la selección al portapapeles"
+
+#: ../ui/gtk2_webedit.ui.h:8 ../ui/gtk_webedit.ui.h:8
+msgid "Cut"
+msgstr "Cortar"
+
+#: ../ui/gtk2_webedit.ui.h:9 ../ui/gtk_webedit.ui.h:9
+msgid "Cut selection"
+msgstr "Cortar el texto seleccionado"
+
+#: ../ui/gtk2_webedit.ui.h:10 ../ui/gtk_webedit.ui.h:10
+msgid "Decrease indent"
+msgstr "Reducir sangría"
+
+#: ../ui/gtk2_webedit.ui.h:11 ../ui/gtk_webedit.ui.h:11
+msgid "Decrease"
+msgstr "Reducir"
+
+#: ../ui/gtk2_webedit.ui.h:12 ../ui/gtk_webedit.ui.h:12
+msgid "Decrease paragraph indent"
+msgstr "Reducir sangría del párrafo"
+
+#: ../ui/gtk2_webedit.ui.h:13 ../ui/gtk_webedit.ui.h:13
+msgid "Delete selection"
+msgstr "Eliminar selección"
+
+#: ../ui/gtk2_webedit.ui.h:15 ../ui/gtk_webedit.ui.h:15
+msgid "Remove selection"
+msgstr "Eliminar selección"
+
+#: ../ui/gtk2_webedit.ui.h:16 ../ui/gtk_webedit.ui.h:16
+#: ../ui/xi-menus.glade.h:125 ../ui/xi-menus-popup.gtkbuilder.h:11
+msgid "Delete Item"
+msgstr "Eliminar elemento"
+
+#: ../ui/gtk2_webedit.ui.h:17 ../ui/gtk_webedit.ui.h:17
+msgid "Delete current item"
+msgstr "Eliminar el elemento actual"
+
+#: ../ui/gtk2_webedit.ui.h:19 ../ui/gtk_webedit.ui.h:19
+msgid "Search current document"
+msgstr "Buscar en el documento actual"
+
+#: ../ui/gtk2_webedit.ui.h:20 ../ui/gtk_webedit.ui.h:20
+msgid "Font"
+msgstr "Tipografía"
+
+#: ../ui/gtk2_webedit.ui.h:21 ../ui/gtk_webedit.ui.h:21
+msgid "Change font"
+msgstr "Cambiar tipografía"
+
+#: ../ui/gtk2_webedit.ui.h:22 ../ui/gtk_webedit.ui.h:22
+msgid "Increase indent"
+msgstr "Incrementar sangría"
+
+#: ../ui/gtk2_webedit.ui.h:23 ../ui/gtk_webedit.ui.h:23
+msgid "Increase"
+msgstr "Incrementar"
+
+#: ../ui/gtk2_webedit.ui.h:24 ../ui/gtk_webedit.ui.h:24
+msgid "Increase paragraph indent"
+msgstr "Incrementar sangría de párrafo"
+
+#: ../ui/gtk2_webedit.ui.h:25 ../ui/gtk_webedit.ui.h:25
+msgid "Insert emoticon"
+msgstr "Insertar emoji"
+
+#: ../ui/gtk2_webedit.ui.h:26 ../ui/gtk_webedit.ui.h:26
+msgid "Emoticon"
+msgstr "Emoji"
+
+#: ../ui/gtk2_webedit.ui.h:27 ../ui/gtk_webedit.ui.h:27
+msgid "Insert an emoticon"
+msgstr "Insertar un emoji"
+
+#: ../ui/gtk2_webedit.ui.h:28 ../ui/gtk_webedit.ui.h:28
+msgid "Insert image"
+msgstr "Insertar imagen"
+
+#: ../ui/gtk2_webedit.ui.h:29 ../ui/gtk_webedit.ui.h:29
+msgid "Image"
+msgstr "Imagen"
+
+#: ../ui/gtk2_webedit.ui.h:30 ../ui/gtk_webedit.ui.h:30
+msgid "Insert image at cursor"
+msgstr "Insertar imagen en la posición del cursor"
+
+#: ../ui/gtk2_webedit.ui.h:31 ../ui/gtk_webedit.ui.h:31
+msgid "Insert link"
+msgstr "Insertar enlace"
+
+#: ../ui/gtk2_webedit.ui.h:32 ../ui/gtk_webedit.ui.h:32
+msgid "Link"
+msgstr "Enlace"
+
+#: ../ui/gtk2_webedit.ui.h:33 ../ui/gtk_webedit.ui.h:33
+msgid "Insert a link"
+msgstr "Insertar un enlace"
+
+#: ../ui/gtk2_webedit.ui.h:34 ../ui/gtk_webedit.ui.h:34
+msgid "Insert Outline"
+msgstr "Insertar borde"
+
+#: ../ui/gtk2_webedit.ui.h:35 ../ui/gtk_webedit.ui.h:35
+msgid "Outline"
+msgstr "Borde"
+
+#: ../ui/gtk2_webedit.ui.h:36 ../ui/gtk_webedit.ui.h:36
+msgid "Insert outline"
+msgstr "Insertar borde"
+
+#: ../ui/gtk2_webedit.ui.h:37 ../ui/gtk_webedit.ui.h:37
+msgid "Insert rule"
+msgstr "Insertar regla"
+
+#: ../ui/gtk2_webedit.ui.h:38 ../ui/gtk_webedit.ui.h:38
+msgid "Rule"
+msgstr "Regla"
+
+#: ../ui/gtk2_webedit.ui.h:39 ../ui/gtk_webedit.ui.h:39
+msgid "Insert horizontal rule"
+msgstr "Insertar regla horizontal"
+
+#: ../ui/gtk2_webedit.ui.h:40 ../ui/gtk_webedit.ui.h:40
+msgid "Xiphos Link"
+msgstr "Enlace Xiphos"
+
+#: ../ui/gtk2_webedit.ui.h:41 ../ui/gtk_webedit.ui.h:41
+msgid "Xiphos"
+msgstr "Xiphos"
+
+#: ../ui/gtk2_webedit.ui.h:42 ../ui/gtk_webedit.ui.h:42
+msgid "Insert a link to a sword module"
+msgstr "Insertar enlace a módulo SWORD"
+
+#: ../ui/gtk2_webedit.ui.h:43 ../ui/gtk_webedit.ui.h:43
+msgid "Insert table"
+msgstr "Insertar tabla"
+
+#: ../ui/gtk2_webedit.ui.h:44 ../ui/gtk_webedit.ui.h:44
+msgid "Table"
+msgstr "Tabla"
+
+#: ../ui/gtk2_webedit.ui.h:45 ../ui/gtk_webedit.ui.h:45
+msgid "Insert a table"
+msgstr "Insertar una tabla"
+
+#: ../ui/gtk2_webedit.ui.h:46 ../ui/gtk_webedit.ui.h:46
+msgid "Italic"
+msgstr "Cursiva"
+
+#: ../ui/gtk2_webedit.ui.h:47 ../ui/gtk_webedit.ui.h:47
+msgid "Change selection to italic font"
+msgstr "Aplicar cursiva a la selección"
+
+#: ../ui/gtk2_webedit.ui.h:48 ../ui/gtk_webedit.ui.h:48
+msgid "Center"
+msgstr "Centro"
+
+#: ../ui/gtk2_webedit.ui.h:49 ../ui/gtk_webedit.ui.h:49
+msgid "Center justify paragraph"
+msgstr "Alinear el párrafo al centro"
+
+#: ../ui/gtk2_webedit.ui.h:50 ../ui/gtk_webedit.ui.h:50
+msgid "Full"
+msgstr "Completo"
+
+#: ../ui/gtk2_webedit.ui.h:51 ../ui/gtk_webedit.ui.h:51
+msgid "full justify"
+msgstr "Justificación completa"
+
+#: ../ui/gtk2_webedit.ui.h:52 ../ui/gtk_webedit.ui.h:52
+msgid "Left"
+msgstr "Izquierda"
+
+#: ../ui/gtk2_webedit.ui.h:53 ../ui/gtk_webedit.ui.h:53
+msgid "Left justify paragraph"
+msgstr "Alinear el párrafo a la izquierda"
+
+#: ../ui/gtk2_webedit.ui.h:54 ../ui/gtk_webedit.ui.h:54
+msgid "Right"
+msgstr "Derecha"
+
+#: ../ui/gtk2_webedit.ui.h:55 ../ui/gtk_webedit.ui.h:55
+msgid "Right justify paragraph"
+msgstr "Alinear el párrafo a la derecha"
+
+#: ../ui/gtk2_webedit.ui.h:57 ../ui/gtk_webedit.ui.h:57
+msgid "Create new file"
+msgstr "Crear nuevo archivo"
+
+#: ../ui/gtk2_webedit.ui.h:59 ../ui/gtk_webedit.ui.h:59
+msgid "Open file"
+msgstr "Abrir archivo"
+
+#: ../ui/gtk2_webedit.ui.h:60 ../ui/gtk_webedit.ui.h:60
+msgid "Paste"
+msgstr "Pegar"
+
+#: ../ui/gtk2_webedit.ui.h:61 ../ui/gtk_webedit.ui.h:61
+msgid "Paste clipboard at cursor."
+msgstr "Pegar el contenido del portapapeles"
+
+#: ../ui/gtk2_webedit.ui.h:62 ../ui/gtk_webedit.ui.h:62
+msgid "Print Document"
+msgstr "Imprimir documento"
+
+#: ../ui/gtk2_webedit.ui.h:63 ../ui/gtk_webedit.ui.h:63
+msgid "Print"
+msgstr "Imprimir"
+
+#: ../ui/gtk2_webedit.ui.h:64 ../ui/gtk_webedit.ui.h:64
+msgid "Print the current document"
+msgstr "Imprimir este documento"
+
+#: ../ui/gtk2_webedit.ui.h:65 ../ui/gtk_webedit.ui.h:65
+msgid "Print Preview"
+msgstr "Vista previa de impresión"
+
+#: ../ui/gtk2_webedit.ui.h:66 ../ui/gtk_webedit.ui.h:66
+msgid "Preview"
+msgstr "Vista previa"
+
+#: ../ui/gtk2_webedit.ui.h:67 ../ui/gtk_webedit.ui.h:67
+msgid "Print preview of current document"
+msgstr "Vista previa de impresión del documento actual"
+
+#: ../ui/gtk2_webedit.ui.h:68 ../ui/gtk_webedit.ui.h:68
+msgid "Quit"
+msgstr "Salir"
+
+#: ../ui/gtk2_webedit.ui.h:69 ../ui/gtk_webedit.ui.h:69
+msgid "Shut down editor"
+msgstr "Salir del editor"
+
+#: ../ui/gtk2_webedit.ui.h:70 ../ui/gtk_webedit.ui.h:70
+msgid "Redo"
+msgstr "Rehacer"
+
+#: ../ui/gtk2_webedit.ui.h:71 ../ui/gtk_webedit.ui.h:71
+msgid "Redo last undo"
+msgstr "Rehacer el último cambio"
+
+#: ../ui/gtk2_webedit.ui.h:72 ../ui/gtk_webedit.ui.h:72
+msgid "Find and replace"
+msgstr "Buscar y reemplazar"
+
+#: ../ui/gtk2_webedit.ui.h:73 ../ui/gtk_webedit.ui.h:73
+msgid "Replace"
+msgstr "Reemplazar"
+
+#: ../ui/gtk2_webedit.ui.h:74 ../ui/gtk_webedit.ui.h:74
+msgid "Search and replace"
+msgstr "Buscar y reemplazar"
+
+#: ../ui/gtk2_webedit.ui.h:76 ../ui/gtk_webedit.ui.h:76
+msgid "Save changes to file"
+msgstr "Guardar los cambios al documento"
+
+#: ../ui/gtk2_webedit.ui.h:78 ../ui/gtk_webedit.ui.h:78
+#, fuzzy
+msgid "Save File As..."
+msgstr "Guardar como..."
+
+#: ../ui/gtk2_webedit.ui.h:79 ../ui/gtk_webedit.ui.h:79
+msgid "Strikethrough"
+msgstr "Tachado"
+
+#: ../ui/gtk2_webedit.ui.h:80 ../ui/gtk_webedit.ui.h:80
+msgid "Strikethrough selection"
+msgstr "Tachar la selección actual"
+
+#: ../ui/gtk2_webedit.ui.h:81 ../ui/gtk_webedit.ui.h:81
+msgid "Underline"
+msgstr "Subrayado"
+
+#: ../ui/gtk2_webedit.ui.h:82 ../ui/gtk_webedit.ui.h:82
+msgid "Underline selection"
+msgstr "Aplicar subrayado a la selección"
+
+#: ../ui/gtk2_webedit.ui.h:83 ../ui/gtk_webedit.ui.h:83
+msgid "Undo"
+msgstr "Deshacer"
+
+#: ../ui/gtk2_webedit.ui.h:84 ../ui/gtk_webedit.ui.h:84
+msgid "Undo last change"
+msgstr "Deshacer el último cambio"
+
+#: ../ui/gtk2_webedit.ui.h:85 ../ui/gtk_webedit.ui.h:86
+msgid "Editor"
+msgstr "Editor"
+
+#: ../ui/gtk2_webedit.ui.h:87 ../ui/gtk_webedit.ui.h:88
+msgid "Recent files"
+msgstr "Archivos recientes"
+
+#: ../ui/gtk2_webedit.ui.h:88 ../ui/gtk_webedit.ui.h:89
+#: ../ui/xi-menus.glade.h:9 ../ui/xi-menus.gtkbuilder.h:6
+msgid "_Edit"
+msgstr "_Editar"
+
+#: ../ui/gtk2_webedit.ui.h:89 ../ui/gtk_webedit.ui.h:90
+#: ../ui/xi-menus.glade.h:38 ../ui/xi-menus.gtkbuilder.h:24
+msgid "_Help"
+msgstr "Ay_uda"
+
+#: ../ui/gtk2_webedit.ui.h:90 ../ui/gtk_webedit.ui.h:91
+msgid "Normal"
+msgstr "Normal"
+
+#: ../ui/gtk2_webedit.ui.h:91 ../ui/gtk_webedit.ui.h:92
+msgid "Header 1"
+msgstr "Título 1"
+
+#: ../ui/gtk2_webedit.ui.h:92 ../ui/gtk_webedit.ui.h:93
+msgid "Header 2"
+msgstr "Título 2"
+
+#: ../ui/gtk2_webedit.ui.h:93 ../ui/gtk_webedit.ui.h:94
+msgid "Header 3"
+msgstr "Título 3"
+
+#: ../ui/gtk2_webedit.ui.h:94 ../ui/gtk_webedit.ui.h:95
+msgid "Header 4"
+msgstr "Título 4"
+
+#: ../ui/gtk2_webedit.ui.h:95 ../ui/gtk_webedit.ui.h:96
+msgid "Header 5"
+msgstr "Título 5"
+
+#: ../ui/gtk2_webedit.ui.h:96 ../ui/gtk_webedit.ui.h:97
+msgid "Header 6"
+msgstr "Título 6"
+
+#: ../ui/gtk2_webedit.ui.h:97 ../ui/gtk_webedit.ui.h:98
+msgid "Address"
+msgstr "Dirección"
+
+#: ../ui/gtk2_webedit.ui.h:98 ../ui/gtk_webedit.ui.h:99
+msgid "Preformatted"
+msgstr "Preformateado"
+
+#: ../ui/gtk2_webedit.ui.h:99 ../ui/gtk_webedit.ui.h:100
+msgid "Bulleted List"
+msgstr "Lista no numerada"
+
+#: ../ui/gtk2_webedit.ui.h:100 ../ui/gtk_webedit.ui.h:101
+msgid "Roman Numeral List"
+msgstr "Lista de números romanos"
+
+#: ../ui/gtk2_webedit.ui.h:101 ../ui/gtk_webedit.ui.h:102
+msgid "Numbered List"
+msgstr "Lista numerada"
+
+#: ../ui/gtk2_webedit.ui.h:102 ../ui/gtk_webedit.ui.h:103
+msgid "Alphabetical List"
+msgstr "Lista alfabética"
+
+#: ../ui/gtk2_webedit.ui.h:103 ../ui/gtk_webedit.ui.h:104
+#, fuzzy
+msgid "Strike"
+msgstr "Tachado"
+
+#: ../ui/gtk2_webedit.ui.h:104 ../ui/gtk_webedit.ui.h:105
+msgid "Set font color of selected text."
+msgstr "Establecer el color de tipografía del texto seleccionado"
+
+#: ../ui/gtk2_webedit.ui.h:105 ../ui/gtk_webedit.ui.h:106
+msgid "Highlight selected text by setting background color."
+msgstr "Resaltar el texto seleccionado con el color elegido"
+
+#: ../ui/markverse.glade.h:1 ../ui/markverse.gtkbuilder.h:1
+msgid "Mark/Unmark Verse"
+msgstr "Marcar/Desmarcar versículo"
+
+#: ../ui/markverse.glade.h:2 ../ui/markverse.gtkbuilder.h:13
+#, fuzzy
+msgid "Annotation Dialog"
+msgstr "Anotación del usuario"
+
+#: ../ui/markverse.glade.h:7 ../ui/markverse.gtkbuilder.h:2
+msgid ""
+"Add annotation. The verse will display with highlight colors and a *u marker "
+"to show content."
+msgstr ""
+
+#: ../ui/markverse.glade.h:8 ../ui/markverse.gtkbuilder.h:4
+#, fuzzy
+msgid "New Annotation"
+msgstr "Anotación del usuario"
+
+#: ../ui/markverse.glade.h:9 ../ui/markverse.gtkbuilder.h:3
+msgid "Mark"
+msgstr "Marcar"
+
+#: ../ui/markverse.glade.h:10 ../ui/markverse.gtkbuilder.h:5
+msgid "Unmark"
+msgstr "Desmarcar"
+
+#: ../ui/markverse.glade.h:11 ../ui/markverse.gtkbuilder.h:6
+#, fuzzy
+msgid "Remove annotation."
+msgstr "Anotación del usuario"
+
+#: ../ui/markverse.glade.h:12 ../ui/xi-export-bookmarks.glade.h:7
+msgid "gtk-cancel"
+msgstr "gtk-cancel"
+
+#: ../ui/markverse.glade.h:13 ../ui/markverse.gtkbuilder.h:8
+#, fuzzy
+msgid "Cancel Annotation"
+msgstr "Anotación del usuario"
+
+#: ../ui/module-manager.glade.h:1 ../ui/module-manager.gtkbuilder.h:1
+msgid "Module Manager"
+msgstr "Gestor de Módulos"
+
+#: ../ui/module-manager.glade.h:2 ../ui/module-manager.gtkbuilder.h:2
+msgid "_View Intro"
+msgstr "_Ver introducción"
+
+#: ../ui/module-manager.glade.h:3 ../ui/module-manager.gtkbuilder.h:3
+msgid "Open a brief introductory explanation of how the Module Manager works."
+msgstr ""
+"Abrir una breve introducción acerca de como funciona el Gestor de Módulos."
+
+#: ../ui/module-manager.glade.h:4 ../ui/module-manager.gtkbuilder.h:4
+msgid "_Load Standard"
+msgstr "Cargar predeter_minados"
+
+#: ../ui/module-manager.glade.h:5 ../ui/module-manager.gtkbuilder.h:5
+msgid ""
+"Load and synchronize the standard set of known repositories, as maintained "
+"at crosswire.org, with your current remote sources."
+msgstr ""
+"Cargar y sincronizar el conjunto predeterminado de repositorios mantenidos "
+"por crosswire.org, junto con sus fuentes remotas actuales."
+
+#: ../ui/module-manager.glade.h:6 ../ui/module-manager.gtkbuilder.h:6
+msgid ""
+"Refresh Xiphos' knowledge of what modules are available at the selected "
+"remote repository"
+msgstr ""
+"Actualizar la lista de módulos disponibles en el repositorio remoto "
+"seleccionado"
+
+#: ../ui/module-manager.glade.h:7 ../ui/module-manager.gtkbuilder.h:8
+msgid "_Install"
+msgstr "_Instalar"
+
+#: ../ui/module-manager.glade.h:8 ../ui/module-manager.gtkbuilder.h:7
+msgid "Install or update the selected modules"
+msgstr "Instalar o actualizar los módulos seleccionados"
+
+#: ../ui/module-manager.glade.h:9 ../ui/module-manager.gtkbuilder.h:9
+msgid "Remove the selected modules from your system"
+msgstr "Eliminar los módulos seleccionados del sistema"
+
+#: ../ui/module-manager.glade.h:10 ../ui/module-manager.gtkbuilder.h:10
+msgid "_Archive"
+msgstr "_Archivar"
+
+#: ../ui/module-manager.glade.h:11 ../ui/module-manager.gtkbuilder.h:11
+msgid "Create a zip archive of the selected modules."
+msgstr "Crear un archivo zip con los módulos seleccionados"
+
+#: ../ui/module-manager.glade.h:12 ../ui/module-manager.gtkbuilder.h:12
+msgid "_Index"
+msgstr "_Indexar"
+
+#: ../ui/module-manager.glade.h:13 ../ui/module-manager.gtkbuilder.h:13
+msgid ""
+"Build an index of the selected modules, for optimized (\"lucene\") searching."
+msgstr ""
+"Construir un índice de los módulos seleccionados para búsquedas optimizadas "
+"\"lucene\""
+
+#: ../ui/module-manager.glade.h:14 ../ui/module-manager.gtkbuilder.h:14
+msgid "_Delete Index"
+msgstr "Eliminar ín_dice"
+
+#: ../ui/module-manager.glade.h:15 ../ui/module-manager.gtkbuilder.h:15
+msgid "Delete the fast-search index of the selected modules."
+msgstr "Borrar índice de búsqueda rápida para los módulos seleccionados"
+
+#: ../ui/module-manager.glade.h:16 ../ui/module-manager.gtkbuilder.h:16
+msgid "Scan _Obsolete"
+msgstr ""
+
+#: ../ui/module-manager.glade.h:17 ../ui/module-manager.gtkbuilder.h:17
+msgid "Scan for obsolete modules and offer to delete them."
+msgstr ""
+
+#: ../ui/module-manager.glade.h:18 ../ui/module-manager.gtkbuilder.h:19
+msgid "Continue"
+msgstr "Continuar"
+
+#. do not translate <b> and </b> they are html formating
+#: ../ui/module-manager.glade.h:20 ../ui/module-manager.gtkbuilder.h:21
+msgid "<b>Sword</b>"
+msgstr "<b>Sword</b>"
+
+#: ../ui/module-manager.glade.h:21 ../ui/module-manager.gtkbuilder.h:22
+msgid "<b>Module Manager</b>"
+msgstr "<b>Gestor de Módulos</b>"
+
+#: ../ui/module-manager.glade.h:22 ../ui/module-manager.gtkbuilder.h:23
+msgid "<b>WARNING:</b> If you live in a persecuted country use with care."
+msgstr ""
+"<b>ADVERTENCIA</b> Use con cuidado si vive en un país donde es perseguido "
+"por su fe."
+
+#: ../ui/module-manager.glade.h:23 ../ui/module-manager.gtkbuilder.h:24
+msgid "<b>Add and Remove Sources</b>"
+msgstr "<b>Añadir y quitar fuentes</b>"
+
+#: ../ui/module-manager.glade.h:24 ../ui/module-manager.gtkbuilder.h:25
+msgid "Current local sources"
+msgstr "Fuentes locales actuales"
+
+#: ../ui/module-manager.glade.h:25 ../ui/module-manager.gtkbuilder.h:26
+msgid ""
+"Add a local folder as an install source, typically on a cdrom or flash "
+"drive.  Such a folder contains subfolders \"mods.d\" and \"modules\"."
+msgstr ""
+"Añadir una carpeta local (desde CD ROM o memoria flash) donde se encuentren "
+"los módulos.  Esta carpeta debe contener las subcarpetas \"mods.d\" y "
+"\"modules\"."
+
+#: ../ui/module-manager.glade.h:26 ../ui/module-manager.gtkbuilder.h:27
+msgid "Remove one of your local folders as an install source."
+msgstr "Eliminar una de las carpetas locales de las fuentes de instalación"
+
+#: ../ui/module-manager.glade.h:27 ../ui/module-manager.gtkbuilder.h:28
+msgid "Current Remote Sources"
+msgstr "Fuentes remotas actuales"
+
+#: ../ui/module-manager.glade.h:28 ../ui/module-manager.gtkbuilder.h:29
+msgid ""
+"Add a custom remote install source. You must know its hostname and the "
+"folder where its repository lives."
+msgstr ""
+"Añadir una fuente de instalación remota personalizada. El hostname y la "
+"carpeta de este repositorio deben ser conocidos."
+
+#: ../ui/module-manager.glade.h:29 ../ui/module-manager.gtkbuilder.h:30
+msgid "Remove a remote install source."
+msgstr "Eliminar fuente remota"
+
+#: ../ui/module-manager.glade.h:30 ../ui/module-manager.gtkbuilder.h:31
+msgid "<b>Install Source</b>"
+msgstr "<b>Fuente de instalación</b>"
+
+#: ../ui/module-manager.glade.h:31 ../ui/module-manager.gtkbuilder.h:32
+msgid "Local"
+msgstr "Local"
+
+#: ../ui/module-manager.glade.h:32 ../ui/module-manager.gtkbuilder.h:33
+msgid "Remote"
+msgstr "Remota"
+
+#: ../ui/module-manager.glade.h:33 ../ui/module-manager.gtkbuilder.h:34
+msgid "<b>Install Destination</b>"
+msgstr "<b>Destino de instalación</b>"
+
+#: ../ui/module-manager.glade.h:34 ../ui/module-manager.gtkbuilder.h:35
+msgid "<i>Personal area, for your use only:</i>"
+msgstr "<i>Área personal, sólo para su uso:</i>"
+
+#: ../ui/module-manager.glade.h:35 ../ui/module-manager.gtkbuilder.h:36
+msgid "Home dir"
+msgstr "Carpeta personal (home)"
+
+#: ../ui/module-manager.glade.h:36 ../ui/module-manager.gtkbuilder.h:37
+msgid "<i>System area, for all users:</i>"
+msgstr "<i>Área del sistema, para todos los usuarios:</i>"
+
+#: ../ui/module-manager.glade.h:37 ../ui/module-manager.gtkbuilder.h:38
+msgid "Sword sys dir"
+msgstr "Directorio de Sword en el sistema"
+
+#: ../ui/module-manager.glade.h:38 ../ui/module-manager.gtkbuilder.h:39
+msgid ""
+"<b>Warning:</b> If you live in a persecuted country and do not wish to risk "
+"detection you should NOT use  the remote installation feature! "
+msgstr ""
+"<b>Advertencia:</b> Si vive en un país donde es perseguido por su fe y no "
+"desea arriesgarse a ser detectado NO use la instalación remota. "
+
+#: ../ui/module-manager.glade.h:39 ../ui/module-manager.gtkbuilder.h:40
+msgid "Local Install Folder"
+msgstr "Carpeta de instalación local"
+
+#: ../ui/navbar_versekey.glade.h:1 ../ui/navbar_versekey.gtkbuilder.h:1
+msgid "Drop down history list"
+msgstr "Historial en lista desplegable"
+
+#: ../ui/navbar_versekey.glade.h:2
+msgid "Choose book to display"
+msgstr "Elija el libro a mostrar"
+
+#: ../ui/navbar_versekey.glade.h:3 ../ui/navbar_versekey.gtkbuilder.h:3
+msgid "Book Selector Button"
+msgstr "Botón selector de libros"
+
+#: ../ui/navbar_versekey.glade.h:4 ../ui/navbar_versekey.gtkbuilder.h:2
+msgid "<b>Revelation of John</b>"
+msgstr "<b>Apocalipsis de Juan</b>"
+
+#: ../ui/navbar_versekey.glade.h:5
+msgid "Choose chapter to display"
+msgstr "Elija el capítulo a mostrar"
+
+#: ../ui/navbar_versekey.glade.h:6 ../ui/navbar_versekey.gtkbuilder.h:5
+msgid "Toggle Chapter Button"
+msgstr "Botón de cambio de capítulo"
+
+#: ../ui/navbar_versekey.glade.h:7 ../ui/navbar_versekey.gtkbuilder.h:4
+#: ../ui/prefs.gtkbuilder.h:9
+msgid "1"
+msgstr "1"
+
+#: ../ui/navbar_versekey.glade.h:8
+msgid "Choose Verse to display"
+msgstr "Elija el versículo a mostrar"
+
+#: ../ui/navbar_versekey.glade.h:9 ../ui/navbar_versekey.gtkbuilder.h:6
+msgid "Toggle Verse Button"
+msgstr "Botón de cambio de versículo"
+
+#: ../ui/navbar_versekey.glade.h:10 ../ui/navbar_versekey.gtkbuilder.h:7
+#, fuzzy
+msgid "Enter a Verse reference in Book 1:1 (or 1.1) format and press Return"
+msgstr "Introduzca una referencia en formato Libro 1:1 y presione Entrar"
+
+#: ../ui/navbar_versekey.glade.h:11 ../ui/navbar_versekey.gtkbuilder.h:8
+msgid "Reference Entry"
+msgstr "Entrada de referencia"
+
+#: ../ui/prefs.glade.h:2 ../ui/prefs.gtkbuilder.h:14
+msgid "Cover"
+msgstr "Cobierta"
+
+#: ../ui/prefs.glade.h:3 ../ui/prefs.gtkbuilder.h:15
+msgid "<b>Font Colors</b>"
+msgstr "<b>Colores de tipografía</b>"
+
+#: ../ui/prefs.glade.h:4 ../ui/prefs.gtkbuilder.h:16
+msgid "Background"
+msgstr "Fondo"
+
+#: ../ui/prefs.glade.h:5 ../ui/prefs.gtkbuilder.h:17
+msgid " "
+msgstr " "
+
+#: ../ui/prefs.glade.h:6 ../ui/prefs.gtkbuilder.h:18
+msgid "Foreground"
+msgstr "Primer plano"
+
+#: ../ui/prefs.glade.h:7 ../ui/prefs.gtkbuilder.h:19
+msgid "Current Verse"
+msgstr "Versículo actual"
+
+#: ../ui/prefs.glade.h:8 ../ui/prefs.gtkbuilder.h:20
+msgid "Verse Number"
+msgstr "Número de versículo"
+
+#: ../ui/prefs.glade.h:9 ../ui/prefs.gtkbuilder.h:21
+msgid "Links"
+msgstr "Enlaces"
+
+#: ../ui/prefs.glade.h:10 ../ui/prefs.gtkbuilder.h:22
+msgid "Highlight Foreground"
+msgstr "Resaltar primer plano"
+
+#: ../ui/prefs.glade.h:11 ../ui/prefs.gtkbuilder.h:23
+msgid "Highlight Background"
+msgstr "Resaltar fondo"
+
+#: ../ui/prefs.glade.h:12 ../ui/prefs.gtkbuilder.h:24
+msgid "Invert color pairs"
+msgstr "Invertir pareja de colores"
+
+#: ../ui/prefs.glade.h:13 ../ui/prefs.gtkbuilder.h:25
+msgid "Normal Text"
+msgstr "Texto normal"
+
+#: ../ui/prefs.glade.h:14 ../ui/prefs.gtkbuilder.h:26
+msgid "Highlight"
+msgstr "Resaltar"
+
+#: ../ui/prefs.glade.h:15 ../ui/prefs.gtkbuilder.h:27
+msgid "Font Colors"
+msgstr "Colores de tipografía"
+
+#: ../ui/prefs.glade.h:16 ../ui/prefs.gtkbuilder.h:28
+msgid "<b>Font Sizes</b>"
+msgstr "<b>Tamaños de tipografía</b>"
+
+#: ../ui/prefs.glade.h:17 ../ui/prefs.gtkbuilder.h:29
+msgid "All displayed font sizes are relative to this choice"
+msgstr "Todos los tamaños mostrados son relativos a esta elección"
+
+#: ../ui/prefs.glade.h:18 ../ui/prefs.gtkbuilder.h:30
+msgid "Base font size"
+msgstr "Tamaño de tipografía base"
+
+#: ../ui/prefs.glade.h:19
+msgid ""
+"-2\n"
+"-1\n"
+"+0\n"
+"+1\n"
+"+2\n"
+"+3\n"
+"+4\n"
+"+5"
+msgstr ""
+"-2\n"
+"-1\n"
+"+0\n"
+"+1\n"
+"+2\n"
+"+3\n"
+"+4\n"
+"+5"
+
+#: ../ui/prefs.glade.h:27 ../ui/prefs.gtkbuilder.h:31
+msgid "Commonly -1, to make verse numbers less obtrusive"
+msgstr "Se recomienda -1 para que los números de versículo no estorben"
+
+#: ../ui/prefs.glade.h:28 ../ui/prefs.gtkbuilder.h:32
+msgid "Verse number size"
+msgstr "Tamaño de número de versículo"
+
+#: ../ui/prefs.glade.h:29 ../ui/prefs.gtkbuilder.h:33
+msgid ""
+"Name and size choice for any module in a given language; still overridden by "
+"a specific choice on a particular module"
+msgstr ""
+"Selección de nombre y tamaño para cualquier módulo en un idioma en "
+"específico. Las selecciones en cada módulo individual tiene prioridad sobre "
+"ésta."
+
+#: ../ui/prefs.glade.h:30 ../ui/prefs.gtkbuilder.h:34
+msgid "Font preferences, per language"
+msgstr "Preferencias de tipografía para cada idioma"
+
+#: ../ui/prefs.glade.h:31 ../ui/prefs.gtkbuilder.h:35
+msgid "Language Font Combo"
+msgstr "Selector de idioma y tipografía"
+
+#: ../ui/prefs.glade.h:32 ../ui/prefs.gtkbuilder.h:36
+msgid ""
+"Number of columns in which to display text; can be set per module in font "
+"dialog"
+msgstr ""
+
+#: ../ui/prefs.glade.h:33 ../ui/prefs.gtkbuilder.h:37
+msgid "Default display columns"
+msgstr ""
+
+#: ../ui/prefs.glade.h:34 ../ui/prefs.gtkbuilder.h:38
+msgid "Justify margins"
+msgstr ""
+
+#: ../ui/prefs.glade.h:35 ../ui/prefs.gtkbuilder.h:39
+msgid "When unset, leave a ragged margin."
+msgstr ""
+
+#: ../ui/prefs.glade.h:36 ../ui/prefs.gtkbuilder.h:40
+msgid "Font Misc"
+msgstr "Misceláneo de Tipografías"
+
+#: ../ui/prefs.glade.h:37 ../ui/prefs.gtkbuilder.h:41
+msgid "<b>BibleSync</b>"
+msgstr "<b>BibleSync</b>"
+
+#: ../ui/prefs.glade.h:38 ../ui/prefs.gtkbuilder.h:42
+msgid ""
+"Xiphos is the first Bible study program to provide an implementation of "
+"BibleSync, a synchronization protocol for Bible programs. If you work with "
+"multiple Bible programs, or if you work in a team, or if you have classroom "
+"activities using shared study, BibleSync can be a useful tool for you. "
+"BibleSync operates in 1 of 3 modes: Personal, to synchronize multiple Bible "
+"applications of your own, or in a working team; Speaker, to drive a lecture "
+"audience's Bible programs to follow along; Audience, to receive the "
+"speaker's navigation."
+msgstr ""
+"Xiphos es el primer programa de estudio bíblico que provee una "
+"implementación de BibleSync, un protocolo de sincronización para programas "
+"bíblicos. Si usted trabaja con múltiples programas bíblicos, o si trabaja en "
+"un equipo, o si comparte un estudio en una clase, BibleSync puede ser muy "
+"útil. BibleSync opera en uno de tres modos: Personal, para sincronizar "
+"múltiples programas bíblicos por usted mismo o para un equipo; Orador, para "
+"guiar lo que la audiencia ve en sus programas bíblicos; Audiencia, para "
+"seguir la navegación de un orador."
+
+#: ../ui/prefs.glade.h:39 ../ui/prefs.gtkbuilder.h:44
+#, fuzzy
+msgid "<i>Mode:</i>"
+msgstr "<b>Módulos</b>"
+
+#: ../ui/prefs.glade.h:40 ../ui/prefs.gtkbuilder.h:43
+msgid "Select the mode in which BibleSync should operate."
+msgstr "Selecciona el modo en que opera BibleSync"
+
+#: ../ui/prefs.glade.h:41 ../ui/prefs.gtkbuilder.h:45
+msgid "_Off"
+msgstr "_Apagado"
+
+#: ../ui/prefs.glade.h:42 ../ui/prefs.gtkbuilder.h:46
+msgid "Disable BibleSync."
+msgstr "Desactivar BibleSync"
+
+#: ../ui/prefs.glade.h:43 ../ui/prefs.gtkbuilder.h:47
+msgid "BSP off radio button"
+msgstr "Botón de opción de apagado BSP"
+
+#: ../ui/prefs.glade.h:44 ../ui/prefs.gtkbuilder.h:48
+msgid "_Speaker"
+msgstr "_Orador"
+
+#: ../ui/prefs.glade.h:45 ../ui/prefs.gtkbuilder.h:49
+msgid "Enable BibleSync as the speaker."
+msgstr "Activar BybleSync para oradores"
+
+#: ../ui/prefs.glade.h:46 ../ui/prefs.gtkbuilder.h:50
+msgid "BSP speaker radio button"
+msgstr "Botón de opción orador BSP"
+
+#: ../ui/prefs.glade.h:47 ../ui/prefs.gtkbuilder.h:51
+msgid "_Audience"
+msgstr "Au_diencia"
+
+#: ../ui/prefs.glade.h:48 ../ui/prefs.gtkbuilder.h:52
+msgid "Enable BibleSync as a member of the audience."
+msgstr "Activar BibleSync como parte de la audiencia"
+
+#: ../ui/prefs.glade.h:49 ../ui/prefs.gtkbuilder.h:53
+msgid "BSP audience radio button"
+msgstr "Botón de opción de BSP audiencia"
+
+#: ../ui/prefs.glade.h:50 ../ui/prefs.gtkbuilder.h:54
+msgid "_Personal"
+msgstr "_Personal"
+
+#: ../ui/prefs.glade.h:51 ../ui/prefs.gtkbuilder.h:55
+msgid "Enable BibleSync for personal or team use."
+msgstr "Activar BibleSync para uso personal o en un equipo"
+
+#: ../ui/prefs.glade.h:52 ../ui/prefs.gtkbuilder.h:56
+msgid "BSP personal radio button"
+msgstr "Botón de opción de BSP personal"
+
+#: ../ui/prefs.glade.h:53 ../ui/prefs.gtkbuilder.h:57
+msgid "Private"
+msgstr "Privado"
+
+#: ../ui/prefs.glade.h:54 ../ui/prefs.gtkbuilder.h:58
+msgid ""
+"When in Personal mode, only programs running on this machine will hear your "
+"navigation."
+msgstr ""
+"En el modo Personal, solo los programas que se ejecutan en ésta computadora "
+"podrán escuchar su navegación."
+
+#: ../ui/prefs.glade.h:55 ../ui/prefs.gtkbuilder.h:59
+msgid "BSP privacy button"
+msgstr "Botón de opción BSP privacidad"
+
+#: ../ui/prefs.glade.h:56 ../ui/prefs.gtkbuilder.h:61
+#, fuzzy
+msgid "<i>Navigate:</i>"
+msgstr "Navegación"
+
+#: ../ui/prefs.glade.h:57 ../ui/prefs.gtkbuilder.h:60
+msgid "Choose how to accept incoming navigation synchronization."
+msgstr "Seleccionar como aceptar la sincronización de navegación entrante"
+
+#: ../ui/prefs.glade.h:58 ../ui/prefs.gtkbuilder.h:62
+msgid "_Direct"
+msgstr "_Directo"
+
+#: ../ui/prefs.glade.h:59 ../ui/prefs.gtkbuilder.h:63
+msgid "BibleSync navigation will send Xiphos directly to the verse indicated."
+msgstr "BibleSync enviará a Xiphos directamente al versículo indicado"
+
+#: ../ui/prefs.glade.h:60 ../ui/prefs.gtkbuilder.h:64
+msgid "BSP nav direct radio button"
+msgstr "Botón de opción BSP navegación directa"
+
+#: ../ui/prefs.glade.h:61 ../ui/prefs.gtkbuilder.h:65
+msgid "_Verse list"
+msgstr "Lista de _versículos"
+
+#: ../ui/prefs.glade.h:62 ../ui/prefs.gtkbuilder.h:66
+msgid "BibleSync navigation will use Xiphos' sidebar verse list."
+msgstr "BibleSync utilizará la lista de versículos lateral de Xiphos"
+
+#: ../ui/prefs.glade.h:63 ../ui/prefs.gtkbuilder.h:67
+msgid "BSP nav verse list radio button"
+msgstr "Botón de opción de BSP navegación de versículos"
+
+#: ../ui/prefs.glade.h:64 ../ui/prefs.gtkbuilder.h:68
+msgid "_Keyboard only"
+msgstr ""
+
+#: ../ui/prefs.glade.h:65 ../ui/prefs.gtkbuilder.h:69
+msgid ""
+"When checked, do not transmit every time Xiphos navigates; instead, transmit "
+"only using keyboard shortcut (Ctrl-Shift-Alt-N)."
+msgstr ""
+
+#: ../ui/prefs.glade.h:66 ../ui/prefs.gtkbuilder.h:70
+#, fuzzy
+msgid "BSP keyboard button"
+msgstr "Botón de opción de BSP personal"
+
+#: ../ui/prefs.glade.h:67 ../ui/prefs.gtkbuilder.h:72
+#, fuzzy
+msgid "<i>Listen:</i>"
+msgstr "<b>Lista de nombres</b>"
+
+#: ../ui/prefs.glade.h:68 ../ui/prefs.gtkbuilder.h:71
+msgid "Xiphos will listen to Speakers according to choice here."
+msgstr "Determinar como Xiphos escuchará a los oradores"
+
+#: ../ui/prefs.glade.h:69 ../ui/prefs.gtkbuilder.h:73
+msgid "Selective"
+msgstr "Selectivo"
+
+#: ../ui/prefs.glade.h:70 ../ui/prefs.gtkbuilder.h:74
+msgid "Choose the Speakers to be followed."
+msgstr "Elegir los oradores a seguir."
+
+#: ../ui/prefs.glade.h:71 ../ui/prefs.gtkbuilder.h:75
+msgid "BSP listen some radio button"
+msgstr "Botón de opción BSP escuchar algunos"
+
+#: ../ui/prefs.glade.h:72 ../ui/prefs.gtkbuilder.h:76
+msgid "All"
+msgstr "Todos"
+
+#: ../ui/prefs.glade.h:73 ../ui/prefs.gtkbuilder.h:77
+msgid "All Speakers will be followed."
+msgstr "Seguir a todos los oradores"
+
+#: ../ui/prefs.glade.h:74 ../ui/prefs.gtkbuilder.h:78
+msgid "BSP listen all radio button"
+msgstr "Botón de opción BSP seguir todos"
+
+#: ../ui/prefs.glade.h:75 ../ui/prefs.gtkbuilder.h:79
+msgid "None"
+msgstr "Ninguno"
+
+#: ../ui/prefs.glade.h:76 ../ui/prefs.gtkbuilder.h:80
+msgid "No Speakers will be followed."
+msgstr "No seguir a ningún orador"
+
+#: ../ui/prefs.glade.h:77 ../ui/prefs.gtkbuilder.h:81
+msgid "BSP listen none radio button"
+msgstr "Botón de opción BSP seguir ninguno"
+
+#: ../ui/prefs.glade.h:78 ../ui/prefs.gtkbuilder.h:83
+#, fuzzy
+msgid "<i>Special:</i>"
+msgstr "Especial"
+
+#: ../ui/prefs.glade.h:79 ../ui/prefs.gtkbuilder.h:82
+msgid ""
+"Additional traces can be presented during BibleSync operation by enabling "
+"presence, mismatch, and debug. Beware enabling these, they can be very "
+"chatty. Also, decide whether to allow group parameter as Xiphos' tab number."
+msgstr ""
+"Al habilitar presencia, desjustes y depuración, se pueden mostrar mensajes "
+"adicionales de BibleSync. Sin embargo, considere que éstos producen mucho "
+"texto. Además, decida si permitirá los parámetros de grupo como números de "
+"pestaña de Xiphos."
+
+#: ../ui/prefs.glade.h:80 ../ui/prefs.gtkbuilder.h:84
+msgid "Presence"
+msgstr "Presencia"
+
+#: ../ui/prefs.glade.h:81 ../ui/prefs.gtkbuilder.h:85
+msgid "Presence announcements will be shown in dialogs."
+msgstr "Mostrar anuncios de presencia en los díalogos"
+
+#: ../ui/prefs.glade.h:82 ../ui/prefs.gtkbuilder.h:86
+msgid "BSP presence button"
+msgstr "Botón BSP presencia"
+
+#: ../ui/prefs.glade.h:83 ../ui/prefs.gtkbuilder.h:87
+msgid "Mismatch"
+msgstr "Desajustes"
+
+#: ../ui/prefs.glade.h:84 ../ui/prefs.gtkbuilder.h:88
+msgid "Mismatches from your session will be shown in dialogs."
+msgstr "Mostrar desajustes de la sesión en diálogos"
+
+#: ../ui/prefs.glade.h:85 ../ui/prefs.gtkbuilder.h:89
+msgid "BSP mismatch button"
+msgstr "Botón BSP desajustes"
+
+#: ../ui/prefs.glade.h:86 ../ui/prefs.gtkbuilder.h:90
+msgid "Debug"
+msgstr "Depuración"
+
+#: ../ui/prefs.glade.h:87 ../ui/prefs.gtkbuilder.h:91
+msgid "Packet tracing."
+msgstr "Ratreo de paquetes"
+
+#: ../ui/prefs.glade.h:88 ../ui/prefs.gtkbuilder.h:92
+msgid "BSP event debug button"
+msgstr "Botón BSP depuración"
+
+#: ../ui/prefs.glade.h:89 ../ui/prefs.gtkbuilder.h:93
+msgid "_Group as tab"
+msgstr "A_grupar como pestaña"
+
+#: ../ui/prefs.glade.h:90 ../ui/prefs.gtkbuilder.h:94
+msgid ""
+"Interpret the protocol's group number parameter as Xiphos' tab number. "
+"Disabling this may be necessary if some Speakers' use of group number is not "
+"appropriate as a tab number."
+msgstr ""
+"Interpretar los números de grupo del protocolo como números de pestaña de "
+"Xiphos. Será necesario desactivar esta opción si el uso que algunos oradores "
+"hacen del número de grupo no es apto para ser número de pestaña."
+
+#: ../ui/prefs.glade.h:91 ../ui/prefs.gtkbuilder.h:95
+msgid "BSP event group-as-tab button"
+msgstr "Botón BSP grupo como pestaña"
+
+#: ../ui/prefs.glade.h:93 ../ui/prefs.gtkbuilder.h:97
+msgid "<b>General</b>"
+msgstr "<b>General</b>"
+
+#: ../ui/prefs.glade.h:94 ../ui/prefs.gtkbuilder.h:98
+msgid ""
+"Select a particular language for interface display, other than your usual "
+"setting"
+msgstr ""
+"Seleccionar un idioma en particular para mostrar la interfaz, aparte de la "
+"selección habitual"
+
+#: ../ui/prefs.glade.h:95 ../ui/prefs.gtkbuilder.h:99
+#, fuzzy
+msgid "Locale (requires restart)"
+msgstr "Idioma especial (requiere reiniciar)"
+
+#: ../ui/prefs.glade.h:96 ../ui/prefs.gtkbuilder.h:100
+#, fuzzy
+msgid "Locale Combo"
+msgstr "Combo para el idioma especial"
+
+#: ../ui/prefs.glade.h:97 ../ui/prefs.gtkbuilder.h:101
+msgid "Show splash screen at start up"
+msgstr "Mostrar pantalla de bienvenida al iniciar"
+
+#: ../ui/prefs.glade.h:98 ../ui/prefs.gtkbuilder.h:102
+msgid "Show Daily Devotion at start up"
+msgstr "Mostrar devocional diario al iniciar"
+
+#: ../ui/prefs.glade.h:99 ../ui/prefs.gtkbuilder.h:103
+msgid ""
+"If you have set a preferred daily devotion module, its entry for today will "
+"be shown at startup."
+msgstr ""
+"Mostrar la entrada del día de hoy si se ha seleccionado un módulo de "
+"devocionales."
+
+#: ../ui/prefs.glade.h:100 ../ui/prefs.gtkbuilder.h:104
+msgid "Use default Dictionary"
+msgstr "Utilizar diccionario predeterminado"
+
+#: ../ui/prefs.glade.h:101 ../ui/prefs.gtkbuilder.h:105
+msgid ""
+"Make double-click of a word always use default dictionary instead of "
+"dictionary currently displayed"
+msgstr ""
+"Mostrar el diccionario predeterminado en lugar del que se muestra "
+"actualmente al hacer doble clic sobre una palabra"
+
+#: ../ui/prefs.glade.h:102 ../ui/prefs.gtkbuilder.h:106
+msgid "Use default Dictionary Checkbox"
+msgstr "Marca para utilizar el diccionario predeterminado"
+
+#: ../ui/prefs.glade.h:103 ../ui/prefs.gtkbuilder.h:107
+msgid "Scroll to Previous/Next Chapter"
+msgstr "Desplazarse al capítulo siguiente/anterior"
+
+#: ../ui/prefs.glade.h:104 ../ui/prefs.gtkbuilder.h:108
+msgid "Use Bible Text scroll bar to scroll to previous or next chapter"
+msgstr ""
+"Utilice las barras de desplazamiento del texto bíblico para desplazarse al "
+"capítulo siguiente o anterior."
+
+#: ../ui/prefs.glade.h:105 ../ui/prefs.gtkbuilder.h:109
+msgid "Scroll to Previous/Next Chapter Checkbox"
+msgstr "Marca para desplazarse al capítulo siguiente/anterior"
+
+#: ../ui/prefs.glade.h:106 ../ui/prefs.gtkbuilder.h:110
+msgid "Resize images"
+msgstr "Redimensionar imágenes"
+
+#: ../ui/prefs.glade.h:107 ../ui/prefs.gtkbuilder.h:111
+msgid "Automatically resize image content to fit the pane"
+msgstr "Ajustar automáticamente las imágenes a la ventana"
+
+#: ../ui/prefs.glade.h:108 ../ui/prefs.gtkbuilder.h:112
+msgid "Resize images checkbox"
+msgstr "Marca de redimensionar imágenes"
+
+#: ../ui/prefs.glade.h:109 ../ui/prefs.gtkbuilder.h:113
+msgid "Highlight current verse"
+msgstr "Resaltar el versículo actual"
+
+#: ../ui/prefs.glade.h:110 ../ui/prefs.gtkbuilder.h:114
+msgid "Apply high-contrast highlight to current verse - see color pickers"
+msgstr ""
+"Aplicar resaltado de alto contraste al versículo actual - vea el selector de "
+"color"
+
+#: ../ui/prefs.glade.h:111 ../ui/prefs.gtkbuilder.h:115
+msgid "Highlight current verse check box"
+msgstr "Marca para resaltar el versículo actual"
+
+#: ../ui/prefs.glade.h:112 ../ui/prefs.gtkbuilder.h:116
+msgid "Highlight user annotations"
+msgstr "Marcar anotación del usuario"
+
+#: ../ui/prefs.glade.h:113 ../ui/prefs.gtkbuilder.h:117
+msgid "Use inverted highlight on user-annotated verses"
+msgstr "Aplicar resaltado de alto contraste al a las anotaciones de usuario"
+
+#: ../ui/prefs.glade.h:114 ../ui/prefs.gtkbuilder.h:118
+msgid "Highlight user annotations check box"
+msgstr "Marca para resaltar anotaciones de usuario"
+
+#: ../ui/prefs.glade.h:115 ../ui/prefs.gtkbuilder.h:119
+msgid "Cross-references in verse list"
+msgstr "Referencias cruzadas en lista de versículos"
+
+#: ../ui/prefs.glade.h:116 ../ui/prefs.gtkbuilder.h:120
+msgid "Use the verse list for Bible cross-references instead of the previewer"
+msgstr ""
+"Mostrar referencias cruzadas en la lista de versículos en lugar de en la "
+"vista previa"
+
+#: ../ui/prefs.glade.h:117 ../ui/prefs.gtkbuilder.h:121
+msgid "Xrefs in verse list check box"
+msgstr "Marca para referencias cruzadas en lista de versículos"
+
+#: ../ui/prefs.glade.h:118 ../ui/prefs.gtkbuilder.h:122
+msgid "Enable Prayer Lists"
+msgstr "Habilitar listas de oración"
+
+#: ../ui/prefs.glade.h:119 ../ui/prefs.gtkbuilder.h:123
+msgid "Make journals/prayer lists available"
+msgstr "Habilitar diarios y listas de oración"
+
+#: ../ui/prefs.glade.h:120 ../ui/prefs.gtkbuilder.h:124
+msgid "Enable Prayer Lists Checkbox"
+msgstr "Marca para habilitar listas de oración"
+
+#: ../ui/prefs.glade.h:121 ../ui/prefs.gtkbuilder.h:125
+msgid "Enable Statusbar"
+msgstr ""
+
+#: ../ui/prefs.glade.h:122
+msgid "Enable/Disable Statusbar."
+msgstr ""
+
+#: ../ui/prefs.glade.h:123 ../ui/prefs.gtkbuilder.h:127
+#, fuzzy
+msgid "Enable Statusbar Checkbox"
+msgstr "Marca para habilitar listas de oración"
+
+#: ../ui/prefs.glade.h:124 ../ui/prefs.gtkbuilder.h:128
+msgid "Parallel color alternation"
+msgstr ""
+
+#: ../ui/prefs.glade.h:125 ../ui/prefs.gtkbuilder.h:129
+msgid "Parallel window can use alternating foreground/background."
+msgstr ""
+
+#: ../ui/prefs.glade.h:126 ../ui/prefs.gtkbuilder.h:130
+#, fuzzy
+msgid "Enable Parallel Alternation Checkbox"
+msgstr "Marca para habilitar listas de oración"
+
+#: ../ui/prefs.glade.h:127 ../ui/prefs.gtkbuilder.h:132
+msgid "Verse number"
+msgstr "Número de versículo"
+
+#: ../ui/prefs.glade.h:128 ../ui/prefs.gtkbuilder.h:131
+msgid "Offset the verse number in several ways"
+msgstr "Desplazar el número de versículo de varias maneras"
+
+#: ../ui/prefs.glade.h:130 ../ui/prefs.gtkbuilder.h:134
+msgid "Show verse number in bold text"
+msgstr "Mostrar números de versículos en negrita"
+
+#: ../ui/prefs.glade.h:131 ../ui/prefs.gtkbuilder.h:135
+msgid "Verse number bold checkbox"
+msgstr "Tamaño de número de versículo en negrita"
+
+#: ../ui/prefs.glade.h:132 ../ui/prefs.gtkbuilder.h:136
+msgid "Brackets"
+msgstr "Corchetes"
+
+#: ../ui/prefs.glade.h:133 ../ui/prefs.gtkbuilder.h:137
+msgid "Show verse number with [surrounding brackets]"
+msgstr "Mostrar números de versículos [rodeados por corchetes]"
+
+#: ../ui/prefs.glade.h:134 ../ui/prefs.gtkbuilder.h:138
+msgid "Verse number bracket checkbox"
+msgstr "Marca para números de versículos con corchetes"
+
+#: ../ui/prefs.glade.h:135 ../ui/prefs.gtkbuilder.h:139
+msgid "Superscript"
+msgstr "Superíndice"
+
+#: ../ui/prefs.glade.h:136 ../ui/prefs.gtkbuilder.h:140
+msgid "Show verse number as a superscript"
+msgstr "Mostrar números de versículos como superíndices"
+
+#: ../ui/prefs.glade.h:137 ../ui/prefs.gtkbuilder.h:141
+msgid "Verse number superscript checkbox"
+msgstr "Marca de número de versículos como superíndice"
+
+#: ../ui/prefs.glade.h:138 ../ui/prefs.gtkbuilder.h:142
+msgid "StudyPad default directory"
+msgstr "Carpeta por defecto para StudyPad"
+
+#: ../ui/prefs.glade.h:139 ../ui/prefs.gtkbuilder.h:143
+msgid "Select A Directory"
+msgstr "Seleccionar carpeta"
+
+#: ../ui/prefs.glade.h:140 ../ui/prefs.gtkbuilder.h:144
+msgid "StudyPad default directory combo"
+msgstr "Combo para el directorio predeterminado de StudyPad"
+
+#: ../ui/prefs.glade.h:141 ../ui/prefs.gtkbuilder.h:145
+msgid "General Misc"
+msgstr "Miscelánea General"
+
+#: ../ui/prefs.glade.h:142 ../ui/prefs.gtkbuilder.h:146
+msgid "<b>Main Window Modules</b>"
+msgstr "<b>Módulos de la ventana principal</b>"
+
+#: ../ui/prefs.glade.h:143 ../ui/prefs.gtkbuilder.h:147
+msgid "Biblical Text"
+msgstr "Texto bíblico"
+
+#: ../ui/prefs.glade.h:144 ../ui/prefs.gtkbuilder.h:148
+msgid "Change Biblical Text Combo"
+msgstr "Combo para texto bíblico"
+
+#: ../ui/prefs.glade.h:146 ../ui/prefs.gtkbuilder.h:150
+msgid "Change Commentary Combo"
+msgstr "Combo para comentario"
+
+#: ../ui/prefs.glade.h:148 ../ui/prefs.gtkbuilder.h:152
+msgid "Change Dictionary Combo"
+msgstr "Combo para diccionario"
+
+#: ../ui/prefs.glade.h:150 ../ui/prefs.gtkbuilder.h:154
+msgid "Change Book Combo"
+msgstr "Combo para libro"
+
+#: ../ui/prefs.glade.h:151 ../ui/prefs.gtkbuilder.h:155
+#: ../ui/search-dialog.glade.h:22 ../ui/search-dialog.gtkbuilder.h:23
+msgid "<b>Modules</b>"
+msgstr "<b>Módulos</b>"
+
+#: ../ui/prefs.glade.h:152 ../ui/prefs.gtkbuilder.h:156
+#: ../ui/search-dialog.glade.h:86 ../ui/search-dialog.gtkbuilder.h:86
+msgid "Clear all modules from the list"
+msgstr "Quitar todos los módulos de la lista"
+
+#: ../ui/prefs.glade.h:153 ../ui/prefs.gtkbuilder.h:157
+#: ../ui/search-dialog.glade.h:87 ../ui/search-dialog.gtkbuilder.h:87
+msgid "Clear Modules from List Button"
+msgstr "Botón de limpieza de la lista de módulos"
+
+#: ../ui/prefs.glade.h:154 ../ui/prefs.gtkbuilder.h:158
+#: ../ui/search-dialog.glade.h:88 ../ui/search-dialog.gtkbuilder.h:88
+msgid "Remove the selected module from the list"
+msgstr "Eliminar el módulo seleccionado de la lista"
+
+#: ../ui/prefs.glade.h:155 ../ui/prefs.gtkbuilder.h:159
+#: ../ui/search-dialog.glade.h:89 ../ui/search-dialog.gtkbuilder.h:89
+msgid "Delete Selected Module From List Button"
+msgstr "Botón para borrar el módulo seleccionado de la lista"
+
+#: ../ui/prefs.glade.h:156 ../ui/prefs.gtkbuilder.h:160
+msgid "Open a dialog to select modules"
+msgstr "Abrir diálogo para seleccionar módulos"
+
+#: ../ui/prefs.glade.h:157 ../ui/prefs.gtkbuilder.h:161
+#: ../ui/search-dialog.glade.h:91 ../ui/search-dialog.gtkbuilder.h:91
+msgid "Add Modules"
+msgstr "Añadir módulos"
+
+#: ../ui/prefs.glade.h:158 ../ui/prefs.gtkbuilder.h:162
+#: ../ui/search-dialog.glade.h:92 ../ui/search-dialog.gtkbuilder.h:92
+msgid "Open Selection Dialog Button"
+msgstr "Botón de Abrir diálogo de selección"
+
+#: ../ui/prefs.glade.h:159 ../ui/prefs.gtkbuilder.h:163
+msgid "Modules Parallel"
+msgstr "Paralelo de Módulos"
+
+#: ../ui/prefs.glade.h:160 ../ui/prefs.gtkbuilder.h:164
+msgid "<b>Special Purpose Modules</b>"
+msgstr "<b>Módulos especiales</b>"
+
+#: ../ui/prefs.glade.h:161 ../ui/prefs.gtkbuilder.h:165
+msgid "Daily Devotional"
+msgstr "Devocional diario"
+
+#: ../ui/prefs.glade.h:162 ../ui/prefs.gtkbuilder.h:166
+msgid "Daily Devotional Combo"
+msgstr "Combo para el devocional diario"
+
+#: ../ui/prefs.glade.h:163 ../ui/prefs.gtkbuilder.h:167
+msgid "Hebrew Lexicon"
+msgstr "Léxico hebreo"
+
+#: ../ui/prefs.glade.h:164 ../ui/prefs.gtkbuilder.h:168
+msgid "Hebrew Lexicon Combo"
+msgstr "Combo para el léxico hebreo"
+
+#: ../ui/prefs.glade.h:165 ../ui/prefs.gtkbuilder.h:169
+msgid "Greek Lexicon"
+msgstr "Léxico griego"
+
+#: ../ui/prefs.glade.h:166 ../ui/prefs.gtkbuilder.h:170
+msgid "Greek Lexicon Combo"
+msgstr "Combo para el léxico griego"
+
+#: ../ui/prefs.glade.h:167 ../ui/prefs.gtkbuilder.h:171
+msgid "Default Dictionary"
+msgstr "Diccionario predeterminado"
+
+#: ../ui/prefs.glade.h:168 ../ui/prefs.gtkbuilder.h:172
+msgid "Change Default Dictionary Combo"
+msgstr "Combo para diccionario predeterminado"
+
+#: ../ui/prefs.glade.h:169 ../ui/prefs.gtkbuilder.h:173
+msgid "Personal Notes"
+msgstr "Notas personales"
+
+#: ../ui/prefs.glade.h:170 ../ui/prefs.gtkbuilder.h:174
+msgid "Change Personal Notes Combo"
+msgstr "Combo para notas personales"
+
+#: ../ui/prefs.glade.h:171 ../ui/prefs.gtkbuilder.h:175
+msgid "Modules Misc"
+msgstr "Miscelánea de módulos"
+
+#: ../ui/prefs.gtkbuilder.h:1
+msgid "-2"
+msgstr "-2"
+
+#: ../ui/prefs.gtkbuilder.h:2
+msgid "-1"
+msgstr "-1"
+
+#: ../ui/prefs.gtkbuilder.h:4
+msgid "+1"
+msgstr "+1"
+
+#: ../ui/prefs.gtkbuilder.h:5
+msgid "+2"
+msgstr "+2"
+
+#: ../ui/prefs.gtkbuilder.h:6
+msgid "+3"
+msgstr "+3"
+
+#: ../ui/prefs.gtkbuilder.h:7
+msgid "+4"
+msgstr "+4"
+
+#: ../ui/prefs.gtkbuilder.h:8
+msgid "+5"
+msgstr "+5"
+
+#: ../ui/prefs.gtkbuilder.h:10
+#, fuzzy
+msgid "2"
+msgstr "-2"
+
+#: ../ui/prefs.gtkbuilder.h:11
+#, fuzzy
+msgid "3"
+msgstr "+3"
+
+#: ../ui/prefs.gtkbuilder.h:12
+#, fuzzy
+msgid "4"
+msgstr "+4"
+
+#: ../ui/prefs.gtkbuilder.h:126
+#, fuzzy
+msgid "Enable/disable the Statusbar"
+msgstr "Activar BybleSync para oradores"
+
+#: ../ui/search-dialog.glade.h:1 ../ui/search-dialog.gtkbuilder.h:1
+msgid "Advanced Search"
+msgstr "Búsqueda avanzada"
+
+#: ../ui/search-dialog.glade.h:2 ../ui/search-dialog.gtkbuilder.h:2
+msgid "_Lucene Search Syntax"
+msgstr "Sintaxis de búsqueda _Lucene"
+
+#: ../ui/search-dialog.glade.h:3 ../ui/search-dialog.gtkbuilder.h:3
+msgid ""
+"Open a brief explanation of the syntax used for optimized \"lucene\" "
+"searches."
+msgstr "Abrir una breve descripción de la sintaxis de búsqueda \"lucene\""
+
+#: ../ui/search-dialog.glade.h:4 ../ui/search-dialog.gtkbuilder.h:4
+msgid "_Attribute Search"
+msgstr "Búsqueda por _atributos"
+
+#: ../ui/search-dialog.glade.h:5 ../ui/search-dialog.gtkbuilder.h:5
+msgid "Open a brief explanation of attribute-based searches."
+msgstr "Abrir una breve descripción de la búsqueda basada en atributos"
+
+#: ../ui/search-dialog.glade.h:6 ../ui/search-dialog.gtkbuilder.h:7
+msgid "For: "
+msgstr ""
+
+#: ../ui/search-dialog.glade.h:7 ../ui/search-dialog.gtkbuilder.h:8
+msgid "Main Search Entry"
+msgstr "Entrada de búsqueda principal"
+
+#: ../ui/search-dialog.glade.h:8 ../ui/search-dialog.gtkbuilder.h:9
+msgid "Start/stop searching"
+msgstr "Iniciar/detener búsqueda"
+
+#: ../ui/search-dialog.glade.h:9 ../ui/search-dialog.gtkbuilder.h:10
+msgid "Find Button"
+msgstr "Botón de buscar"
+
+#: ../ui/search-dialog.glade.h:10 ../ui/search-dialog.gtkbuilder.h:11
+msgid "Search Criteria Treeview"
+msgstr "Vista de árbol de criterios de búsqueda"
+
+#: ../ui/search-dialog.glade.h:11 ../ui/search-dialog.gtkbuilder.h:12
+msgid "<b>Scope</b>"
+msgstr "<b>Alcance</b>"
+
+#: ../ui/search-dialog.glade.h:12 ../ui/search-dialog.gtkbuilder.h:14
+msgid "Search entire module"
+msgstr "Buscar en todo el módulo"
+
+#: ../ui/search-dialog.glade.h:13 ../ui/search-dialog.gtkbuilder.h:13
+msgid "Entire module"
+msgstr "Todo el módulo"
+
+#: ../ui/search-dialog.glade.h:14 ../ui/search-dialog.gtkbuilder.h:15
+msgid "Entire module radiobutton"
+msgstr "Botón de opción de todo el módulo"
+
+#: ../ui/search-dialog.glade.h:15 ../ui/search-dialog.gtkbuilder.h:17
+msgid "Use the results of the last search as the scope of the search"
+msgstr ""
+"Utilizar los últimos resultados de búsqueda como el alcance de esta búsqueda"
+
+#: ../ui/search-dialog.glade.h:16 ../ui/search-dialog.gtkbuilder.h:16
+msgid "Current results"
+msgstr "Resultados actuales"
+
+#: ../ui/search-dialog.glade.h:17 ../ui/search-dialog.gtkbuilder.h:18
+msgid "Current results radiobutton"
+msgstr "Botón de opción de resultados actuales"
+
+#: ../ui/search-dialog.glade.h:18 ../ui/search-dialog.gtkbuilder.h:20
+msgid "Use a custom range for the scope of the search"
+msgstr "Utilizar un rango personalizado como alcance de la búsqueda"
+
+#: ../ui/search-dialog.glade.h:19 ../ui/search-dialog.gtkbuilder.h:19
+msgid "Custom verse range"
+msgstr "Rango de versículos personalizado"
+
+#: ../ui/search-dialog.glade.h:20 ../ui/search-dialog.gtkbuilder.h:21
+msgid "Custom verse range radiobutton"
+msgstr "Botón de opción del rango de versículos personalizado"
+
+#: ../ui/search-dialog.glade.h:21 ../ui/search-dialog.gtkbuilder.h:22
+msgid "Custom Range Selector Combo"
+msgstr "Combo del selector de rango personalizado"
+
+#: ../ui/search-dialog.glade.h:23 ../ui/search-dialog.gtkbuilder.h:25
+msgid "Use a single module for the search"
+msgstr "Utilizar un sólo módulo para la búsqueda"
+
+#: ../ui/search-dialog.glade.h:24 ../ui/search-dialog.gtkbuilder.h:24
+msgid "Single module"
+msgstr "Un sólo módulo"
+
+#: ../ui/search-dialog.glade.h:25 ../ui/search-dialog.gtkbuilder.h:26
+msgid "Single module radiobutton"
+msgstr "Botón de opción de un sólo módulo"
+
+#: ../ui/search-dialog.glade.h:26 ../ui/search-dialog.gtkbuilder.h:28
+msgid "Use the current module list for the search"
+msgstr "Utilizar la lista de módulos actual para la búsqueda"
+
+#: ../ui/search-dialog.glade.h:27 ../ui/search-dialog.gtkbuilder.h:27
+msgid "Module list"
+msgstr "Lista de módulos"
+
+#: ../ui/search-dialog.glade.h:28 ../ui/search-dialog.gtkbuilder.h:29
+msgid "Module list radiobutton"
+msgstr "Botón de opción de lista de módulos"
+
+#: ../ui/search-dialog.glade.h:29 ../ui/search-dialog.gtkbuilder.h:31
+msgid "Use a custom module list for the search"
+msgstr "Utilizar un lista de módulos personalizada para la búsqueda"
+
+#: ../ui/search-dialog.glade.h:30 ../ui/search-dialog.gtkbuilder.h:30
+msgid "Custom module list"
+msgstr "Lista de módulos personalizada"
+
+#: ../ui/search-dialog.glade.h:31 ../ui/search-dialog.gtkbuilder.h:32
+msgid "Custom module list radiobutton"
+msgstr "Botón de opción de la lista de módulos personalizada"
+
+#: ../ui/search-dialog.glade.h:32
+msgid "Custom Module List Combo"
+msgstr "Combo de la lista de módulos"
+
+#: ../ui/search-dialog.glade.h:33 ../ui/search-dialog.gtkbuilder.h:33
+msgid "<b>Search Type</b>"
+msgstr "<b>Tipo de búsqueda</b>"
+
+#: ../ui/search-dialog.glade.h:34 ../ui/search-dialog.gtkbuilder.h:35
+msgid ""
+"Fast, featureful, index-based search\n"
+"Indexes must have been built beforehand:\n"
+"See Module Manager's maintenance functions"
+msgstr ""
+"Búsqueda útil y rápida basada en el índice\n"
+"Los índices deben haber sido previamente construidos:\n"
+"Vea la sección de Mantenimiento del Gestor de Módulos"
+
+#: ../ui/search-dialog.glade.h:38 ../ui/search-dialog.gtkbuilder.h:38
+msgid "Optimized (\"Lucene\") radiobutton"
+msgstr "Botón de opción de Optimizado (\"Lucene\")"
+
+#: ../ui/search-dialog.glade.h:40 ../ui/search-dialog.gtkbuilder.h:40
+#, fuzzy
+msgid "Multi-word radiobutton"
+msgstr "Botón de opción de multi-palabra"
+
+#: ../ui/search-dialog.glade.h:42 ../ui/search-dialog.gtkbuilder.h:42
+msgid "Regular expression radiobutton"
+msgstr "Botón de opción de expresión regular"
+
+#: ../ui/search-dialog.glade.h:44 ../ui/search-dialog.gtkbuilder.h:44
+msgid "Exact phrase radiobutton"
+msgstr "Botón de opción de frase exacta"
+
+#: ../ui/search-dialog.glade.h:45 ../ui/search-dialog.gtkbuilder.h:46
+msgid "Make selections on the Attribute Search tab"
+msgstr "Haga selecciones en la pestaña de Búsqueda por Atributos"
+
+#: ../ui/search-dialog.glade.h:46 ../ui/search-dialog.gtkbuilder.h:45
+msgid "Attributes"
+msgstr "Atributos"
+
+#: ../ui/search-dialog.glade.h:47 ../ui/search-dialog.gtkbuilder.h:47
+msgid "Attributes radiobutton"
+msgstr "Botón de opción de atributos"
+
+#: ../ui/search-dialog.glade.h:48 ../ui/search-dialog.gtkbuilder.h:48
+msgid "<b>Options</b>"
+msgstr "<b>Opciones</b>"
+
+#: ../ui/search-dialog.glade.h:50 ../ui/search-dialog.gtkbuilder.h:50
+msgid "Match case checkbox"
+msgstr "Marca de coincidir mayúsculas"
+
+#: ../ui/search-dialog.glade.h:51 ../ui/search-dialog.gtkbuilder.h:51
+msgid "Search  Criteria"
+msgstr "Criterios de búsqueda"
+
+#: ../ui/search-dialog.glade.h:52 ../ui/search-dialog.gtkbuilder.h:52
+msgid "Show in main window"
+msgstr "Mostrar en la ventana principal"
+
+#: ../ui/search-dialog.glade.h:53 ../ui/search-dialog.gtkbuilder.h:53
+msgid "Save search results as bookmarks"
+msgstr "Guardar los resultados de búsqueda como marcadores"
+
+#: ../ui/search-dialog.glade.h:54 ../ui/search-dialog.gtkbuilder.h:54
+msgid "Export current search results"
+msgstr "Exportar los resultados de búsqueda actuales"
+
+#: ../ui/search-dialog.glade.h:55 ../ui/search-dialog.gtkbuilder.h:55
+msgid "Export"
+msgstr "Exportar"
+
+#: ../ui/search-dialog.glade.h:56 ../ui/search-dialog.gtkbuilder.h:56
+msgid "Clear lists for new search"
+msgstr "Limpiar listas para nueva búsqueda"
+
+#: ../ui/search-dialog.glade.h:57 ../ui/search-dialog.gtkbuilder.h:57
+msgid "<b>Found</b>"
+msgstr "<b>Encontrado</b>"
+
+#: ../ui/search-dialog.glade.h:58 ../ui/search-dialog.gtkbuilder.h:59
+msgid "Result Summary Window"
+msgstr "Ventana de resumen de resultados"
+
+#: ../ui/search-dialog.glade.h:59 ../ui/search-dialog.gtkbuilder.h:58
+msgid "Result Summary Table"
+msgstr "Tabla de resumen de resultados"
+
+#: ../ui/search-dialog.glade.h:60 ../ui/search-dialog.gtkbuilder.h:60
+msgid "<b>Search Results</b>"
+msgstr "<b>Resultados de la búsqueda</b>"
+
+#: ../ui/search-dialog.glade.h:61 ../ui/search-dialog.gtkbuilder.h:61
+msgid "<b>Preview</b>"
+msgstr "<b>Vista previa</b>"
+
+#: ../ui/search-dialog.glade.h:62 ../ui/search-dialog.gtkbuilder.h:62
+msgid "Results"
+msgstr "Resultados"
+
+#: ../ui/search-dialog.glade.h:63 ../ui/search-dialog.gtkbuilder.h:63
+msgid "Create new custom range"
+msgstr "Crear un nuevo rango personalizado"
+
+#: ../ui/search-dialog.glade.h:64 ../ui/search-dialog.gtkbuilder.h:64
+msgid "New Range Button"
+msgstr "Botón de Nuevo rango"
+
+#: ../ui/search-dialog.glade.h:65 ../ui/search-dialog.gtkbuilder.h:65
+msgid "Save custom range"
+msgstr "Guardar rango personalizado"
+
+#: ../ui/search-dialog.glade.h:66 ../ui/search-dialog.gtkbuilder.h:66
+msgid "Save Range Button"
+msgstr "Botón de Guardar rango"
+
+#: ../ui/search-dialog.glade.h:67 ../ui/search-dialog.gtkbuilder.h:67
+msgid "Delete selected range"
+msgstr "Borrar el rango seleccionado"
+
+#: ../ui/search-dialog.glade.h:68 ../ui/search-dialog.gtkbuilder.h:68
+msgid "Delete Range Button"
+msgstr "Botón para borrar el rango"
+
+#: ../ui/search-dialog.glade.h:69 ../ui/search-dialog.gtkbuilder.h:69
+msgid "<b>Ranges</b>"
+msgstr "<b>Rangos</b>"
+
+#: ../ui/search-dialog.glade.h:70 ../ui/search-dialog.gtkbuilder.h:70
+msgid "<b>Range Name</b>"
+msgstr "<b>Nombre del rango</b>"
+
+#: ../ui/search-dialog.glade.h:71 ../ui/search-dialog.gtkbuilder.h:71
+msgid "Range Name Entry"
+msgstr "Entrada de nombre de rango"
+
+#: ../ui/search-dialog.glade.h:72 ../ui/search-dialog.gtkbuilder.h:72
+msgid "<b>Range Definition</b>"
+msgstr "<b>Definición del rango</b>"
+
+#: ../ui/search-dialog.glade.h:73 ../ui/search-dialog.gtkbuilder.h:73
+msgid "Range Definition Entry"
+msgstr "Entrada de definición de rango"
+
+#: ../ui/search-dialog.glade.h:74 ../ui/search-dialog.gtkbuilder.h:74
+msgid "e.g. Matt-John;Rev4"
+msgstr "ej. Mateo-Juan;Apocalipsis4"
+
+#: ../ui/search-dialog.glade.h:75 ../ui/search-dialog.gtkbuilder.h:75
+msgid "Custom Range Preview"
+msgstr "Vista previa del rango personalizado"
+
+#: ../ui/search-dialog.glade.h:76 ../ui/search-dialog.gtkbuilder.h:76
+msgid "Custom Verse Ranges"
+msgstr "Rangos de versículo personalizados"
+
+#: ../ui/search-dialog.glade.h:77 ../ui/search-dialog.gtkbuilder.h:77
+msgid "Create a new module list"
+msgstr "Crear una nueva lista de módulos"
+
+#: ../ui/search-dialog.glade.h:78 ../ui/search-dialog.gtkbuilder.h:78
+msgid "New Custom Module List Button"
+msgstr "Botón de Nueva lista de módulos personalizada"
+
+#: ../ui/search-dialog.glade.h:79 ../ui/search-dialog.gtkbuilder.h:79
+msgid "Save the module list"
+msgstr "Guardar la lista de módulos"
+
+#: ../ui/search-dialog.glade.h:80 ../ui/search-dialog.gtkbuilder.h:80
+msgid "Save Custom Module List Button"
+msgstr "Botón de Guardar lista de módulos personalizada"
+
+#: ../ui/search-dialog.glade.h:81 ../ui/search-dialog.gtkbuilder.h:81
+msgid "Delete the selected list"
+msgstr "Borrar la lista seleccionada"
+
+#: ../ui/search-dialog.glade.h:82 ../ui/search-dialog.gtkbuilder.h:82
+msgid "Clear Custom Module List Button"
+msgstr "Botón de limpieza de la lista módulos personalizados"
+
+#: ../ui/search-dialog.glade.h:83 ../ui/search-dialog.gtkbuilder.h:83
+msgid "<b>Module Lists</b>"
+msgstr "<b>Lista de Módulos</b>"
+
+#: ../ui/search-dialog.glade.h:84 ../ui/search-dialog.gtkbuilder.h:84
+msgid "<b>List Name</b>"
+msgstr "<b>Lista de nombres</b>"
+
+#: ../ui/search-dialog.glade.h:85 ../ui/search-dialog.gtkbuilder.h:85
+msgid "Custom Module List Name Entry"
+msgstr "Entrada del nombre de lista de módulos personalizada"
+
+#: ../ui/search-dialog.glade.h:90 ../ui/search-dialog.gtkbuilder.h:90
+msgid "Open a dialog to select modules to add to the list"
+msgstr "Abrir un diálogo para seleccionar módulos que añadir a la lista"
+
+#: ../ui/search-dialog.glade.h:93 ../ui/search-dialog.gtkbuilder.h:93
+msgid "Custom Module Lists"
+msgstr "Lista de módulos personalizada"
+
+#: ../ui/search-dialog.glade.h:94 ../ui/search-dialog.gtkbuilder.h:94
+msgid "<b>Attribute</b>"
+msgstr "<b>Atributo</b>"
+
+#: ../ui/search-dialog.glade.h:95 ../ui/search-dialog.gtkbuilder.h:96
+msgid "Search for Strongs Numbers like G4442 or H1121"
+msgstr "Buscar números de Strong como G4442 ó H1121"
+
+#: ../ui/search-dialog.glade.h:96 ../ui/search-dialog.gtkbuilder.h:95
+msgid "Strongs Numbers"
+msgstr "Números de Strong"
+
+#: ../ui/search-dialog.glade.h:97 ../ui/search-dialog.gtkbuilder.h:97
+msgid "Strongs Numbers radiobutton"
+msgstr "Botón de opción de Números de Strong"
+
+#: ../ui/search-dialog.glade.h:98 ../ui/search-dialog.gtkbuilder.h:99
+msgid "Search for Morphological tags"
+msgstr "Buscar Etiquetas Morfológicas"
+
+#: ../ui/search-dialog.glade.h:100 ../ui/search-dialog.gtkbuilder.h:100
+msgid "Morphological Tags radiobutton"
+msgstr "Botón de opción de Etiquetas Morfológicas"
+
+#: ../ui/search-dialog.glade.h:101 ../ui/search-dialog.gtkbuilder.h:102
+msgid "Search in footnotes"
+msgstr "Buscar Notas al pie"
+
+#: ../ui/search-dialog.glade.h:103 ../ui/search-dialog.gtkbuilder.h:103
+msgid "Footnotes radiobutton"
+msgstr "Botón de opción de notas al pie"
+
+#: ../ui/search-dialog.glade.h:104 ../ui/search-dialog.gtkbuilder.h:104
+msgid "<b>Results Display Options</b>"
+msgstr "<b>Opciones de la muestra de resultados</b>"
+
+#: ../ui/search-dialog.glade.h:105 ../ui/search-dialog.gtkbuilder.h:106
+msgid "In modules that have Strong's Numbers"
+msgstr "En módulos que tienen Números de Strong"
+
+#: ../ui/search-dialog.glade.h:106 ../ui/search-dialog.gtkbuilder.h:105
+msgid "Show Strong's Numbers"
+msgstr "Mostrar Números de Strong"
+
+#: ../ui/search-dialog.glade.h:107 ../ui/search-dialog.gtkbuilder.h:107
+msgid "Show Strong's Numbers checkbox"
+msgstr "Marca de mostrar Números de Strong"
+
+#: ../ui/search-dialog.glade.h:108 ../ui/search-dialog.gtkbuilder.h:109
+msgid "In modules that have Morphological Tags"
+msgstr "En módulos que tienen Etiquetas Morfológicas"
+
+#: ../ui/search-dialog.glade.h:109 ../ui/search-dialog.gtkbuilder.h:108
+msgid "Show Morphological Tags"
+msgstr "Mostrar Etiquetas Morfológicas"
+
+#: ../ui/search-dialog.glade.h:110 ../ui/search-dialog.gtkbuilder.h:110
+msgid "Show Morphological Tags checkbox"
+msgstr "Marca de mostrar Etiquetas Morfológicas"
+
+#: ../ui/search-dialog.glade.h:111 ../ui/search-dialog.gtkbuilder.h:112
+msgid "In modules that have Footnotes"
+msgstr "En módulos que tienen Notas al pie"
+
+#: ../ui/search-dialog.glade.h:112 ../ui/search-dialog.gtkbuilder.h:111
+msgid "Show Footnotes"
+msgstr "Mostra Notas al pie"
+
+#: ../ui/search-dialog.glade.h:113 ../ui/search-dialog.gtkbuilder.h:113
+msgid "Show Footnotes checkbox"
+msgstr "Marca de mostrar notas al pie"
+
+#: ../ui/search-dialog.glade.h:114 ../ui/search-dialog.gtkbuilder.h:114
+msgid "Attribute Search"
+msgstr "Búsqueda por atributos"
+
+#: ../ui/search-dialog.glade.h:115 ../ui/search-dialog.gtkbuilder.h:115
+#: ../ui/selector-prefs.glade.h:1 ../ui/selector-prefs.gtkbuilder.h:1
+msgid "Module Selection"
+msgstr "Selección de módulo"
+
+#: ../ui/search-dialog.gtkbuilder.h:6
+msgid "<b>search module</b>"
+msgstr "<b>Módulo de búsqueda</b>"
+
+#: ../ui/xi-export-bookmarks.glade.h:1
+msgid "Export Bookmark Folder"
+msgstr "Exportar carpeta de marcadores"
+
+#: ../ui/xi-export-bookmarks.glade.h:2
+msgid "<b>Export to:</b>"
+msgstr "<b>Exportar a:</b>"
+
+#: ../ui/xi-export-bookmarks.glade.h:3
+msgid "Xiphos bookmarks"
+msgstr "Marcadores de Xiphos"
+
+#: ../ui/xi-export-bookmarks.glade.h:4
+msgid "Html"
+msgstr "Html"
+
+#: ../ui/xi-export-bookmarks.glade.h:6
+msgid "Include Bible text"
+msgstr "Incluir texto de la Biblia"
+
+#: ../ui/xi-export-bookmarks.glade.h:8
+msgid "gtk-ok"
+msgstr "gtk-ok"
+
+#: ../ui/xi-menus.glade.h:2 ../ui/xi-menus.gtkbuilder.h:2
+msgid "Open Study_pad"
+msgstr "Abrir Cuaderno de _Estudio"
+
+#: ../ui/xi-menus.glade.h:3 ../ui/xi-menus.gtkbuilder.h:3
+msgid "_Open Session"
+msgstr "_Abrir sesión"
+
+#: ../ui/xi-menus.glade.h:4
+msgid "Open a saved tab settings collection"
+msgstr "Abrir una colección de pestañas abiertas"
+
+#: ../ui/xi-menus.glade.h:5 ../ui/xi-menus.gtkbuilder.h:4
+msgid "_Save Session"
+msgstr "_Guardar sesión"
+
+#: ../ui/xi-menus.glade.h:6
+msgid "Save this collection of tab settings"
+msgstr "Guardar este conjunto de configuraciones de pestaña"
+
+#: ../ui/xi-menus.glade.h:7 ../ui/xi-menus.gtkbuilder.h:5
+msgid "_New Prayerlist/Journal"
+msgstr "_Nueva lista de oración/diario"
+
+#: ../ui/xi-menus.glade.h:8
+msgid "Create a new journal or prayerlist from a template"
+msgstr "Crear una lista de oración o diario a partir de plantilla"
+
+#: ../ui/xi-menus.glade.h:10 ../ui/xi-menus.gtkbuilder.h:7
+msgid "_Search"
+msgstr "_Buscar"
+
+#: ../ui/xi-menus.glade.h:11
+msgid "Bring the simple sidebar search forward"
+msgstr "Trear la barra lateral de búsqueda al frente"
+
+#: ../ui/xi-menus.glade.h:12 ../ui/xi-menus.gtkbuilder.h:8
+msgid "_Advanced Search"
+msgstr "Búsqueda A_vanzada"
+
+#: ../ui/xi-menus.glade.h:13
+msgid "Open the advanced search dialog, to run complex queries"
+msgstr "Abrir diálogo de búsqueda avanzada para realizar consultas complejas"
+
+#: ../ui/xi-menus.glade.h:14 ../ui/xi-menus.gtkbuilder.h:9
+msgid "_Preferences"
+msgstr "_Preferencias"
+
+#: ../ui/xi-menus.glade.h:15
+msgid "Use module manager to install and remove Sword modules"
+msgstr "Utilice el Gestor de Módulos para añadir y quitar módulos de Sword"
+
+#: ../ui/xi-menus.glade.h:16 ../ui/xi-menus.gtkbuilder.h:10
+msgid "_Module Manager"
+msgstr "_Gestor de Módulos"
+
+#: ../ui/xi-menus.glade.h:18 ../ui/xi-menus.gtkbuilder.h:12
+msgid "Preview _Daily Devotion"
+msgstr "Vista previa _Devoción diariamente"
+
+#: ../ui/xi-menus.glade.h:19
+msgid "Show today's entry from your selected daily devotional in the previewer"
+msgstr ""
+"Mostrar la entrada de hoy del devocional seleccionado en la vista previa"
+
+#: ../ui/xi-menus.glade.h:20 ../ui/xi-menus.gtkbuilder.h:13
+msgid "_Bible"
+msgstr "_Biblia"
+
+#: ../ui/xi-menus.glade.h:21 ../ui/xi-menus.gtkbuilder.h:14
+msgid "_Preview"
+msgstr "_Previsualizar"
+
+#: ../ui/xi-menus.glade.h:22 ../ui/xi-menus.gtkbuilder.h:15
+msgid "_Commentary/Book"
+msgstr "_Comentario/Libro"
+
+#: ../ui/xi-menus.glade.h:23 ../ui/xi-menus.gtkbuilder.h:16
+msgid "Dictionar_y"
+msgstr "Dicci_onario"
+
+#: ../ui/xi-menus.glade.h:24 ../ui/xi-menus.gtkbuilder.h:17
+msgid "L_ink Tabs"
+msgstr "E_nlazar ventanas"
+
+#: ../ui/xi-menus.glade.h:25
+msgid "Make all tabs' Bibles navigate together"
+msgstr "Hacer que las Biblias de todas las pestañas naveguen juntas"
+
+#: ../ui/xi-menus.glade.h:26 ../ui/xi-menus.gtkbuilder.h:18
+msgid "_Read Aloud"
+msgstr "Lee_r en voz alta"
+
+#: ../ui/xi-menus.glade.h:27
+msgid "Turn on text-to-speech reading of Bible verses as they are selected"
+msgstr ""
+"Activar lectura texto a voz a medida que se seleccionan versículos bíblicos"
+
+#: ../ui/xi-menus.glade.h:28 ../ui/xi-menus.gtkbuilder.h:19
+msgid "Show Verse _Numbers"
+msgstr "Mostrar _números de versículos"
+
+#: ../ui/xi-menus.glade.h:29
+msgid "Display verse numbers in the text"
+msgstr "Mostrar números de versículos en el texto"
+
+#: ../ui/xi-menus.glade.h:30 ../ui/xi-menus.gtkbuilder.h:20
+msgid "_Highlight Current Verse"
+msgstr "_Resaltar el versículo actual"
+
+#: ../ui/xi-menus.glade.h:31
+msgid "Apply a high-contrast highlight to the current verse"
+msgstr "Aplicar resaltado de alto contraste al versículo actual"
+
+#: ../ui/xi-menus.glade.h:32 ../ui/xi-menus.gtkbuilder.h:21
+msgid "_Show/Hide Attached Sidebar"
+msgstr "_Mostrar/Ocultar la barra lateral"
+
+#: ../ui/xi-menus.glade.h:33
+msgid "Remove the sidebar entirely from view"
+msgstr "Ocultar la barra lateral por completo"
+
+#: ../ui/xi-menus.glade.h:34 ../ui/xi-menus.gtkbuilder.h:22
+msgid "Show Parallel View in a _Tab"
+msgstr "Mostrar vista paralela en una pes_taña"
+
+#: ../ui/xi-menus.glade.h:35
+msgid "Provide the full-chapter parallel Bible window as another tab"
+msgstr "Mostar la ventan de Biblia paralela como una pestaña"
+
+#: ../ui/xi-menus.glade.h:36 ../ui/xi-menus.gtkbuilder.h:23
+msgid "Show Previe_wer in the Sidebar"
+msgstr "Mostrar vista _previa en la barra lateral"
+
+#: ../ui/xi-menus.glade.h:37
+msgid "Select Previewer position between sidebar or beneath Bible"
+msgstr ""
+"Seleccionar entre mostrar la vista previa en la barra lateral o debajo de la "
+"Biblia"
+
+#: ../ui/xi-menus.glade.h:39 ../ui/xi-menus.gtkbuilder.h:25
+msgid "_Contents"
+msgstr "_Contenidos"
+
+#: ../ui/xi-menus.glade.h:40
+msgid "Open the help viewer on the Xiphos manual"
+msgstr "Abrir el manual de Xiphos en el visor e ayuda"
+
+#: ../ui/xi-menus.glade.h:41 ../ui/xi-menus.gtkbuilder.h:26
+msgid "_Mailing List"
+msgstr "_Lista de correo"
+
+#: ../ui/xi-menus.glade.h:42
+msgid "Open a browser on the users' mailing list webpage"
+msgstr "Abrir el navegador en la página de la lista de correo"
+
+#: ../ui/xi-menus.glade.h:43 ../ui/xi-menus.gtkbuilder.h:27
+msgid "_Live Chat"
+msgstr "_Chat en vivo"
+
+#: ../ui/xi-menus.glade.h:44
+msgid "Open a browser on an interface to live IRC chat"
+msgstr "Abrir el navegador en el chat en vivo IRC."
+
+#: ../ui/xi-menus.glade.h:45 ../ui/xi-menus.gtkbuilder.h:28
+msgid "_Report Bug"
+msgstr "_Reportar un error (bug)"
+
+#: ../ui/xi-menus.glade.h:46
+msgid "Open a browser on our bug tracker"
+msgstr "Abrir el navegador en el sistema de rastreo de errores"
+
+#: ../ui/xi-menus.glade.h:47 ../ui/xi-menus.gtkbuilder.h:29
+msgid "About _Translation"
+msgstr "Acerca de la _traducción"
+
+#: ../ui/xi-menus.glade.h:48
+msgid "Learn about translating the Xiphos interface to other languages"
+msgstr "Aprender acerca de cómo traducir Xiphos a otros idiomas"
+
+#: ../ui/xi-menus.glade.h:49 ../ui/xi-menus.gtkbuilder.h:30
+msgid "_About The SWORD Project"
+msgstr "Acerca _de el Proyecto SWORD"
+
+#: ../ui/xi-menus.glade.h:50
+msgid "Learn about The Sword Project, of which Xiphos is one application"
+msgstr "Aprender acerca del Proyecto SWORD, del cual Xiphos es una aplicación"
+
+#: ../ui/xi-menus.glade.h:51 ../ui/xi-menus.gtkbuilder.h:31
+#, fuzzy
+msgid "About _BibleSync"
+msgstr "BibleSync"
+
+#: ../ui/xi-menus.glade.h:52
+msgid "Learn about BibleSync, the shared navigation protocol"
+msgstr ""
+
+#: ../ui/xi-menus.glade.h:53 ../ui/xi-menus.gtkbuilder.h:32
+msgid "_View Xiphos Releases"
+msgstr ""
+
+#: ../ui/xi-menus.glade.h:54
+msgid "Visit the releases web page. Is your Xiphos current?"
+msgstr ""
+
+#: ../ui/xi-menus.glade.h:55 ../ui/xi-menus.gtkbuilder.h:33
+msgid "About _Xiphos"
+msgstr "Acerca de _Xiphos"
+
+#: ../ui/xi-menus.glade.h:56
+msgid "Learn about Xiphos"
+msgstr "Acerca de Xiphos"
+
+#: ../ui/xi-menus.glade.h:59 ../ui/xi-menus-popup.gtkbuilder.h:37
+msgid "Annotate Verse"
+msgstr "Anotar versículo"
+
+#: ../ui/xi-menus.glade.h:62 ../ui/xi-menus-popup.gtkbuilder.h:40
+msgid "Open Module"
+msgstr "Abrir Módulo"
+
+#: ../ui/xi-menus.glade.h:64 ../ui/xi-menus-popup.gtkbuilder.h:41
+msgid "Note"
+msgstr "Nota"
+
+#: ../ui/xi-menus.glade.h:65 ../ui/xi-menus-popup.gtkbuilder.h:42
+msgid "Open in editor"
+msgstr "Abrir en editor"
+
+#: ../ui/xi-menus.glade.h:67 ../ui/xi-menus-popup.gtkbuilder.h:44
+msgid "Verse Per Line"
+msgstr "Versículo por línea"
+
+#: ../ui/xi-menus.glade.h:76 ../ui/xi-menus-popup.gtkbuilder.h:53
+msgid "Footnote/Cross-ref Markers"
+msgstr "Marcadores de notas al pie / referencias cruzadas"
+
+#: ../ui/xi-menus.glade.h:77
+msgid "Show non-anonymous markers e.g. \"*n23\""
+msgstr "Mostrar marcadores no anónimos (p. ej.: \"*n23\")"
+
+#: ../ui/xi-menus.glade.h:82 ../ui/xi-menus-popup.gtkbuilder.h:58
+msgid "Variants"
+msgstr "Variantes"
+
+#: ../ui/xi-menus.glade.h:90 ../ui/xi-menus-popup.gtkbuilder.h:66
+msgid "Image Content"
+msgstr "Contenido de imagen"
+
+#: ../ui/xi-menus.glade.h:91 ../ui/xi-menus-popup.gtkbuilder.h:67
+msgid "Respect Font Faces"
+msgstr "Respetar tipografías"
+
+#: ../ui/xi-menus.glade.h:92 ../ui/xi-menus-popup.gtkbuilder.h:68
+msgid "Commentary by Chapter"
+msgstr "Comentario por capítulo"
+
+#: ../ui/xi-menus.glade.h:93 ../ui/xi-menus-popup.gtkbuilder.h:69
+msgid "Doublespace"
+msgstr "Doble espacio"
+
+#: ../ui/xi-menus.glade.h:94 ../ui/xi-menus-popup.gtkbuilder.h:70
+msgid "Lookup Selection"
+msgstr "Selección de búsqueda"
+
+#: ../ui/xi-menus.glade.h:95 ../ui/xi-menus-popup.gtkbuilder.h:71
+msgid "Use Current Dictionary"
+msgstr "Utilizar el diccionario actual"
+
+#: ../ui/xi-menus.glade.h:96 ../ui/xi-menus-popup.gtkbuilder.h:72
+msgid "Browse in BibleMap.org"
+msgstr "Navegar en BilbleMap.org"
+
+#: ../ui/xi-menus.glade.h:97 ../ui/xi-menus-popup.gtkbuilder.h:73
+msgid "Unlock This Module"
+msgstr "Desbloquear este módulo"
+
+#: ../ui/xi-menus.glade.h:98 ../ui/xi-menus-popup.gtkbuilder.h:74
+msgid "Display Book Heading"
+msgstr "Mostrar el encabezado del libro"
+
+#: ../ui/xi-menus.glade.h:99 ../ui/xi-menus-popup.gtkbuilder.h:75
+msgid "Display Chapter Heading"
+msgstr "Mostrar el encabezado del capítulo"
+
+#: ../ui/xi-menus.glade.h:100 ../ui/xi-menus-popup.gtkbuilder.h:76
+msgid "Rename Pers.Comm."
+msgstr "Renombrar Comentarios personales"
+
+#: ../ui/xi-menus.glade.h:101 ../ui/xi-menus-popup.gtkbuilder.h:77
+msgid "Dump Pers.Comm."
+msgstr "Desechar comentario personal"
+
+#: ../ui/xi-menus.glade.h:102 ../ui/xi-menus-popup.gtkbuilder.h:78
+msgid "Read Selection Aloud"
+msgstr "Leer la selección en voz alta"
+
+#: ../ui/xi-menus.glade.h:103 ../ui/xi-menus-popup.gtkbuilder.h:93
+msgid "Save these results as a single bookmark"
+msgstr "Guardar estos resultados en un solo marcador"
+
+#: ../ui/xi-menus.glade.h:104 ../ui/xi-menus-popup.gtkbuilder.h:92
+msgid "Save list as a single bookmark"
+msgstr "Guardar lista como un solo marcador"
+
+#: ../ui/xi-menus.glade.h:105 ../ui/xi-menus-popup.gtkbuilder.h:95
+msgid "Save these results as a series of bookmarks in their own folder"
+msgstr ""
+"Guardar estos resultados como una serie de marcadores en su propia carpeta"
+
+#: ../ui/xi-menus.glade.h:106 ../ui/xi-menus-popup.gtkbuilder.h:94
+msgid "Save list as a series of bookmarks"
+msgstr "Guardar lista como una serie de marcadores"
+
+#: ../ui/xi-menus.glade.h:107 ../ui/xi-menus-popup.gtkbuilder.h:97
+msgid ""
+"Provide a dialog in which to paste a line of verse references, to fill the "
+"verse list."
+msgstr ""
+"Abrir un diálogo para pegar una línea de citas para llenar las lista de "
+"versículos."
+
+#: ../ui/xi-menus.glade.h:108 ../ui/xi-menus-popup.gtkbuilder.h:96
+msgid "Populate verse list"
+msgstr "Llenar lista de versículos"
+
+#: ../ui/xi-menus.glade.h:109 ../ui/xi-menus-popup.gtkbuilder.h:99
+msgid "Push the entire verse list contents directly into the history list."
+msgstr ""
+
+#: ../ui/xi-menus.glade.h:110 ../ui/xi-menus-popup.gtkbuilder.h:98
+#, fuzzy
+msgid "Preload history from verse list"
+msgstr "Historial en lista desplegable"
+
+#: ../ui/xi-menus.glade.h:111 ../ui/xi-menus-popup.gtkbuilder.h:101
+msgid ""
+"Send this verse list via BibleSync to others, if you are in Personal or "
+"Speaker mode."
+msgstr ""
+"Enviar esta lista de versículos a través de BibleSync (modo Personal y "
+"Orador)"
+
+#: ../ui/xi-menus.glade.h:112 ../ui/xi-menus-popup.gtkbuilder.h:100
+msgid "Send list via BibleSync"
+msgstr "Enviar lista vía BibleSync"
+
+#: ../ui/xi-menus.glade.h:113 ../ui/xi-menus-popup.gtkbuilder.h:102
+msgid "Export List"
+msgstr "Exportar lista"
+
+#: ../ui/xi-menus.glade.h:114 ../ui/xi-menus-popup.gtkbuilder.h:2
+msgid "Open this bookmark in a new tab"
+msgstr "Abrir este marcador en una nueva pestaña"
+
+#: ../ui/xi-menus.glade.h:115 ../ui/xi-menus-popup.gtkbuilder.h:1
+msgid "Open in new tab"
+msgstr "Abrir en una nueva pestaña"
+
+#: ../ui/xi-menus.glade.h:116 ../ui/xi-menus-popup.gtkbuilder.h:4
+msgid "Open this bookmark in a dialog"
+msgstr "Abrir este marcador en un diálogo"
+
+#: ../ui/xi-menus.glade.h:117 ../ui/xi-menus-popup.gtkbuilder.h:3
+msgid "Open in a dialog"
+msgstr "Abrir en diálogo"
+
+#: ../ui/xi-menus.glade.h:118 ../ui/xi-menus-popup.gtkbuilder.h:6
+msgid "Add new folder to selected folder"
+msgstr "Añadir una nueva carpeta a la carpeta seleccionada"
+
+#: ../ui/xi-menus.glade.h:120 ../ui/xi-menus-popup.gtkbuilder.h:8
+msgid "Insert new bookmark here"
+msgstr "Insertar un nuevo marcador aquí"
+
+#: ../ui/xi-menus.glade.h:121 ../ui/xi-menus-popup.gtkbuilder.h:7
+msgid "Insert Bookmark"
+msgstr "Insertar marcador"
+
+#: ../ui/xi-menus.glade.h:122 ../ui/xi-menus-popup.gtkbuilder.h:10
+msgid "Edit bookmark item"
+msgstr "Editar el elemento marcador"
+
+#: ../ui/xi-menus.glade.h:123 ../ui/xi-menus-popup.gtkbuilder.h:9
+msgid "_Edit Item"
+msgstr "_Editar elemento"
+
+#: ../ui/xi-menus.glade.h:124 ../ui/xi-menus-popup.gtkbuilder.h:12
+msgid "Delete item"
+msgstr "Borrar elemento"
+
+#: ../ui/xi-menus.glade.h:126 ../ui/xi-menus-popup.gtkbuilder.h:14
+msgid "Expand all Bookmarks groups"
+msgstr "Expandir todos los grupos de marcadores"
+
+#: ../ui/xi-menus.glade.h:127 ../ui/xi-menus-popup.gtkbuilder.h:13
+msgid "Expand All"
+msgstr "Expandir todos"
+
+#: ../ui/xi-menus.glade.h:128 ../ui/xi-menus-popup.gtkbuilder.h:16
+msgid "Collapse all Bookmarks groups"
+msgstr "Colapsar todos los grupos de marcadores"
+
+#: ../ui/xi-menus.glade.h:129 ../ui/xi-menus-popup.gtkbuilder.h:15
+msgid "Collapse All"
+msgstr "Colapsar todos"
+
+#: ../ui/xi-menus.glade.h:130 ../ui/xi-menus-popup.gtkbuilder.h:17
+msgid "Allow items to be moved from one folder to another"
+msgstr "Permitir que los elementos se muevan de una carpeta a otra"
+
+#: ../ui/xi-menus.glade.h:131 ../ui/xi-menus-popup.gtkbuilder.h:18
+msgid "Allow Reordering"
+msgstr "Permitir reordenación"
+
+#: ../ui/xi-menus.glade.h:132 ../ui/xi-menus-popup.gtkbuilder.h:20
+msgid "Load other bookmarks file (default: from BibleTime)"
+msgstr "Cargar otro archivo de marcadores (predeterminado: BibleTime)"
+
+#: ../ui/xi-menus.glade.h:133 ../ui/xi-menus-popup.gtkbuilder.h:19
+msgid "Import Bookmarks"
+msgstr "Importar marcadores"
+
+#: ../ui/xi-menus.glade.h:134 ../ui/xi-menus-popup.gtkbuilder.h:22
+msgid "Remove folder and save it"
+msgstr "Eliminar carpeta y guardarla"
+
+#: ../ui/xi-menus.glade.h:135 ../ui/xi-menus-popup.gtkbuilder.h:21
+msgid "Export Folder"
+msgstr "Exportar carpeta"
+
+#: ../ui/xi-menus.glade.h:136 ../ui/xi-menus-popup.gtkbuilder.h:31
+msgid "Open selected module in a new tab"
+msgstr "Abrir el módulo seleccionado en una nueva pestaña"
+
+#: ../ui/xi-menus.glade.h:137 ../ui/xi-menus-popup.gtkbuilder.h:33
+msgid ""
+"Open selected module in a\n"
+"\tseparate ['dialog'] window"
+msgstr ""
+"Abrir el módulo seleccionado en una\n"
+"\t ventana ['diálogo'] separada"
+
+#: ../ui/xi-menus.glade.h:139 ../ui/xi-menus-popup.gtkbuilder.h:32
+msgid "Open in a separate window"
+msgstr "Abrir en una nueva ventana"
+
+#: ../ui/xi-menus.glade.h:140 ../ui/xi-menus-popup.gtkbuilder.h:80
+msgid "Create a new simple prayer list"
+msgstr "Crear una lista de oración simple"
+
+#: ../ui/xi-menus.glade.h:141 ../ui/xi-menus-popup.gtkbuilder.h:79
+msgid "Simple"
+msgstr "Simple"
+
+#: ../ui/xi-menus.glade.h:142 ../ui/xi-menus-popup.gtkbuilder.h:82
+msgid "Create a new subject prayer list"
+msgstr "Crear una nueva lista de oración por temas"
+
+#: ../ui/xi-menus.glade.h:143 ../ui/xi-menus-popup.gtkbuilder.h:81
+msgid "Subject"
+msgstr "Temas"
+
+#: ../ui/xi-menus.glade.h:144 ../ui/xi-menus-popup.gtkbuilder.h:84
+msgid "Create a new monthly journal"
+msgstr "Crear un nuevo diario mensual"
+
+#: ../ui/xi-menus.glade.h:145 ../ui/xi-menus-popup.gtkbuilder.h:83
+msgid "Monthly"
+msgstr "Mensual"
+
+#: ../ui/xi-menus.glade.h:146 ../ui/xi-menus-popup.gtkbuilder.h:86
+msgid "Create a new daily journal"
+msgstr "Crear un nuevo diario"
+
+#: ../ui/xi-menus.glade.h:147 ../ui/xi-menus-popup.gtkbuilder.h:85
+msgid "Daily"
+msgstr "Diariamente"
+
+#: ../ui/xi-menus.glade.h:148 ../ui/xi-menus-popup.gtkbuilder.h:88
+msgid "Create a new outlined topic"
+msgstr "Crear un nuevo esbozo"
+
+#: ../ui/xi-menus.glade.h:149 ../ui/xi-menus-popup.gtkbuilder.h:87
+msgid "Outlined"
+msgstr "Esbozo"
+
+#: ../ui/xi-menus.glade.h:150 ../ui/xi-menus-popup.gtkbuilder.h:90
+#, fuzzy
+msgid "Create a new book/chapter outline"
+msgstr "Crear un nuevo esbozo"
+
+#: ../ui/xi-menus.glade.h:151 ../ui/xi-menus-popup.gtkbuilder.h:89
+#, fuzzy
+msgid "Book/Chapter"
+msgstr "Capítulo"
+
+#: ../ui/xi-menus.glade.h:152 ../ui/xi-menus-popup.gtkbuilder.h:91
+msgid "Open module in editor or plain display window"
+msgstr "Abrir módulo en ventana de editor o vista sencilla"
+
+#: ../ui/xi-menus.glade.h:153 ../ui/xi-menus-popup.gtkbuilder.h:24
+msgid "Add a sub-item"
+msgstr "Añadir un sub-elemento"
+
+#: ../ui/xi-menus.glade.h:154 ../ui/xi-menus-popup.gtkbuilder.h:23
+msgid "Add Sub-Item"
+msgstr "Añadir sub-elemento"
+
+#: ../ui/xi-menus.glade.h:155 ../ui/xi-menus-popup.gtkbuilder.h:26
+msgid "Add an item"
+msgstr "Añadir un elemento"
+
+#: ../ui/xi-menus.glade.h:156 ../ui/xi-menus-popup.gtkbuilder.h:25
+msgid "Add Item"
+msgstr "Añadir elemento"
+
+#: ../ui/xi-menus.glade.h:157 ../ui/xi-menus-popup.gtkbuilder.h:28
+msgid "Remove this item"
+msgstr "Eliminar éste elemento"
+
+#: ../ui/xi-menus.glade.h:159 ../ui/xi-menus-popup.gtkbuilder.h:30
+msgid "Edit this item"
+msgstr "Editar éste elemento"
+
+#, c-format
+#~ msgid "Page %d of %d"
+#~ msgstr "Página %d de %d"
+
+#~ msgid "Journals and prayer lists cannot be indexed."
+#~ msgstr "Los diarios y las listas de oración no pueden ser indexados."
+
+#~ msgid "The last module list may not be deleted"
+#~ msgstr "La última lista de módulos no puede ser eliminada"
+
+#, fuzzy
+#~ msgid "Optimized (\"lucene\")"
+#~ msgstr "Optimizado (\"Lucene\")"
+
+#~ msgid "Save AS"
+#~ msgstr "Guardar como"
+
+#~ msgid "Save as"
+#~ msgstr "Guardar como"
+
+#~ msgid "for "
+#~ msgstr "para "
+
+#~ msgid "Multi word"
+#~ msgstr "Multi-palabra"
+
+#~ msgid "Plain text"
+#~ msgstr "Texto plano"
+
+#~ msgid "Open in separate window"
+#~ msgstr "Abrir en una ventana separada"
+
+#~ msgid "Xiphos Bible Guide"
+#~ msgstr "Guía Bíblica Xiphos"
+
+#~ msgid "Study the Bible"
+#~ msgstr "Estudie la Biblia"
+
+#~ msgid "_Attach/Detach Sidebar"
+#~ msgstr "_Unir/separar barra lateral"
+
+#~ msgid "Operate the sidebar as a separate window"
+#~ msgstr "Abrir la barra lateral como una ventana separada"
+
+#~ msgid "network setup errors."
+#~ msgstr "errores en la configuración de red."
+
+#~ msgid " client socket"
+#~ msgstr "socket del cliente"
+
+#~ msgid " server socket"
+#~ msgstr "socket del servidor"
+
+#~ msgid "bad magic"
+#~ msgstr "magia incorrecta"
+
+#~ msgid "bad protocol version"
+#~ msgstr "versión incorrecta del protocolo"
+
+#~ msgid "bad msg type"
+#~ msgstr "tipo incorrecto de mensaje"
+
+#~ msgid "bad packet count"
+#~ msgstr "conteo incorrecto de paquetes"
+
+#~ msgid "bad packet index"
+#~ msgstr "índice incorrecto de paquetes"
+
+#~ msgid "bad body format"
+#~ msgstr "formato incorrecto del cuerpo"
+
+#~ msgid "missing required header "
+#~ msgstr "cabecera requerida no encontrada"
+
+#~ msgid "UUID spoofed: wrong ipaddr."
+#~ msgstr "UUID falsificado: dirección ip incorrecta."
+
+#~ msgid "Ignoring echo."
+#~ msgstr "Ignorando eco."
+
+#~ msgid "Domain not 'BIBLE-VERSE': "
+#~ msgstr "Dominio no 'BIBLE-VERSE':"
+
+#~ msgid "Invalid group: "
+#~ msgstr "Grupo no válido:"
+
+#~ msgid " present at "
+#~ msgstr " presente en "
+
+#~ msgid " using "
+#~ msgstr " usando "
+
+#~ msgid "[no dump ready]"
+#~ msgstr "[vaciado incompleto]"
+
+#~ msgid "select < 0"
+#~ msgstr "select < 0"
+
+#~ msgid "recvfrom < 0"
+#~ msgstr "recvfrom < 0"
+
+#~ msgid "Transmit failed.\n"
+#~ msgstr "Transmisión fallida.\n"
+
+#~ msgid ""
+#~ "Unable to multicast; BibleSync is now disabled. If your network "
+#~ "connection changed while this program was active, it may be sufficient to "
+#~ "re-enable."
+#~ msgstr ""
+#~ "Imposible iniciar multicast; BibleSync está desactivado. Si su conexión "
+#~ "de red cambió durante la ejecución de este programa, podría ser "
+#~ "suficiente para rehabilitarlo."
+
+#~ msgid "Unlock "
+#~ msgstr "Desbloquear "
+
+#~ msgid "Preparing to print"
+#~ msgstr "Preparando para imprimir"
+
+#~ msgid "Printing is not supported on this printer"
+#~ msgstr "Esta impresora no soporta impresión"
+
+#~ msgid "Printer %s does not support PostScript printing."
+#~ msgstr "La impresora %s no soporta impresión PostScript."
+
+#~ msgid "Printing"
+#~ msgstr "Imprimiendo"
+
+#~ msgid "Waiting to print"
+#~ msgstr "Esperando para imprimir"
+
+#~ msgid "An error occurred while printing"
+#~ msgstr "Ocurrió un error mientras se imprimía"
+
+#~ msgid "It was not possible to print your document: %s"
+#~ msgstr "No se pudo imprimir su documento: %s"
+
+#~ msgid ""
+#~ "Xiphos can not create  .xiphos:\n"
+#~ "%s\n"
+#~ "\n"
+#~ "Xiphos cannot continue."
+#~ msgstr ""
+#~ "Xiphos no pudo crear  .xiphos:\n"
+#~ "%s\n"
+#~ "\n"
+#~ "Xiphos no puede continuar."
+
+#~ msgid "toolbutton1"
+#~ msgstr "toolbutton1"
+
+#~ msgid "toolbutton10"
+#~ msgstr "toolbutton2"
+
+#~ msgid "toolbutton3"
+#~ msgstr "toolbutton3"
+
+#~ msgid "toolbutton2"
+#~ msgstr "toolbutton2"
+
+#~ msgid "toolbutton4"
+#~ msgstr "toolbutton4"
+
+#~ msgid "toolbutton6"
+#~ msgstr "toolbutton6"
+
+#~ msgid "toolbutton7"
+#~ msgstr "toolbutton7"
+
+#~ msgid "toolbutton11"
+#~ msgstr "toolbutton11"
+
+#~ msgid "toolbutton12"
+#~ msgstr "toolbutton12"
+
+#~ msgid "toolbutton9"
+#~ msgstr "toolbutton9"
+
+#~ msgid "Mode"
+#~ msgstr "Modo"
+
+#~ msgid "Listen"
+#~ msgstr "Escuchar"
+
+#~ msgid "<b>Tabs</b>"
+#~ msgstr "<b>Pestañas</b>"
+
+#~ msgid "Use tabbed browsing"
+#~ msgstr "Navegar por pestañas"
+
+#~ msgid "Use tabbed browsing Checkbox"
+#~ msgstr "Marco para navegar por pestañas"
+
+#~ msgid "<b>Show</b>"
+#~ msgstr "<b>Mostrar</b>"
+
+#~ msgid "Bible Texts"
+#~ msgstr "Texto bíblicos"
+
+#~ msgid "Bible Texts Checkbox"
+#~ msgstr "Marca para los textos bíblicos"
+
+#~ msgid "Previewer Checkbox"
+#~ msgstr "Marca para el previsualizador"
+
+#~ msgid "Commentaries Checkbox"
+#~ msgstr "Marca para comentarios"
+
+#~ msgid "Dictionary/Lexicon"
+#~ msgstr "Diccionario/Léxico"
+
+#~ msgid "Dictionary/Lexicon Checkbox"
+#~ msgstr "Marca para el diccionario/léxico"
+
+#~ msgid "Parallel View in a tab"
+#~ msgstr "Vista paralela en pestaña"
+
+#~ msgid "Tabs and Panes"
+#~ msgstr "Pestañas y paneles"
+
+#~ msgid "Scripture Cross-references"
+#~ msgstr "Referencias bíblicas cruzadas"
+
+#~ msgid "<b>StudyPad default directory</b>"
+#~ msgstr "<b>Directorio por defecto del Cuaderno de Estudio</b>"
+
+#~ msgid ""
+#~ "URL references using \"sword://\" (similar to web page\n"
+#~ "references) can be used by programs to look up\n"
+#~ "scripture references. Your system currently has no\n"
+#~ "program set to handle these references.\n"
+#~ "\n"
+#~ "Would you like Xiphos to set itself as the\n"
+#~ "program to handle these references?"
+#~ msgstr ""
+#~ "Las direcciones que usan \"sword://\" (similares a enlaces\n"
+#~ "de Internet) pueden ser usadas por los programas para\n"
+#~ "encontrar referencias bíblicas. Su sistema no tiene\n"
+#~ "ningún programa establecido para manejar estas referencias.\n"
+#~ "\n"
+#~ "¿Le gustaría que Xiphos se estableciera come el\n"
+#~ "programa para manejar estas referencias?"
+
+#~ msgid ""
+#~ "Xiphos has successfully set itself\n"
+#~ "as the handler of sword:// and bible:// URLs.\n"
+#~ "\n"
+#~ "You may wish to run the program \"gconf-editor\"\n"
+#~ "to examine keys under /desktop/gnome/url-handlers,\n"
+#~ "if you need to change these."
+#~ msgstr ""
+#~ "Xiphos se ha establecido con éxito\n"
+#~ "como el gestor de URLs sword:// y bible://\n"
+#~ "\n"
+#~ "Puede ejecutar el programa \"gconf-editor\"\n"
+#~ "para examinar las claves bajo /desktop/gnome/url-handlers,\n"
+#~ "si desea cambiar alguna."
+
+#~ msgid ""
+#~ "Xiphos failed to complete handler init for key #%d:\n"
+#~ "%s"
+#~ msgstr ""
+#~ "Xiphos no pudo completar la inicialización del handler para la llave "
+#~ "#%d:\n"
+#~ "%s"
+
+#~ msgid "Go to "
+#~ msgstr "Ir a "
+
+#~ msgid "Main"
+#~ msgstr "Principal"
+
+#~ msgid "Modules Main"
+#~ msgstr "Principal de Módulos"
+
+#~ msgid ""
+#~ "Without any Bible modules to display,\n"
+#~ "Xiphos cannot proceed,\n"
+#~ "and will now exit."
+#~ msgstr ""
+#~ "Sin ningún módulo bíblico que mostrar,\n"
+#~ "Xiphos no puede continuar\n"
+#~ "y se cerrará a continuación."
+
+#~ msgid "Choose to enable Prayer lists "
+#~ msgstr "Elija para habilitar Listas de oración. "
+
+#~ msgid "Cipher Key?"
+#~ msgstr "¿Clave de cifrado?"
+
+#~ msgid "Change parallel 1"
+#~ msgstr "Cambiar el paralelo 1"
+
+#~ msgid "Change parallel 2"
+#~ msgstr "Cambiar el paralelo 2"
+
+#~ msgid "Change parallel 3"
+#~ msgstr "Cambiar el paralelo 3"
+
+#~ msgid "Change parallel 4"
+#~ msgstr "Cambiar el paralelo 4"
+
+#~ msgid "Change parallel 5"
+#~ msgstr "Cambiar el paralelo 5"
+
+#~ msgid "Sizes"
+#~ msgstr "Tamaños"
+
+#~ msgid ""
+#~ "Welcome to Xiphos.\n"
+#~ "\n"
+#~ "There are no Bible modules installed. In order to initialize, Xiphos "
+#~ "needs you to install at least one Bible.\n"
+#~ "\n"
+#~ "With your permission, Xiphos will invoke the Module Manager so that you "
+#~ "may install from Crosswire:\n"
+#~ "1. Configure remote install.\n"
+#~ "2. Connect.\n"
+#~ "3. Select a Bible text of your language preference.\n"
+#~ "4. Click `install'.\n"
+#~ "Close the Module Manager when you are done.\n"
+#~ "\n"
+#~ "Warning: If you live in a persecuted country, use with care.\n"
+#~ "\n"
+#~ "May Xiphos invoke the Module Manager so that you may install a Bible?"
+#~ msgstr ""
+#~ "Bienvenido a Xiphos.\n"
+#~ "\n"
+#~ "No hay módulos bíblicos instalados. Para poder iniciar, Xiphos necesita "
+#~ "que instale al menos una Biblia.\n"
+#~ "\n"
+#~ "Con su permiso, Xiphos llamará al Gestor de Módulos para instalar desde "
+#~ "Crosswire:\n"
+#~ "1. Configure la instalación remota.\n"
+#~ "2. Conéctese.\n"
+#~ "3. Seleccione el texto Bíblico en su idioma preferido.\n"
+#~ "4. Haga clic en 'instalar'\n"
+#~ "Cierre el Gestor de Módulos cuando termine.\n"
+#~ "\n"
+#~ "Advertencia: use con cuidado si vive en un país donde es perseguido.\n"
+#~ "\n"
+#~ "¿Le gustaría que Xiphos llame al Gestor de Módulos para instalar una "
+#~ "Biblia?"
+
+#~ msgid "<b>Parallel View</b>"
+#~ msgstr "<b>Vista Paralela</b>"
+
+#~ msgid "Parallel 1"
+#~ msgstr "Paralelo 1"
+
+#~ msgid "Parallel 1 Combo"
+#~ msgstr "Combo para el paralelo 1"
+
+#~ msgid "Parallel 2"
+#~ msgstr "Paralelo 2"
+
+#~ msgid "Parallel 2 Combo"
+#~ msgstr "Combo para el paralelo 2"
+
+#~ msgid "Parallel 3"
+#~ msgstr "Paralelo 3"
+
+#~ msgid "Parallel 3 Combo"
+#~ msgstr "Combo para el paralelo 3"
+
+#~ msgid "Parallel 4"
+#~ msgstr "Paralelo 4"
+
+#~ msgid "Parallel 4 Combo"
+#~ msgstr "Combo para el paralelo 4"
+
+#~ msgid "Parallel 5"
+#~ msgstr "Paralelo 5"
+
+#~ msgid "Parallel 5 Combo"
+#~ msgstr "Combo para el paralelo 5"
+
+#~ msgid "Use Verse Per Line"
+#~ msgstr "Utilizar versículo por línea"
+
+#~ msgid "Import Bibletime Bookmarks"
+#~ msgstr "Importar marcadores de Bibletime"
+
+#~ msgid "Restore Folder"
+#~ msgstr "Restaurar carpeta"
+
+#~ msgid "Restore saved folder"
+#~ msgstr "Restaurar carpeta guardada"
+
+#~ msgid "About the SWORD Project"
+#~ msgstr "Acerca del Proyecto SWORD"
+
+#~ msgid "Books can be downloaded from the SWORD Project"
+#~ msgstr "Se pueden descargar libros del Proyecto SWORD"
+
+#~ msgid "Open in a new tab"
+#~ msgstr "Abrir en una nueva pestaña"
+
+#~ msgid "Open selected module in a separate ['dialog'] window"
+#~ msgstr "Abrir el módulo seleccionado en una nueva ventana ['diálogo']"
+
+#~ msgid "View information about the selected dialog"
+#~ msgstr "Ver información acerca del diálogo seleccionado"
+
+#~ msgid "Daily Journal"
+#~ msgstr "Diario"
+
+#~ msgid "Outlined Topic"
+#~ msgstr "Esbozo"
+
+#~ msgid "Open selected module in a dialog"
+#~ msgstr "Abrir el módulo seleccionado en un diálogo"
+
+#~ msgid "Add Child"
+#~ msgstr "Añadir hijo"
+
+#~ msgid "Add Sibling"
+#~ msgstr "Añadir retoño"
+
+#~ msgid "H_istory/<Separator>"
+#~ msgstr "H_istorial/<Separator>"
+
+#~ msgid "H_istory/C_lear"
+#~ msgstr "H_istorial/_Limpiar"
+
+#~ msgid "Open the file in Studypad"
+#~ msgstr "Abrir el archivo en el Cuaderno de Estudio"

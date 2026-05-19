@@ -1,0 +1,120 @@
+[encoding: UTF-8]
+## Backend source files
+src/backend/gs_stringmgr.cpp
+src/backend/module_manager.cc
+src/backend/sword_main.cc
+## Editor Source files
+src/editor/editor.c
+src/editor/link_dialog.c
+src/editor/slib-editor.c
+src/editor/webkit_editor.c
+## Examples source files
+src/examples/ipc_client.c
+src/examples/xiphos-nav.c
+## Gnome Source files
+src/gtk/about_modules.c
+src/gtk/about_sword.c
+src/gtk/about_trans.c
+src/gtk/about_xiphos.c
+src/gtk/bibletext.c
+src/gtk/bibletext_dialog.c
+src/gtk/bookmark_dialog.c
+src/gtk/bookmarks_menu.c
+src/gtk/bookmarks_treeview.c
+src/gtk/cipher_key_dialog.c
+src/gtk/commentary.c
+src/gtk/commentary_dialog.c
+src/gtk/dialog.c
+src/gtk/dictlex.c
+src/gtk/dictlex_dialog.c
+src/gtk/display_info.c
+src/gtk/dummy.cpp
+src/gtk/export_bookmarks.c
+src/gtk/export_dialog.c
+src/gtk/find_dialog.c
+src/gtk/font_dialog.c
+src/gtk/gbs.c
+src/gtk/gbs_dialog.c
+src/gtk/gui.c
+src/gtk/ipc-interface.xml
+src/gtk/ipc.c
+src/gtk/main_menu.c
+src/gtk/main_window.c
+src/gtk/menu_popup.c
+src/gtk/mod_mgr.c
+src/gtk/navbar_book.c
+src/gtk/navbar_book_dialog.c
+src/gtk/navbar_versekey.c
+src/gtk/navbar_versekey_dialog.c
+src/gtk/navbar_versekey_editor.c
+src/gtk/navbar_versekey_parallel.c
+src/gtk/parallel_dialog.c
+src/gtk/parallel_tab.c
+src/gtk/parallel_view.c
+src/gtk/preferences_dialog.c
+src/gtk/search_dialog.c
+src/gtk/search_sidebar.c
+src/gtk/sidebar.c
+src/gtk/sidebar_dialog.c
+src/gtk/splash.c
+src/gtk/tabbed_browser.c
+src/gtk/treekey-editor.c
+src/gtk/utilities.c
+src/gtk/xiphos.c
+## shared source files
+src/main/biblesync_glue.cc
+src/main/configs.cc
+src/main/display.cc
+src/main/export_passage.cc
+src/main/global_ops.cc
+src/main/lists.cc
+src/main/main.c
+src/main/mod_mgr.cc
+src/main/module_dialogs.cc
+src/main/modulecache.cc
+src/main/navbar.cc
+src/main/navbar_book.cc
+src/main/navbar_book_dialog.cc
+src/main/navbar_versekey.cc
+src/main/parallel_view.cc
+src/main/prayerlists.cc
+src/main/previewer.cc
+src/main/search_dialog.cc
+src/main/search_sidebar.cc
+src/main/settings.c
+src/main/sidebar.cc
+src/main/sword.cc
+src/main/sword_treekey.cc
+src/main/tab_history.c
+src/main/url.cc
+src/main/xml.c
+src/webkit/wk-html.c
+src/xiphos_html/xiphos_html.c
+## Glade files
+ui/bookmarks.glade
+[type: gettext/glade]ui/bookmarks.gtkbuilder
+[type: gettext/glade]ui/editor_link_dialog.gtkbuilder
+ui/editor_note.xml
+ui/editor_studypad.xml
+ui/export-dialog.glade
+[type: gettext/glade]ui/export-dialog.gtkbuilder
+[type: gettext/glade]ui/gtk2_webedit.ui
+[type: gettext/glade]ui/gtk_webedit.ui
+ui/markverse.glade
+[type: gettext/glade]ui/markverse.gtkbuilder
+ui/module-manager.glade
+[type: gettext/glade]ui/module-manager.gtkbuilder
+ui/navbar_versekey.glade
+[type: gettext/glade]ui/navbar_versekey.gtkbuilder
+ui/prefs.glade
+[type: gettext/glade]ui/prefs.gtkbuilder
+ui/search-dialog.glade
+[type: gettext/glade]ui/search-dialog.gtkbuilder
+ui/selector-prefs.glade
+[type: gettext/glade]ui/selector-prefs.gtkbuilder
+ui/xi-export-bookmarks.glade
+ui/xi-menus.glade
+[type: gettext/glade]ui/xi-menus.gtkbuilder
+[type: gettext/glade]ui/xi-menus-popup.gtkbuilder
+## application files
+desktop/xiphos.desktop.in

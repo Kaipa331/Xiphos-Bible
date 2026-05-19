@@ -1,0 +1,68 @@
+<page id="xiphos-60-online-help" type="topic" xmlns="http://projectmallard.org/1.0/"
+       xmlns:its="http://www.w3.org/2005/11/its">
+
+  <info>
+    <desc>Get help.</desc>
+
+    <link type="guide" xref="index"/>
+
+    <revision pkgversion="4.1.0" date="2018-04-24" status="draft"/>
+    <revision pkgversion="4.1.0" date="2018-05-30" status="candidate"/>
+
+    <title type='link' role="trail"></title>
+    <title type='text'>Xiphos</title>
+
+    <credit type="author" its:translate="no">
+      <name>Andy Piper</name>
+    </credit>
+    <credit type="author" its:translate="no">
+      <name>Pierre Benz</name>
+    </credit>
+    <credit type="author" its:translate="no">
+      <name>Dr Peter von Kaehne</name>
+    </credit>
+    <credit type="author" its:translate="no">
+      <name>Karl Kleinpaste</name>
+    </credit>
+    <credit type="author" its:translate="no">
+      <name>Matthew Talbert</name>
+    </credit>
+
+    <include href="legal.xml" xmlns="http://www.w3.org/2001/XInclude"/>
+
+  </info>
+
+  <!-- ============= Online Help  ============-->
+
+  <title>Online Help</title>
+
+  <section id="xiphos-mailing-list">
+
+    <title>Users Mailing List</title>
+
+    <p>One way you can get help with <app>Xiphos</app> is using our low-traffic
+    users' mailing list. You can sign up by clicking
+    <link href="http://www.crosswire.org/mailman/listinfo/xiphos-users/">this
+    link</link>. Once you are signed up, you can email the list with any
+    problems you are having and other users or the developers will respond,
+    typically within a day.</p>
+  </section>
+
+  <section id="xiphos-live-chat">
+
+    <title>Live Chat</title>
+
+    <p>Another way to get help is with online chat.
+    <app>Xiphos</app> has an IRC channel on libera.chat, #xiphos. If you don't know
+    what that means, it's ok. Pull down the Help menu in <app>Xiphos</app>
+    and use the Live Chat selection. It will open a browser window connected to
+    the #xiphos channel. The chat name it gives you includes the version of
+    <app>Xiphos</app> you're using. Accept that default or type a nickname, and
+    join the chat. This is a chatroom where the developers and other users are
+    available to help you with issues you may be having. Although many times
+    someone will answer your question immediately, sometimes you may have to
+    wait a few minutes or longer.</p>
+
+  </section>
+
+</page>
